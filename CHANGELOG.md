@@ -4,13 +4,10 @@
 
 ## 2.0.0 (2026-12-05)
 
-First release on crates.io. It serves the same REST, OpenAPI, GraphQL and gRPC interfaces as
-the npm package `service-engine@2.0.0`, so clients written against either work with both. A
-recorded corpus of that package's responses is replayed against this release on every dialect:
+First release on crates.io. It serves the same REST, OpenAPI, GraphQL and gRPC interfaces as the npm package `service-engine@2.0.0`, so clients written against either work with both. A recorded corpus of that package's responses is replayed against this release on every dialect:
 sqlite3 358/369, pg 402/402, redshift 368/368, mysql2 368/369, mssql 368/368, oracledb 370/370.
-Both remaining differences are environmental: the SQLite version (`db_info.version` is the
-linked library's, 3.54.1 here and 3.44.2 in node-sqlite3 5.1.7) and how many idle connections
-the MySQL pool happens to hold (`/readyz` `checks.pool.free`).
+
+Both remaining differences are environmental: the SQLite version (`db_info.version` is the linked library's, 3.54.1 here and 3.44.2 in node-sqlite3 5.1.7) and how many idle connections the MySQL pool happens to hold (`/readyz` `checks.pool.free`).
 
 ### Added
 - `ignite()`: REST (with OpenAPI 3), GraphQL and gRPC services with validated CRUD over the
