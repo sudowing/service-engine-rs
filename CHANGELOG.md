@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2.0.1 (2026-12-06)
+
+Updated path for promo art so it shows on crates.io.
+
 ## 2.0.0 (2026-12-05)
 
 First release on crates.io. It serves the same REST, OpenAPI, GraphQL and gRPC interfaces as the npm package `service-engine@2.0.0`, so clients written against either work with both. A recorded corpus of that package's responses is replayed against this release on every dialect:
