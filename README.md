@@ -2,7 +2,7 @@
 
 Service-Engine auto provisions **`REST`**, **`GraphQL`** & **`gRPC`** services that support CRUD operations (with full validation) to _tables_, _views_ and _materialized views_ of several popular databases: PostgreSQL (+ PostGIS), MySQL, SQLite, SQL Server, Redshift and Oracle.
 
-![service-engine promo-art](assets/img/readme/service-engine_art.png "Service-Engine | Promo Poster (GraphQL, gRPC & REST")
+![service-engine promo-art](https://raw.githubusercontent.com/sudowing/service-engine-rs/refs/heads/develop/assets/img/readme/service-engine_art.png "Service-Engine | Promo Poster (GraphQL, gRPC & REST")
 
 #  <a id="table-of-contents"></a>Table of Contents
 

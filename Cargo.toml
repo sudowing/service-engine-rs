@@ -11,7 +11,7 @@ members = [
 ]
 
 [workspace.package]
-version = "2.0.0"
+version = "2.0.1"
 edition = "2024"
 rust-version = "1.100"
 license = "MIT"
@@ -22,12 +22,12 @@ repository = "https://github.com/sudowing/service-engine-rs"
 [workspace.dependencies]
 # internal: exact pins, so a facade release only ever builds against the
 # sibling versions it was published with (always publish all six together)
-service-engine-core = { path = "crates/service-engine-core", version = "=2.0.0" }
-service-engine-dialects = { path = "crates/service-engine-dialects", version = "=2.0.0" }
-service-engine-rest = { path = "crates/service-engine-rest", version = "=2.0.0" }
-service-engine-graphql = { path = "crates/service-engine-graphql", version = "=2.0.0" }
-service-engine-grpc = { path = "crates/service-engine-grpc", version = "=2.0.0" }
-service-engine = { path = "crates/service-engine", version = "=2.0.0" }
+service-engine-core = { path = "crates/service-engine-core", version = "=2.0.1" }
+service-engine-dialects = { path = "crates/service-engine-dialects", version = "=2.0.1" }
+service-engine-rest = { path = "crates/service-engine-rest", version = "=2.0.1" }
+service-engine-graphql = { path = "crates/service-engine-graphql", version = "=2.0.1" }
+service-engine-grpc = { path = "crates/service-engine-grpc", version = "=2.0.1" }
+service-engine = { path = "crates/service-engine", version = "=2.0.1" }
 
 # runtime & http
 tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "net", "sync", "time", "signal", "io-util"] }
