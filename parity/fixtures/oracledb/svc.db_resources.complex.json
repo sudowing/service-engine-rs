@@ -1,0 +1,57 @@
+{
+  "id": "svc.db_resources.complex",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.db_resources.complex",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/db_resources",
+    "query": [
+      [
+        "resource",
+        "PARITY_i001_post_counts:PARITY_posts"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "PARITY_i001_post_counts:PARITY_posts": {
+          "user_id": {
+            "resource_schema": "PARITY",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 1,
+            "resource_column_name": "user_id",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "n": {
+            "resource_schema": "PARITY",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 2,
+            "resource_column_name": "n",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        }
+      }
+    }
+  }
+}

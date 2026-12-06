@@ -1,0 +1,29 @@
+{
+  "id": "audit.db-resources-constructor",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.db-resources-constructor",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/db_resources",
+    "query": [
+      [
+        "resource",
+        "constructor"
+      ]
+    ],
+    "note": "publishedResources[resource] finds Object.prototype members"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {}
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "geo.radius-no-srid",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.radius-no-srid",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_places",
+    "query": [
+      [
+        "pt_nosrid.geo_radius",
+        "-77.0365,38.8977,0.1"
+      ],
+      [
+        "|fields",
+        "id,name"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"id\", \"name\" from \"public\".\"places\" where (ST_DWithin(\"pt_nosrid\", ST_SetSRID(ST_MakePoint(-77.0365, 38.8977), 0), 0.1)) order by \"id\" asc limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "name": "white house"
+        },
+        {
+          "id": 2,
+          "name": "capitol"
+        }
+      ]
+    }
+  }
+}

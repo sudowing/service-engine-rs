@@ -1,0 +1,40 @@
+{
+  "id": "gql.search-redacted-field",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-redacted-field",
+    "kind": "graphql",
+    "query": "{ SearchSeParityUsers { data { secret } } }"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errors": [
+          {
+            "message": "Cannot query field \"secret\" on type \"SeParityUsers\". Did you mean \"score\"?",
+            "locations": [
+              {
+                "line": 1,
+                "column": 32
+              }
+            ],
+            "extensions": {
+              "code": "GRAPHQL_VALIDATION_FAILED",
+              "exception": {
+                "stacktrace": "<stack>"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

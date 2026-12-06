@@ -1,0 +1,53 @@
+{
+  "id": "complex.sub-fields",
+  "corpus": "50-rest-complex.json",
+  "request": {
+    "id": "complex.sub-fields",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_i001_post_counts:dbo_posts",
+    "query": [
+      [
+        "]fields",
+        "user_id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select top (100) [user_id], [n] from (select [user_id], count(id) as [n] from (select [user_id] from [dbo].[posts]) as [top_main] group by [user_id]) as [top_complex]",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "error": {
+            "code": "EREQUEST",
+            "number": 207,
+            "state": 1,
+            "class": 16,
+            "serverName": "se-mssql",
+            "procName": "",
+            "lineNumber": 1
+          },
+          "request_detail": {
+            "category": "service",
+            "resource": "dbo_i001_post_counts:dbo_posts",
+            "method": "GET",
+            "record": false,
+            "reqId": "<uuid>",
+            "operation": "search",
+            "sql": "select top (100) [user_id], [n] from (select [user_id], count(id) as [n] from (select [user_id] from [dbo].[posts]) as [top_main] group by [user_id]) as [top_complex]"
+          }
+        }
+      ]
+    }
+  }
+}

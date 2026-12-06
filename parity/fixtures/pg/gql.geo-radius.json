@@ -1,0 +1,52 @@
+{
+  "id": "gql.geo-radius",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.geo-radius",
+    "kind": "graphql",
+    "query": "{ SearchPublicPlaces(payload: { geo: { radius_pt: { long: -77.0365, lat: 38.8977, meters: 5000 } } }) { data { id name pt } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchPublicPlaces": {
+            "data": [
+              {
+                "id": 1,
+                "name": "white house",
+                "pt": {
+                  "type": "Point",
+                  "coordinates": [
+                    -77.0365,
+                    38.8977
+                  ]
+                }
+              },
+              {
+                "id": 2,
+                "name": "capitol",
+                "pt": {
+                  "type": "Point",
+                  "coordinates": [
+                    -77.0091,
+                    38.8899
+                  ]
+                }
+              }
+            ],
+            "sql": "select \"id\", \"name\", \"pt\" from \"public\".\"places\" where (\"pt\" && ST_Expand(ST_SetSRID(ST_MakePoint(-77.0365, 38.8977), 4326), 0.05828929570388453) and ST_DWithin(\"pt\"::geography, (ST_SetSRID(ST_MakePoint(-77.0365, 38.8977), 4326))::geography, 5000)) limit 100"
+          }
+        }
+      }
+    }
+  }
+}

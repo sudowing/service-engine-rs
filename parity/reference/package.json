@@ -1,0 +1,15 @@
+{
+  "name": "service-engine-parity-reference",
+  "private": true,
+  "description": "The published service-engine package (and its database drivers) that the parity harness records from",
+  "dependencies": {
+    "service-engine": "2.0.0",
+    "mysql2": "^3.24.6",
+    "oracledb": "^26.0.0",
+    "pg": "^8.23.1",
+    "tedious": "^20.4.3"
+  },
+  "allowScripts": {
+    "sqlite3@5.1.7": true
+  }
+}

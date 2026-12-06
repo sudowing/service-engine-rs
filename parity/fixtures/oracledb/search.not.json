@@ -1,0 +1,51 @@
+{
+  "id": "search.not",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.not",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_users",
+    "query": [
+      [
+        "handle.not",
+        "alpha"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select * from (select \"id\", \"handle\", \"email\", \"score\", \"active\" from \"PARITY\".\"users\" where (\"handle\" <> 'alpha') order by \"id\" asc) where rownum <= 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 2,
+          "handle": "bravo",
+          "email": "b@x.io",
+          "score": 2.5,
+          "active": 0
+        },
+        {
+          "id": 3,
+          "handle": "charlie",
+          "email": null,
+          "score": 3.5,
+          "active": 1
+        }
+      ]
+    }
+  }
+}

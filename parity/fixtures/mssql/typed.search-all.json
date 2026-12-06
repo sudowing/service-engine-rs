@@ -1,0 +1,109 @@
+{
+  "id": "typed.search-all",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.search-all",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_typed_values",
+    "query": [
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select top (100) [id], [c_bit], [c_tinyint], [c_smallint], [c_int], [c_bigint], [c_decimal], [c_numeric], [c_money], [c_smallmoney], [c_float], [c_real], [c_date], [c_datetime], [c_datetime2], [c_smalldatetime], [c_datetimeoffset], [c_time], [c_char], [c_varchar], [c_nchar], [c_nvarchar], [c_text], [c_ntext], [c_binary], [c_varbinary], [c_uniqueidentifier], [c_xml] from [dbo].[typed_values] order by [id] asc",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "c_bit": true,
+          "c_tinyint": 1,
+          "c_smallint": 2,
+          "c_int": 3,
+          "c_bigint": "9007199254740993",
+          "c_decimal": 1234.56,
+          "c_numeric": 99.5,
+          "c_money": 12.34,
+          "c_smallmoney": 1.25,
+          "c_float": 2.25,
+          "c_real": 1.5,
+          "c_date": "2024-01-02T00:00:00.000Z",
+          "c_datetime": "2024-01-02T03:04:05.000Z",
+          "c_datetime2": "2024-01-02T03:04:05.123Z",
+          "c_smalldatetime": "2024-01-02T03:04:00.000Z",
+          "c_datetimeoffset": "2024-01-02T03:04:05.000Z",
+          "c_time": "1970-01-01T03:04:05.000Z",
+          "c_char": "abc  ",
+          "c_varchar": "hello",
+          "c_nchar": "nc   ",
+          "c_nvarchar": "nvarchar",
+          "c_text": "some text",
+          "c_ntext": "some ntext",
+          "c_binary": {
+            "type": "Buffer",
+            "data": [
+              97,
+              98,
+              99,
+              100
+            ]
+          },
+          "c_varbinary": {
+            "type": "Buffer",
+            "data": [
+              222,
+              173,
+              190,
+              239
+            ]
+          },
+          "c_uniqueidentifier": "A0EEBC99-9C0B-1EF8-0B6D-6BB9BD380A11",
+          "c_xml": "<a>1</a>"
+        },
+        {
+          "id": 2,
+          "c_bit": null,
+          "c_tinyint": null,
+          "c_smallint": null,
+          "c_int": null,
+          "c_bigint": null,
+          "c_decimal": null,
+          "c_numeric": null,
+          "c_money": null,
+          "c_smallmoney": null,
+          "c_float": null,
+          "c_real": null,
+          "c_date": null,
+          "c_datetime": null,
+          "c_datetime2": null,
+          "c_smalldatetime": null,
+          "c_datetimeoffset": null,
+          "c_time": null,
+          "c_char": null,
+          "c_varchar": null,
+          "c_nchar": null,
+          "c_nvarchar": null,
+          "c_text": null,
+          "c_ntext": null,
+          "c_binary": null,
+          "c_varbinary": null,
+          "c_uniqueidentifier": null,
+          "c_xml": null
+        }
+      ]
+    }
+  }
+}

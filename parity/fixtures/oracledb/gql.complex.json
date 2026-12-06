@@ -1,0 +1,84 @@
+{
+  "id": "gql.complex",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.complex",
+    "kind": "graphql",
+    "query": "{ SearchParityI001PostCounts_subquery_ParityPosts(payload: { gt: { n: 0 } }, subquery: { payload: { user_id: 1 } }, options: { count: true }) { data { user_id n } sql count debug } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchParityI001PostCounts_subquery_ParityPosts": {
+            "data": [
+              {
+                "user_id": 1,
+                "n": 2
+              }
+            ],
+            "sql": "select * from (select \"user_id\", \"n\" from (select \"user_id\", count(\"id\") as \"n\" from (select \"id\", \"user_id\", \"title\", \"views\" from \"PARITY\".\"posts\" where (\"user_id\" = 1)) \"top_main\" group by \"user_id\") \"top_complex\" where (\"n\" > 0)) where rownum <= 100",
+            "count": 1,
+            "debug": {
+              "now": "<ts>",
+              "reqId": "<uuid>",
+              "input": {
+                "payload": {
+                  "gt": {
+                    "n": 0
+                  }
+                },
+                "context": {
+                  "fields": [
+                    "user_id",
+                    "n"
+                  ]
+                },
+                "options": {
+                  "count": true
+                },
+                "subPayload": {
+                  "payload": {
+                    "user_id": 1
+                  },
+                  "requestId": "<uuid>",
+                  "apiType": "GRAPHQL"
+                }
+              },
+              "serviceResponse": {
+                "result": {
+                  "query": [
+                    {
+                      "field": "n",
+                      "rawValue": 0,
+                      "operation": "gt",
+                      "type": "number",
+                      "value": 0
+                    }
+                  ],
+                  "context": {
+                    "fields": [
+                      "user_id",
+                      "n"
+                    ],
+                    "separator": ",",
+                    "statementContext": "and",
+                    "limit": 100
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

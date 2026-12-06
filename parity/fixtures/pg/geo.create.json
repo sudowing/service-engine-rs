@@ -1,0 +1,47 @@
+{
+  "id": "geo.create",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.create",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/public_places",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 10,
+      "name": "new",
+      "pt": "SRID=4326;POINT(1 2)"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into \"public\".\"places\" (\"id\", \"name\", \"pt\") values (10, 'new', 'SRID=4326;POINT(1 2)') returning \"area\", \"geog\", \"home_pt\", \"id\", \"multi_pt\", \"name\", \"pt\", \"pt_3857\", \"pt_nosrid\"",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "area": null,
+        "geog": null,
+        "home_pt": null,
+        "id": 10,
+        "multi_pt": null,
+        "name": "new",
+        "pt": {
+          "type": "Point",
+          "coordinates": [
+            1,
+            2
+          ]
+        },
+        "pt_3857": null,
+        "pt_nosrid": null
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "membership.create",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "membership.create",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/public_memberships",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "user_id": 3,
+      "group_id": 10,
+      "role": "member"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into \"public\".\"memberships\" (\"group_id\", \"role\", \"user_id\") values (10, 'member', 3) returning \"group_id\", \"role\", \"user_id\"",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "group_id": 10,
+        "role": "member",
+        "user_id": 3
+      }
+    }
+  }
+}

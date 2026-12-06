@@ -1,0 +1,35 @@
+{
+  "id": "gql.read",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.read",
+    "kind": "graphql",
+    "query": "query R($id: Float) { ReadDboUsers(payload: { id: $id }) { data { id handle } sql } }",
+    "variables": {
+      "id": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "ReadDboUsers": {
+            "data": {
+              "id": 1,
+              "handle": "alpha"
+            },
+            "sql": "select [id], [handle] from [dbo].[users] where [id] = 1"
+          }
+        }
+      }
+    }
+  }
+}

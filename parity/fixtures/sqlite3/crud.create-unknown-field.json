@@ -1,0 +1,51 @@
+{
+  "id": "crud.create-unknown-field",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-unknown-field",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/_users",
+    "body": {
+      "id": 108,
+      "handle": "x",
+      "nope": 1
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "id": 108,
+            "handle": "x",
+            "nope": 1
+          },
+          "details": [
+            {
+              "message": "\"nope\" is not allowed",
+              "path": [
+                "nope"
+              ],
+              "type": "object.unknown",
+              "context": {
+                "child": "nope",
+                "label": "nope",
+                "value": 1,
+                "key": "nope"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

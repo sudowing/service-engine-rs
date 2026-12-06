@@ -1,0 +1,62 @@
+{
+  "id": "audit.body-reports-json",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.body-reports-json",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/debug/se_parity_users",
+    "headers": {
+      "content-type": "application/reports+json"
+    },
+    "rawBody": "{\"handle\":\"zz\"}",
+    "note": "one of @koa/bodyparser 6's JSON types"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "now": "<ts>",
+        "reqId": "<uuid>",
+        "url": "/parity-app/debug/se_parity_users",
+        "record": false,
+        "method": "POST",
+        "category": "debug",
+        "resource": "se_parity_users",
+        "operation": "create",
+        "input": {
+          "payload": {
+            "handle": "zz"
+          },
+          "context": {},
+          "apiType": "REST"
+        },
+        "serviceResponse": {
+          "result": {
+            "context": {
+              "fields": [
+                "active",
+                "email",
+                "handle",
+                "id",
+                "score"
+              ],
+              "separator": ",",
+              "statementContext": "and"
+            },
+            "query": {
+              "handle": "zz"
+            },
+            "sqlString": "insert into `se_parity`.`users` (`handle`) values ('zz')"
+          }
+        }
+      }
+    }
+  }
+}

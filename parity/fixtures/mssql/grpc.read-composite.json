@@ -1,0 +1,21 @@
+{
+  "id": "grpc.read-composite",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.read-composite",
+    "kind": "grpc",
+    "method": "ReadDboMemberships",
+    "request": {
+      "user_id": 1,
+      "group_id": 10
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "user_id": 1,
+      "group_id": 10,
+      "role": "owner"
+    }
+  }
+}

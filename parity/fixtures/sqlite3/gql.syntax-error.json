@@ -1,0 +1,40 @@
+{
+  "id": "gql.syntax-error",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.syntax-error",
+    "kind": "graphql",
+    "query": "{ nope"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errors": [
+          {
+            "message": "Syntax Error: Expected Name, found <EOF>.",
+            "locations": [
+              {
+                "line": 1,
+                "column": 7
+              }
+            ],
+            "extensions": {
+              "code": "GRAPHQL_PARSE_FAILED",
+              "exception": {
+                "stacktrace": "<stack>"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

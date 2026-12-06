@@ -1,0 +1,29 @@
+{
+  "id": "pseries.gql.mutation-sql-only",
+  "corpus": "97-pseries.json",
+  "request": {
+    "id": "pseries.gql.mutation-sql-only",
+    "kind": "graphql",
+    "query": "mutation { UpdatePublicUsers(keys: { id: 2 }, payload: { handle: \"sqlonly\" }) { sql } }",
+    "note": "P6: writes although only sql is selected"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "UpdatePublicUsers": {
+            "sql": "update \"public\".\"users\" set \"handle\" = 'sqlonly' where \"id\" = 2 returning \"active\", \"email\", \"handle\", \"id\", \"score\""
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "grpc.update-no-keys",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.update-no-keys",
+    "kind": "grpc",
+    "method": "UpdateUsers",
+    "request": {
+      "payload": {
+        "handle": "zz"
+      }
+    }
+  },
+  "response": {
+    "ok": false,
+    "code": 3,
+    "details": {
+      "message": "BAD_REQUEST",
+      "detail": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "handle": "zz"
+          },
+          "details": [
+            {
+              "message": "\"id\" is required",
+              "path": [
+                "id"
+              ],
+              "type": "any.required",
+              "context": {
+                "label": "id",
+                "key": "id"
+              }
+            }
+          ]
+        }
+      },
+      "reqId": "<uuid>"
+    }
+  }
+}

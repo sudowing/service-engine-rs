@@ -1,0 +1,52 @@
+{
+  "id": "audit.body-constructor-key",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.body-constructor-key",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/debug/_users",
+    "headers": {
+      "content-type": "application/json"
+    },
+    "rawBody": "{\"constructor\":{\"prototype\":{}}}"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "constructor": {
+              "prototype": {}
+            }
+          },
+          "details": [
+            {
+              "message": "\"constructor\" is not allowed",
+              "path": [
+                "constructor"
+              ],
+              "type": "object.unknown",
+              "context": {
+                "child": "constructor",
+                "label": "constructor",
+                "value": {
+                  "prototype": {}
+                },
+                "key": "constructor"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

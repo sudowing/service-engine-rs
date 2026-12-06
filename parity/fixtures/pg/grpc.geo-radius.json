@@ -1,0 +1,76 @@
+{
+  "id": "grpc.geo-radius",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.geo-radius",
+    "kind": "grpc",
+    "method": "SearchPublicPlaces",
+    "request": {
+      "payload": {
+        "geo": {
+          "radius_pt": {
+            "long": -77.0365,
+            "lat": 38.8977,
+            "meters": 5000
+          }
+        }
+      },
+      "context": {
+        "fields": "id,name,pt"
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "id": 1,
+          "name": "white house",
+          "pt": {
+            "fields": {
+              "type": {
+                "stringValue": "Point"
+              },
+              "coordinates": {
+                "listValue": {
+                  "values": [
+                    {
+                      "numberValue": -77.0365
+                    },
+                    {
+                      "numberValue": 38.8977
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 2,
+          "name": "capitol",
+          "pt": {
+            "fields": {
+              "type": {
+                "stringValue": "Point"
+              },
+              "coordinates": {
+                "listValue": {
+                  "values": [
+                    {
+                      "numberValue": -77.0091
+                    },
+                    {
+                      "numberValue": 38.8899
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

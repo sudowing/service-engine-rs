@@ -1,0 +1,50 @@
+{
+  "id": "gql.search-like",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-like",
+    "kind": "graphql",
+    "query": "{ SearchDboUsers(payload: { like: { handle: \"%a%\" } }, context: { orderBy: \"id\" }) { data { id handle } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchDboUsers": {
+            "data": [
+              {
+                "id": 1,
+                "handle": "alpha"
+              },
+              {
+                "id": 2,
+                "handle": "bravo"
+              },
+              {
+                "id": 3,
+                "handle": "charlie"
+              },
+              {
+                "id": 105,
+                "handle": "india"
+              },
+              {
+                "id": 113,
+                "handle": "lima"
+              }
+            ],
+            "sql": "select top (100) [id], [handle] from [dbo].[users] where ([handle] like '%a%') order by [id] asc"
+          }
+        }
+      }
+    }
+  }
+}

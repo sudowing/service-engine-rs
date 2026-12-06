@@ -1,0 +1,47 @@
+{
+  "id": "geo.multipoint-column",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.multipoint-column",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_places",
+    "query": [
+      [
+        "multi_pt.geo_bbox",
+        "-78,38,-76,40"
+      ],
+      [
+        "|fields",
+        "id,multi_pt"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "multi_pt",
+            "error": "'geo_bbox' operation not supported on 'multi_pt' (not a geometry column)"
+          }
+        ]
+      }
+    }
+  }
+}

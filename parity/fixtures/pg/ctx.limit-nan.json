@@ -1,0 +1,43 @@
+{
+  "id": "ctx.limit-nan",
+  "corpus": "20-rest-context.json",
+  "request": {
+    "id": "ctx.limit-nan",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_users",
+    "query": [
+      [
+        "|limit",
+        "abc"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "limit",
+            "error": "'limit' must be a whole number of 1 or more (received \"abc\"). Values above 100 are capped at 100."
+          }
+        ]
+      }
+    }
+  }
+}

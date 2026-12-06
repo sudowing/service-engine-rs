@@ -1,0 +1,57 @@
+{
+  "id": "typed.read-nulls",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.read-nulls",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_typed_values/record",
+    "query": [
+      [
+        "id",
+        "2"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "id": 2,
+        "c_bit": null,
+        "c_tinyint": null,
+        "c_smallint": null,
+        "c_int": null,
+        "c_bigint": null,
+        "c_decimal": null,
+        "c_numeric": null,
+        "c_money": null,
+        "c_smallmoney": null,
+        "c_float": null,
+        "c_real": null,
+        "c_date": null,
+        "c_datetime": null,
+        "c_datetime2": null,
+        "c_smalldatetime": null,
+        "c_datetimeoffset": null,
+        "c_time": null,
+        "c_char": null,
+        "c_varchar": null,
+        "c_nchar": null,
+        "c_nvarchar": null,
+        "c_text": null,
+        "c_ntext": null,
+        "c_binary": null,
+        "c_varbinary": null,
+        "c_uniqueidentifier": null,
+        "c_xml": null
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "gql.search-no-data",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-no-data",
+    "kind": "graphql",
+    "query": "{ SearchSeParityUsers(payload: { equal: { id: 1 } }) { sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchSeParityUsers": {
+            "sql": "select `active`, `email`, `handle`, `id`, `score` from `se_parity`.`users` where (`id` = 1) limit 100"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "grpc.typed-search",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.typed-search",
+    "kind": "grpc",
+    "method": "SearchPublicTypedValues",
+    "request": {
+      "context": {
+        "orderBy": "id"
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "c_bigint": "9007199254740993",
+          "c_bigserial": "1",
+          "c_bit": "101",
+          "c_boolean": true,
+          "c_bytea": "ޭ��",
+          "c_char": "abc  ",
+          "c_cidr": "10.0.0.0/8",
+          "c_date": "Tue Jan 02 2024 00:00:00 GMT+0000 (Coordinated Universal Time)",
+          "c_daterange": "[2024-01-01,2024-02-01)",
+          "c_double": "2.25",
+          "c_inet": "10.1.2.3",
+          "c_int4range": "[1,10)",
+          "c_int8range": "[1,10)",
+          "c_int_array": "1,2,3",
+          "c_integer": 2,
+          "c_interval": "[object Object]",
+          "c_json": {
+            "structValue": {
+              "fields": {
+                "a": {
+                  "numberValue": 1
+                }
+              }
+            }
+          },
+          "c_jsonb": {
+            "structValue": {
+              "fields": {
+                "b": {
+                  "listValue": {
+                    "values": [
+                      {
+                        "numberValue": 1
+                      },
+                      {
+                        "numberValue": 2
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "c_macaddr": "08:00:2b:01:02:03",
+          "c_money": "$12.34",
+          "c_mood": "happy",
+          "c_name": "aname",
+          "c_numeric": "1234.56",
+          "c_numrange": "<NaN>",
+          "c_oid": 1234,
+          "c_real": "1.5",
+          "c_serial": 1,
+          "c_smallint": 1,
+          "c_smallserial": 1,
+          "c_text": "some text",
+          "c_text_array": "x,y",
+          "c_time": "03:04:05",
+          "c_timestamp": "Tue Jan 02 2024 03:04:05 GMT+0000 (Coordinated Universal Time)",
+          "c_timestamptz": "Tue Jan 02 2024 03:04:05 GMT+0000 (Coordinated Universal Time)",
+          "c_tsrange": "[\"2024-01-01 00:00:00\",\"2024-02-01 00:00:00\")",
+          "c_tsvector": "'a' 'cat' 'fat'",
+          "c_uuid": "a0eebc99-9c0b-1ef8-0b6d-6bb9bd380a11",
+          "c_varbit": "11",
+          "c_varchar": "hello",
+          "c_xml": "<a>1</a>",
+          "id": 1
+        },
+        {
+          "c_bigserial": "2",
+          "c_serial": 2,
+          "c_smallserial": 2,
+          "id": 2
+        },
+        {
+          "c_bigserial": "3",
+          "c_serial": 3,
+          "c_smallserial": 3,
+          "id": 3
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "search.null-empty-value",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.null-empty-value",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_users",
+    "query": [
+      [
+        "email.null",
+        ""
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "note": "P-110"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select top (100) [id], [handle], [email], [score], [active] from [dbo].[users] where ([email] is null)",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 3,
+          "handle": "charlie",
+          "email": null,
+          "score": 3.5,
+          "active": true
+        }
+      ]
+    }
+  }
+}

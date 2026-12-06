@@ -1,0 +1,25 @@
+{
+  "cases": [
+    { "id": "route.unknown-category", "kind": "rest", "method": "GET", "path": "/{app}/nope/{R:users}" },
+    { "id": "route.unknown-resource", "kind": "rest", "method": "GET", "path": "/{app}/service/nope" },
+    { "id": "route.post-record", "kind": "rest", "method": "POST", "path": "/{app}/service/{R:users}/record", "body": { "id": 1 } },
+    { "id": "route.record-trailing-slash", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:users}/record/", "query": [["id", "1"]] },
+    { "id": "route.hidden-search", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:hidden_items}" },
+    { "id": "route.hidden-read", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:hidden_items}/record", "query": [["id", "1"]] },
+    { "id": "route.readonly-create", "kind": "rest", "method": "POST", "path": "/{app}/service/{R:ro_items}", "body": { "id": 2, "name": "x" } },
+    { "id": "route.readonly-read", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:ro_items}/record", "query": [["id", "1"]] },
+    { "id": "route.readonly-update", "kind": "rest", "method": "PUT", "path": "/{app}/service/{R:ro_items}/record", "query": [["id", "1"]], "body": { "name": "y" } },
+    { "id": "route.readonly-delete", "kind": "rest", "method": "DELETE", "path": "/{app}/service/{R:ro_items}/record", "query": [["id", "1"]] },
+    { "id": "route.view-create", "kind": "rest", "method": "POST", "path": "/{app}/service/{R:v_users}", "body": { "id": 9, "handle": "x" } },
+    { "id": "route.view-record", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:v_users}/record", "query": [["id", "1"]] },
+    { "id": "route.unkeyed-read", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:logs}/record", "query": [["msg", "m1"]] },
+    { "id": "route.unkeyed-update", "kind": "rest", "method": "PUT", "path": "/{app}/service/{R:logs}/record", "query": [["msg", "m1"]], "body": { "level": 9 } },
+    { "id": "route.unkeyed-delete", "kind": "rest", "method": "DELETE", "path": "/{app}/service/{R:logs}/record", "query": [["msg", "m1"]] },
+    { "id": "route.complex-create", "kind": "rest", "method": "POST", "path": "/{app}/service/{R:i001_post_counts:posts}", "body": { "user_id": 9, "n": 1 } },
+    { "id": "route.complex-record", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}/record", "query": [["user_id", "1"]] },
+    { "id": "route.complex-held-back", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:ro_items:hidden_items}" },
+    { "id": "route.no-app-prefix", "kind": "rest", "method": "GET", "path": "/service/{R:users}" },
+    { "id": "route.wrong-app", "kind": "rest", "method": "GET", "path": "/other-app/service/{R:users}" },
+    { "id": "route.percent-encoded-resource", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts}%3A{R:posts}", "headers": { "x-get-sql": "1" } }
+  ]
+}

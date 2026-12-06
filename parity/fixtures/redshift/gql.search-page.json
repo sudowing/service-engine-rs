@@ -1,0 +1,33 @@
+{
+  "id": "gql.search-page",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-page",
+    "kind": "graphql",
+    "query": "{ SearchPublicUsers(context: { page: 2, limit: 1, orderBy: \"id\" }) { data { id } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchPublicUsers": {
+            "data": [
+              {
+                "id": 2
+              }
+            ],
+            "sql": "select \"id\" from \"public\".\"users\" order by \"id\" asc limit 1 offset 1"
+          }
+        }
+      }
+    }
+  }
+}

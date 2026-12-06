@@ -1,0 +1,71 @@
+{
+  "id": "grpc.search-empty-request",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.search-empty-request",
+    "kind": "grpc",
+    "method": "SearchUsers",
+    "request": {},
+    "unorderedRows": true
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "active": false,
+          "email": "b@x.io",
+          "handle": "bravo",
+          "id": 2,
+          "score": 2
+        },
+        {
+          "active": false,
+          "email": "q@x.io",
+          "handle": "via-query",
+          "id": 100,
+          "score": 5
+        },
+        {
+          "active": true,
+          "email": "a@x.io",
+          "handle": "alpha",
+          "id": 1,
+          "score": 1
+        },
+        {
+          "active": true,
+          "handle": "charlie",
+          "id": 3,
+          "score": 3
+        },
+        {
+          "active": true,
+          "handle": "kilo",
+          "id": 112
+        },
+        {
+          "active": true,
+          "handle": "lima",
+          "id": 113
+        },
+        {
+          "handle": "echo",
+          "id": 101
+        },
+        {
+          "handle": "hotel",
+          "id": 104
+        },
+        {
+          "handle": "india",
+          "id": 105
+        },
+        {
+          "handle": "juliet",
+          "id": 111
+        }
+      ]
+    }
+  }
+}

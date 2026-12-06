@@ -1,0 +1,12 @@
+{
+  "name": "service-engine-parity",
+  "private": true,
+  "description": "Golden-fixture parity harness: records the Node service-engine and replays the corpus against any implementation",
+  "type": "module",
+  "bin": { "parity": "./bin/parity.mjs" },
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "record": "node bin/parity.mjs record --dialect all",
+    "compare": "node bin/parity.mjs compare"
+  }
+}

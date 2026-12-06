@@ -1,0 +1,48 @@
+{
+  "id": "crud.create-bad-type",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-bad-type",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/public_users",
+    "body": {
+      "id": "x",
+      "handle": "x"
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "id": "x",
+            "handle": "x"
+          },
+          "details": [
+            {
+              "message": "\"id\" must be a number",
+              "path": [
+                "id"
+              ],
+              "type": "number.base",
+              "context": {
+                "label": "id",
+                "value": "x",
+                "key": "id"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

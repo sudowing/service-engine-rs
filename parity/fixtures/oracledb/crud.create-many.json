@@ -1,0 +1,33 @@
+{
+  "id": "crud.create-many",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-many",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/PARITY_users",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": [
+      {
+        "id": 102,
+        "handle": "foxtrot"
+      },
+      {
+        "id": 103,
+        "handle": "golf"
+      }
+    ]
+  },
+  "response": {
+    "status": 204,
+    "headers": {
+      "x-request-id": "<uuid>",
+      "x-sql": "begin execute immediate 'insert into \"PARITY\".\"users\" (\"handle\", \"id\") values (:1, :2)' using 'foxtrot', 102; execute immediate 'insert into \"PARITY\".\"users\" (\"handle\", \"id\") values (:1, :2)' using 'golf', 103;end;",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": null
+  }
+}

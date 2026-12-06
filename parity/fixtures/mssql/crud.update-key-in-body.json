@@ -1,0 +1,36 @@
+{
+  "id": "crud.update-key-in-body",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.update-key-in-body",
+    "kind": "rest",
+    "method": "PUT",
+    "path": "/parity-app/service/dbo_users/record",
+    "query": [
+      [
+        "id",
+        "100"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 999,
+      "email": "new@x.io"
+    }
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "update [dbo].[users] set [email] = 'new@x.io' output inserted.[id], inserted.[handle], inserted.[email], inserted.[score], inserted.[active] where [id] = 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "text": "Not Found"
+    }
+  }
+}

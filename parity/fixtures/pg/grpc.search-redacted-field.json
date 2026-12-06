@@ -1,0 +1,32 @@
+{
+  "id": "grpc.search-redacted-field",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.search-redacted-field",
+    "kind": "grpc",
+    "method": "SearchPublicUsers",
+    "request": {
+      "context": {
+        "fields": "id,secret",
+        "orderBy": "id"
+      }
+    }
+  },
+  "response": {
+    "ok": false,
+    "code": 3,
+    "details": {
+      "message": "BAD_REQUEST",
+      "detail": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "fields",
+            "error": "'fields' in context does not support submitted fields: secret"
+          }
+        ]
+      },
+      "reqId": "<uuid>"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ctx.fields-redacted",
+  "corpus": "20-rest-context.json",
+  "request": {
+    "id": "ctx.fields-redacted",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_users",
+    "query": [
+      [
+        "|fields",
+        "id,secret"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "note": "P-117 leak"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "fields",
+            "error": "'fields' in context does not support submitted fields: secret"
+          }
+        ]
+      }
+    }
+  }
+}

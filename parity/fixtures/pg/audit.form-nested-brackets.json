@@ -1,0 +1,64 @@
+{
+  "id": "audit.form-nested-brackets",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.form-nested-brackets",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/debug/public_users",
+    "headers": {
+      "content-type": "application/x-www-form-urlencoded"
+    },
+    "rawBody": "a[b[c]]=1&a[21]=2&a[0]=3&a[x]=4&a[x]=5"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "a": {
+              "0": "3",
+              "21": "2",
+              "b[c]": "1",
+              "x": [
+                "4",
+                "5"
+              ]
+            }
+          },
+          "details": [
+            {
+              "message": "\"a\" is not allowed",
+              "path": [
+                "a"
+              ],
+              "type": "object.unknown",
+              "context": {
+                "child": "a",
+                "label": "a",
+                "value": {
+                  "0": "3",
+                  "21": "2",
+                  "b[c]": "1",
+                  "x": [
+                    "4",
+                    "5"
+                  ]
+                },
+                "key": "a"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

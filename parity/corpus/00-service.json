@@ -1,0 +1,31 @@
+{
+  "cases": [
+    { "id": "svc.healthz", "kind": "rest", "method": "GET", "path": "/healthz" },
+    { "id": "svc.healthz.head", "kind": "rest", "method": "HEAD", "path": "/healthz" },
+    { "id": "svc.openapi", "kind": "rest", "method": "GET", "path": "/openapi" },
+    { "id": "svc.openapi.debug", "kind": "rest", "method": "GET", "path": "/openapi", "query": [["debug", "1"]] },
+    { "id": "svc.openapi.debug-empty", "kind": "rest", "method": "GET", "path": "/openapi", "query": [["debug", ""]] },
+    { "id": "svc.proto", "kind": "rest", "method": "GET", "path": "/proto" },
+    { "id": "svc.schema", "kind": "rest", "method": "GET", "path": "/schema" },
+    { "id": "svc.resources", "kind": "rest", "method": "GET", "path": "/resources" },
+    { "id": "svc.db_resources", "kind": "rest", "method": "GET", "path": "/db_resources" },
+    { "id": "svc.db_resources.one", "kind": "rest", "method": "GET", "path": "/db_resources", "query": [["resource", "{R:users}"]] },
+    { "id": "svc.db_resources.complex", "kind": "rest", "method": "GET", "path": "/db_resources", "query": [["resource", "{R:i001_post_counts:posts}"]] },
+    { "id": "svc.db_resources.hidden", "kind": "rest", "method": "GET", "path": "/db_resources", "query": [["resource", "{R:hidden_items}"]], "note": "unpublished resource -> full map" },
+    { "id": "svc.db_resources.raw", "kind": "rest", "method": "GET", "path": "/db_resources/raw" },
+    { "id": "svc.unknown-path", "kind": "rest", "method": "GET", "path": "/nope" },
+    { "id": "svc.post-healthz", "kind": "rest", "method": "POST", "path": "/healthz", "note": "allowedMethods -> 405" },
+    { "id": "svc.options.app-route", "kind": "rest", "method": "OPTIONS", "path": "/healthz" },
+    { "id": "svc.options.service-route", "kind": "rest", "method": "OPTIONS", "path": "/{app}/service/{R:users}" },
+    { "id": "svc.method-not-allowed", "kind": "rest", "method": "PATCH", "path": "/{app}/service/{R:users}" },
+    { "id": "svc.cors.preflight", "kind": "rest", "method": "OPTIONS", "path": "/healthz", "headers": { "origin": "http://example.com", "access-control-request-method": "GET", "access-control-request-headers": "x-get-sql" } },
+    { "id": "svc.cors.simple", "kind": "rest", "method": "GET", "path": "/healthz", "headers": { "origin": "http://example.com" } },
+    { "id": "svc.gzip", "kind": "rest", "method": "GET", "path": "/openapi", "headers": { "accept-encoding": "gzip" } },
+    { "id": "svc.br", "kind": "rest", "method": "GET", "path": "/openapi", "headers": { "accept-encoding": "br" } },
+    { "id": "svc.small-not-compressed", "kind": "rest", "method": "GET", "path": "/healthz", "headers": { "accept-encoding": "gzip" } },
+    { "id": "svc.apollo-health", "kind": "rest", "method": "GET", "path": "/.well-known/apollo/server-health" },
+    { "id": "svc.body-parse-error", "kind": "rest", "method": "POST", "path": "/{app}/service/{R:users}", "headers": { "content-type": "application/json" }, "rawBody": "{bad" },
+    { "id": "svc.body-json-string", "kind": "rest", "method": "POST", "path": "/{app}/service/{R:users}", "headers": { "content-type": "application/json" }, "rawBody": "\"str\"" },
+    { "id": "svc.body-text-plain", "kind": "rest", "method": "POST", "path": "/{app}/service/{R:users}", "headers": { "content-type": "text/plain", "x-get-sql": "1" }, "rawBody": "id=1" }
+  ]
+}

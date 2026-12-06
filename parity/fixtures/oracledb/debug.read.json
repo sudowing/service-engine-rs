@@ -1,0 +1,67 @@
+{
+  "id": "debug.read",
+  "corpus": "70-rest-debug.json",
+  "request": {
+    "id": "debug.read",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/debug/PARITY_users/record",
+    "query": [
+      [
+        "id",
+        "1"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"id\", \"handle\", \"email\", \"score\", \"active\" from \"PARITY\".\"users\" where \"id\" = 1",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "now": "<ts>",
+        "reqId": "<uuid>",
+        "url": "/parity-app/debug/PARITY_users/record?id=1",
+        "record": true,
+        "method": "GET",
+        "category": "debug",
+        "resource": "PARITY_users",
+        "operation": "read",
+        "input": {
+          "payload": {
+            "id": "1"
+          },
+          "context": {},
+          "apiType": "REST"
+        },
+        "serviceResponse": {
+          "result": {
+            "context": {
+              "fields": [
+                "id",
+                "handle",
+                "email",
+                "score",
+                "active"
+              ],
+              "separator": ",",
+              "statementContext": "and"
+            },
+            "query": {
+              "id": 1
+            },
+            "sqlString": "select \"id\", \"handle\", \"email\", \"score\", \"active\" from \"PARITY\".\"users\" where \"id\" = 1"
+          }
+        }
+      }
+    }
+  }
+}

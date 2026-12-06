@@ -1,0 +1,81 @@
+{
+  "id": "debug.create-many",
+  "corpus": "70-rest-debug.json",
+  "request": {
+    "id": "debug.create-many",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/debug/_users",
+    "body": [
+      {
+        "id": 201,
+        "handle": "a"
+      },
+      {
+        "id": 202,
+        "handle": "b"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "now": "<ts>",
+        "reqId": "<uuid>",
+        "url": "/parity-app/debug/_users",
+        "record": false,
+        "method": "POST",
+        "category": "debug",
+        "resource": "_users",
+        "operation": "create",
+        "input": {
+          "payload": [
+            {
+              "id": 201,
+              "handle": "a"
+            },
+            {
+              "id": 202,
+              "handle": "b"
+            }
+          ],
+          "context": {},
+          "apiType": "REST"
+        },
+        "serviceResponse": {
+          "result": {
+            "context": {
+              "fields": [
+                "active",
+                "email",
+                "handle",
+                "id",
+                "score"
+              ],
+              "separator": ",",
+              "statementContext": "and"
+            },
+            "query": [
+              {
+                "id": 201,
+                "handle": "a"
+              },
+              {
+                "id": 202,
+                "handle": "b"
+              }
+            ],
+            "sqlString": "insert into `users` (`handle`, `id`) select 'a' as `handle`, 201 as `id` union all select 'b' as `handle`, 202 as `id`"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "crud.create",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/public_users",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 100,
+      "handle": "delta",
+      "email": "d@x.io",
+      "score": 4.5,
+      "active": true,
+      "secret": "s4"
+    }
+  },
+  "response": {
+    "status": 204,
+    "headers": {
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into \"public\".\"users\" (\"active\", \"email\", \"handle\", \"id\", \"score\", \"secret\") values (true, 'd@x.io', 'delta', 100, 4.5, 's4')",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": null
+  }
+}

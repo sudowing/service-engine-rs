@@ -1,0 +1,40 @@
+{
+  "id": "membership.read",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "membership.read",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_memberships/record",
+    "query": [
+      [
+        "user_id",
+        "1"
+      ],
+      [
+        "group_id",
+        "10"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select [user_id], [group_id], [role] from [dbo].[memberships] where [user_id] = 1 and [group_id] = 10",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "user_id": 1,
+        "group_id": 10,
+        "role": "owner"
+      }
+    }
+  }
+}

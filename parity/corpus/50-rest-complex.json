@@ -1,0 +1,25 @@
+{
+  "cases": [
+    { "id": "complex.search", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}", "query": [["|orderBy", "user_id"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.filter-top", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}", "query": [["n.gt", "1"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.filter-sub", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}", "query": [[">user_id", "1"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.filter-sub-op", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}", "query": [[">views.gt", "1"], ["|orderBy", "user_id"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.sub-separator", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}", "query": [[">title.in", "p1|p3"], ["]separator", "|"], ["|orderBy", "user_id"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.sub-seperator-legacy", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}", "query": [[">title.in", "p1|p3"], ["]seperator", "|"], ["|orderBy", "user_id"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.order-calculated", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}", "query": [["|orderBy", "n:desc"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.fields", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}", "query": [["|fields", "user_id"], ["|orderBy", "user_id"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.page", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}", "query": [["|limit", "1"], ["|page", "2"], ["|orderBy", "user_id"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.count-with-sub-filter", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}", "query": [[">user_id", "1"]], "headers": { "x-get-count": "1", "x-get-sql": "1" }, "note": "P-089" },
+    { "id": "complex.sub-unknown-field", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}", "query": [[">nope", "1"]] },
+    { "id": "complex.sub-bad-value", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}", "query": [[">user_id", "abc"]] },
+    { "id": "complex.sub-fields", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}", "query": [["]fields", "user_id"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.sub-limit-ignored", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}", "query": [["]limit", "1"], ["]orderBy", "id"], ["|orderBy", "user_id"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.sub-middleware", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:i001_post_counts:posts}", "query": [[">title", "magic"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.prefixes-on-plain-resource", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:users}", "query": [[">id", "1"]] },
+    { "id": "complex.posts.search", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:posts:posts}", "query": [["|orderBy", "id"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.posts.calculated-filter", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:posts:posts}", "query": [["title", "p1"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.posts.sub-filter", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:posts:posts}", "query": [[">views.gt", "0"], ["|orderBy", "id"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.posts.top-middleware-not-applied", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:posts:posts}", "query": [["title", "magic"]], "headers": { "x-get-sql": "1" } },
+    { "id": "complex.posts.count", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:posts:posts}", "query": [["|limit", "1"]], "headers": { "x-get-count": "1" } }
+  ]
+}

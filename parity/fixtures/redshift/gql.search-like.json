@@ -1,0 +1,50 @@
+{
+  "id": "gql.search-like",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-like",
+    "kind": "graphql",
+    "query": "{ SearchPublicUsers(payload: { like: { handle: \"%a%\" } }, context: { orderBy: \"id\" }) { data { id handle } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchPublicUsers": {
+            "data": [
+              {
+                "id": 1,
+                "handle": "alpha"
+              },
+              {
+                "id": 2,
+                "handle": "bravo"
+              },
+              {
+                "id": 3,
+                "handle": "charlie"
+              },
+              {
+                "id": 100,
+                "handle": "via-query"
+              },
+              {
+                "id": 105,
+                "handle": "india"
+              }
+            ],
+            "sql": "select \"id\", \"handle\" from \"public\".\"users\" where (\"handle\" like '%a%') order by \"id\" asc limit 100"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "grpc.read-no-key",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.read-no-key",
+    "kind": "grpc",
+    "method": "ReadParityUsers",
+    "request": {}
+  },
+  "response": {
+    "ok": false,
+    "code": 3,
+    "details": {
+      "message": "BAD_REQUEST",
+      "detail": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {},
+          "details": [
+            {
+              "message": "\"id\" is required",
+              "path": [
+                "id"
+              ],
+              "type": "any.required",
+              "context": {
+                "label": "id",
+                "key": "id"
+              }
+            }
+          ]
+        }
+      },
+      "reqId": "<uuid>"
+    }
+  }
+}

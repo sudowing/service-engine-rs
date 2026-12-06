@@ -1,0 +1,50 @@
+{
+  "id": "crud.create-duplicate-many",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-duplicate-many",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/PARITY_users",
+    "body": [
+      {
+        "id": 1,
+        "handle": "dup"
+      },
+      {
+        "id": 2,
+        "handle": "dup"
+      }
+    ]
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "error": {
+            "offset": 0,
+            "errorNum": 1,
+            "isRecoverable": false,
+            "code": "ORA-00001"
+          },
+          "request_detail": {
+            "category": "service",
+            "resource": "PARITY_users",
+            "method": "POST",
+            "record": false,
+            "reqId": "<uuid>",
+            "operation": "create",
+            "sql": "begin execute immediate 'insert into \"PARITY\".\"users\" (\"handle\", \"id\") values (:1, :2)' using 'dup', 1; execute immediate 'insert into \"PARITY\".\"users\" (\"handle\", \"id\") values (:1, :2)' using 'dup', 2;end;"
+          }
+        }
+      ]
+    }
+  }
+}

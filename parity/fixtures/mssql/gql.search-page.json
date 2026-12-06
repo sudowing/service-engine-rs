@@ -1,0 +1,33 @@
+{
+  "id": "gql.search-page",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-page",
+    "kind": "graphql",
+    "query": "{ SearchDboUsers(context: { page: 2, limit: 1, orderBy: \"id\" }) { data { id } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchDboUsers": {
+            "data": [
+              {
+                "id": 2
+              }
+            ],
+            "sql": "select [id] from [dbo].[users] order by [id] asc offset 1 rows fetch next 1 rows only"
+          }
+        }
+      }
+    }
+  }
+}

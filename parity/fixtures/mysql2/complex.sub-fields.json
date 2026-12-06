@@ -1,0 +1,51 @@
+{
+  "id": "complex.sub-fields",
+  "corpus": "50-rest-complex.json",
+  "request": {
+    "id": "complex.sub-fields",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_i001_post_counts:se_parity_posts",
+    "query": [
+      [
+        "]fields",
+        "user_id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select `n`, `user_id` from (select count(id) as `n`, `user_id` from (select `user_id` from `se_parity`.`posts`) as `top_main` group by `user_id`) as `top_complex` limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "error": {
+            "code": "ER_BAD_FIELD_ERROR",
+            "errno": 1054,
+            "sqlState": "42S22",
+            "sqlMessage": "Unknown column 'id' in 'field list'",
+            "sql": "select `n`, `user_id` from (select count(id) as `n`, `user_id` from (select `user_id` from `se_parity`.`posts`) as `top_main` group by `user_id`) as `top_complex` limit 100"
+          },
+          "request_detail": {
+            "category": "service",
+            "resource": "se_parity_i001_post_counts:se_parity_posts",
+            "method": "GET",
+            "record": false,
+            "reqId": "<uuid>",
+            "operation": "search",
+            "sql": "select `n`, `user_id` from (select count(id) as `n`, `user_id` from (select `user_id` from `se_parity`.`posts`) as `top_main` group by `user_id`) as `top_complex` limit 100"
+          }
+        }
+      ]
+    }
+  }
+}

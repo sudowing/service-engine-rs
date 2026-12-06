@@ -1,0 +1,53 @@
+{
+  "id": "crud.create-boolean-number",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-boolean-number",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/public_users",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 113,
+      "handle": "lima",
+      "active": 1
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "id": 113,
+            "handle": "lima",
+            "active": 1
+          },
+          "details": [
+            {
+              "message": "\"active\" must be a boolean",
+              "path": [
+                "active"
+              ],
+              "type": "boolean.base",
+              "context": {
+                "label": "active",
+                "value": 1,
+                "key": "active"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

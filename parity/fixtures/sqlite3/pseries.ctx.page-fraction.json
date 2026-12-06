@@ -1,0 +1,41 @@
+{
+  "id": "pseries.ctx.page-fraction",
+  "corpus": "97-pseries.json",
+  "request": {
+    "id": "pseries.ctx.page-fraction",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/_users",
+    "query": [
+      [
+        "|page",
+        "2.5"
+      ],
+      [
+        "|limit",
+        "2"
+      ]
+    ],
+    "note": "P8"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "page",
+            "error": "'page' must be a whole number of 1 or more (received \"2.5\"). Pages start at 1."
+          }
+        ]
+      }
+    }
+  }
+}

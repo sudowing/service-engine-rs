@@ -1,0 +1,42 @@
+{
+  "id": "crud.read-extra-filter-hit",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.read-extra-filter-hit",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_users/record",
+    "query": [
+      [
+        "id",
+        "1"
+      ],
+      [
+        "handle",
+        "alpha"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"id\", \"handle\", \"email\", \"score\", \"active\" from \"PARITY\".\"users\" where \"id\" = 1 and \"handle\" = 'alpha'",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "id": 1,
+        "handle": "alpha",
+        "email": "a@x.io",
+        "score": 1.5,
+        "active": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+# Databases for the parity harness (Docker / Podman users).
+# Same images, ports and credentials as service-engine's
+# scripts/test-databases.mjs, which `parity db up` uses (it also drives
+# Apple's `container` runtime). After `docker compose up -d`, run
+# `node parity/bin/parity.mjs db prepare --dialect all`.
+#
+# SQLite needs no container. The Redshift dialect runs against the
+# Postgres container (there is no local Redshift).
+services:
+  se-pg:
+    image: docker.io/postgis/postgis:17-3.5
+    platform: linux/amd64 # no arm64 image is published
+    ports: ["15432:5432"]
+    environment:
+      POSTGRES_PASSWORD: sepass
+      POSTGRES_DB: se
+    mem_limit: 2g
+  se-mysql:
+    image: docker.io/library/mysql:8.4
+    ports: ["13306:3306"]
+    environment:
+      MYSQL_ROOT_PASSWORD: sepass
+      MYSQL_DATABASE: se
+    mem_limit: 2g
+  se-mssql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    platform: linux/amd64
+    ports: ["11433:1433"]
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "Se_Pass_2026!"
+    mem_limit: 4g
+  se-oracle:
+    image: docker.io/gvenzl/oracle-free:23-slim
+    ports: ["11521:1521"]
+    environment:
+      ORACLE_PASSWORD: sepass
+      APP_USER: se
+      APP_USER_PASSWORD: sepass
+    mem_limit: 4g

@@ -1,0 +1,41 @@
+{
+  "id": "pseries.ctx.repeated-limit",
+  "corpus": "97-pseries.json",
+  "request": {
+    "id": "pseries.ctx.repeated-limit",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/_users",
+    "query": [
+      [
+        "|limit",
+        "1"
+      ],
+      [
+        "|limit",
+        "2"
+      ]
+    ],
+    "note": "P12"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "limit",
+            "error": "'limit' was sent more than once; it takes a single value"
+          }
+        ]
+      }
+    }
+  }
+}

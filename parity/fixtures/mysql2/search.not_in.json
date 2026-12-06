@@ -1,0 +1,40 @@
+{
+  "id": "search.not_in",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.not_in",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_users",
+    "query": [
+      [
+        "id.not_in",
+        "1,3"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select `active`, `email`, `handle`, `id`, `score` from `se_parity`.`users` where ((`id`) not in (1, 3)) limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "active": 0,
+          "email": "b@x.io",
+          "handle": "bravo",
+          "id": 2,
+          "score": 2.5
+        }
+      ]
+    }
+  }
+}

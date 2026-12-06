@@ -1,0 +1,48 @@
+{
+  "id": "gql.healthz",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.healthz",
+    "kind": "graphql",
+    "query": "{ service_healthz { serviceVersion timestamp metadata { appShortName title description termsOfService name email url servers appName routerPrefix } db_info { dialect version pageLimit } } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "service_healthz": {
+            "serviceVersion": "0.0.0-parity",
+            "timestamp": "<ts>",
+            "metadata": {
+              "appShortName": "parity-app",
+              "title": "Parity App",
+              "description": "service-engine parity reference app",
+              "termsOfService": "http://example.com/terms",
+              "name": "Parity",
+              "email": "parity@example.com",
+              "url": "http://example.com",
+              "servers": [
+                "http://localhost:18080"
+              ],
+              "appName": "parity-app",
+              "routerPrefix": "/parity-app"
+            },
+            "db_info": {
+              "dialect": "mssql",
+              "version": "Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) \n\tNov  4 2026 14:09:11 \n\tCopyright (C) 2022 Microsoft Corporation\n\tDeveloper Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>",
+              "pageLimit": 100
+            }
+          }
+        }
+      }
+    }
+  }
+}

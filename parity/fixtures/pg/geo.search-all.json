@@ -1,0 +1,227 @@
+{
+  "id": "geo.search-all",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.search-all",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_places",
+    "query": [
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"area\", \"geog\", \"home_pt\", \"id\", \"multi_pt\", \"name\", \"pt\", \"pt_3857\", \"pt_nosrid\" from \"public\".\"places\" order by \"id\" asc limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "area": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -77.04,
+                  38.89
+                ],
+                [
+                  -77.03,
+                  38.89
+                ],
+                [
+                  -77.03,
+                  38.9
+                ],
+                [
+                  -77.04,
+                  38.9
+                ],
+                [
+                  -77.04,
+                  38.89
+                ]
+              ]
+            ]
+          },
+          "geog": "0101000020E610000075931804564253C042CF66D5E7724340",
+          "home_pt": {
+            "type": "Point",
+            "coordinates": [
+              -77.0365,
+              38.8977
+            ]
+          },
+          "id": 1,
+          "multi_pt": "0104000020E610000001000000010100000075931804564253C042CF66D5E7724340",
+          "name": "white house",
+          "pt": {
+            "type": "Point",
+            "coordinates": [
+              -77.0365,
+              38.8977
+            ]
+          },
+          "pt_3857": {
+            "type": "Point",
+            "coordinates": [
+              -8575663.95249602,
+              4707028.550805139
+            ]
+          },
+          "pt_nosrid": {
+            "type": "Point",
+            "coordinates": [
+              -77.0365,
+              38.8977
+            ]
+          }
+        },
+        {
+          "area": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -77.02,
+                  38.88
+                ],
+                [
+                  -77,
+                  38.88
+                ],
+                [
+                  -77,
+                  38.9
+                ],
+                [
+                  -77.02,
+                  38.9
+                ],
+                [
+                  -77.02,
+                  38.88
+                ]
+              ]
+            ]
+          },
+          "geog": "0101000020E610000031992A18954053C0EE5A423EE8714340",
+          "home_pt": {
+            "type": "Point",
+            "coordinates": [
+              -77.0091,
+              38.8899
+            ]
+          },
+          "id": 2,
+          "multi_pt": "0104000020E610000001000000010100000031992A18954053C0EE5A423EE8714340",
+          "name": "capitol",
+          "pt": {
+            "type": "Point",
+            "coordinates": [
+              -77.0091,
+              38.8899
+            ]
+          },
+          "pt_3857": {
+            "type": "Point",
+            "coordinates": [
+              -8572613.798448285,
+              4705912.940306884
+            ]
+          },
+          "pt_nosrid": {
+            "type": "Point",
+            "coordinates": [
+              -77.0091,
+              38.8899
+            ]
+          }
+        },
+        {
+          "area": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -73.99,
+                  40.75
+                ],
+                [
+                  -73.98,
+                  40.75
+                ],
+                [
+                  -73.98,
+                  40.76
+                ],
+                [
+                  -73.99,
+                  40.76
+                ],
+                [
+                  -73.99,
+                  40.75
+                ]
+              ]
+            ]
+          },
+          "geog": "0101000020E6100000508D976E127F52C01B2FDD2406614440",
+          "home_pt": {
+            "type": "Point",
+            "coordinates": [
+              -73.9855,
+              40.758
+            ]
+          },
+          "id": 3,
+          "multi_pt": "0104000020E6100000010000000101000000508D976E127F52C01B2FDD2406614440",
+          "name": "times square",
+          "pt": {
+            "type": "Point",
+            "coordinates": [
+              -73.9855,
+              40.758
+            ]
+          },
+          "pt_3857": {
+            "type": "Point",
+            "coordinates": [
+              -8236028.186085743,
+              4976711.982333659
+            ]
+          },
+          "pt_nosrid": {
+            "type": "Point",
+            "coordinates": [
+              -73.9855,
+              40.758
+            ]
+          }
+        },
+        {
+          "area": null,
+          "geog": null,
+          "home_pt": null,
+          "id": 4,
+          "multi_pt": null,
+          "name": "nowhere",
+          "pt": null,
+          "pt_3857": null,
+          "pt_nosrid": null
+        }
+      ]
+    }
+  }
+}

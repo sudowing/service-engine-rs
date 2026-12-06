@@ -1,0 +1,38 @@
+{
+  "id": "gql.empty-body",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.empty-body",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/graphql/",
+    "headers": {
+      "content-type": "application/json"
+    },
+    "rawBody": "{}"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errors": [
+          {
+            "message": "POST body missing, invalid Content-Type, or JSON object has no keys.",
+            "extensions": {
+              "code": "BAD_REQUEST",
+              "exception": {
+                "stacktrace": "<stack>"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

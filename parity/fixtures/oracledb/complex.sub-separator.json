@@ -1,0 +1,49 @@
+{
+  "id": "complex.sub-separator",
+  "corpus": "50-rest-complex.json",
+  "request": {
+    "id": "complex.sub-separator",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_i001_post_counts:PARITY_posts",
+    "query": [
+      [
+        ">title.in",
+        "p1|p3"
+      ],
+      [
+        "]separator",
+        "|"
+      ],
+      [
+        "|orderBy",
+        "user_id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select * from (select \"user_id\", \"n\" from (select \"user_id\", count(\"id\") as \"n\" from (select \"id\", \"user_id\", \"title\", \"views\" from \"PARITY\".\"posts\" where ((\"title\") in ('p1', 'p3'))) \"top_main\" group by \"user_id\") \"top_complex\" order by \"user_id\" asc) where rownum <= 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "user_id": 1,
+          "n": 1
+        },
+        {
+          "user_id": 2,
+          "n": 1
+        }
+      ]
+    }
+  }
+}

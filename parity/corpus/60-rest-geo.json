@@ -1,0 +1,25 @@
+{
+  "cases": [
+    { "id": "geo.search-all", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}", "query": [["|orderBy", "id"]], "headers": { "x-get-sql": "1" }, "dialects": ["pg"] },
+    { "id": "geo.read", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}/record", "query": [["id", "1"]], "dialects": ["pg"] },
+    { "id": "geo.read-null-geometry", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}/record", "query": [["id", "4"]], "dialects": ["pg"] },
+    { "id": "geo.bbox", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}", "query": [["pt.geo_bbox", "-78,38,-76,40"], ["|fields", "id,name"], ["|orderBy", "id"]], "headers": { "x-get-sql": "1" }, "dialects": ["pg"] },
+    { "id": "geo.bbox-polygon-column", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}", "query": [["area.geo_bbox", "-77.035,38.885,-77.01,38.895"], ["|fields", "id,name"], ["|orderBy", "id"]], "headers": { "x-get-sql": "1" }, "dialects": ["pg"] },
+    { "id": "geo.radius", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}", "query": [["pt.geo_radius", "-77.0365,38.8977,5000"], ["|fields", "id,name"], ["|orderBy", "id"]], "headers": { "x-get-sql": "1" }, "dialects": ["pg"] },
+    { "id": "geo.radius-far", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}", "query": [["pt.geo_radius", "-77.0365,38.8977,400000"], ["|fields", "id,name"], ["|orderBy", "id"]], "headers": { "x-get-sql": "1" }, "dialects": ["pg"] },
+    { "id": "geo.radius-3857", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}", "query": [["pt_3857.geo_radius", "-8575600,4707300,10000"], ["|fields", "id,name"], ["|orderBy", "id"]], "headers": { "x-get-sql": "1" }, "dialects": ["pg"] },
+    { "id": "geo.radius-no-srid", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}", "query": [["pt_nosrid.geo_radius", "-77.0365,38.8977,0.1"], ["|fields", "id,name"], ["|orderBy", "id"]], "headers": { "x-get-sql": "1" }, "dialects": ["pg"] },
+    { "id": "geo.radius-underscore-column", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}", "query": [["home_pt.geo_radius", "-77.0365,38.8977,5000"], ["|fields", "id,name"]], "headers": { "x-get-sql": "1" }, "dialects": ["pg"] },
+    { "id": "geo.polygon", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}", "query": [["area.geo_polygon", "POLYGON((-77.05 38.88, -77.0 38.88, -77.0 38.91, -77.05 38.91, -77.05 38.88))"], ["|fields", "id,name"], ["|orderBy", "id"]], "headers": { "x-get-sql": "1" }, "dialects": ["pg"] },
+    { "id": "geo.bbox-wrong-count", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}", "query": [["pt.geo_bbox", "1,2,3"]], "dialects": ["pg"] },
+    { "id": "geo.radius-non-numeric", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}", "query": [["pt.geo_radius", "a,b,c"]], "headers": { "x-get-sql": "1" }, "dialects": ["pg"] },
+    { "id": "geo.op-on-non-geo-column", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}", "query": [["id.geo_bbox", "1,2,3,4"]], "dialects": ["pg"], "note": "P-129" },
+    { "id": "geo.multipoint-column", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}", "query": [["multi_pt.geo_bbox", "-78,38,-76,40"], ["|fields", "id,multi_pt"], ["|orderBy", "id"]], "headers": { "x-get-sql": "1" }, "dialects": ["pg"] },
+    { "id": "geo.geography-column", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:places}", "query": [["geog.geo_bbox", "-78,38,-76,40"]], "dialects": ["pg"] },
+    { "id": "geo.create", "kind": "rest", "method": "POST", "path": "/{app}/service/{R:places}", "headers": { "x-get-sql": "1" }, "body": { "id": 10, "name": "new", "pt": "SRID=4326;POINT(1 2)" }, "dialects": ["pg"] },
+    { "id": "geo.delete", "kind": "rest", "method": "DELETE", "path": "/{app}/service/{R:places}/record", "query": [["id", "10"]], "dialects": ["pg"] },
+    { "id": "geo.spatial-ref-sys", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:spatial_ref_sys}", "query": [["srid", "4326"], ["|fields", "srid,auth_name,auth_srid"]], "headers": { "x-get-sql": "1" }, "dialects": ["pg"] },
+    { "id": "geo.geometry-columns", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:geometry_columns}", "query": [["|orderBy", "f_table_name,f_geometry_column"], ["f_table_schema", "public"]], "dialects": ["pg"] },
+    { "id": "geo.geometry-columns-create", "kind": "rest", "method": "POST", "path": "/{app}/service/{R:geometry_columns}", "body": {}, "dialects": ["pg"], "note": "views are read-only (O29)" }
+  ]
+}

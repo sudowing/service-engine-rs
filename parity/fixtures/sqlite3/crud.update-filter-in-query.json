@@ -1,0 +1,36 @@
+{
+  "id": "crud.update-filter-in-query",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.update-filter-in-query",
+    "kind": "rest",
+    "method": "PUT",
+    "path": "/parity-app/service/_users/record",
+    "query": [
+      [
+        "id",
+        "100"
+      ],
+      [
+        "handle",
+        "via-query"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "email": "q@x.io"
+    }
+  },
+  "response": {
+    "status": 204,
+    "headers": {
+      "x-request-id": "<uuid>",
+      "x-sql": "update `users` set `email` = 'q@x.io', `handle` = 'via-query' where `id` = 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": null
+  }
+}

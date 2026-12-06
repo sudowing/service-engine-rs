@@ -1,0 +1,40 @@
+{
+  "id": "gql.complex",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.complex",
+    "kind": "graphql",
+    "query": "{ SearchSeParityI001PostCounts_subquery_SeParityPosts(payload: { gt: { n: 0 } }, subquery: { payload: { user_id: 1 } }, options: { count: true }) { data { user_id n } sql count debug } }"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errors": [
+          {
+            "message": "String cannot represent a non string value: 0",
+            "locations": [
+              {
+                "line": 1,
+                "column": 75
+              }
+            ],
+            "extensions": {
+              "code": "GRAPHQL_VALIDATION_FAILED",
+              "exception": {
+                "stacktrace": "<stack>"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

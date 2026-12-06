@@ -1,0 +1,32 @@
+{
+  "id": "complex.posts.top-middleware-not-applied",
+  "corpus": "50-rest-complex.json",
+  "request": {
+    "id": "complex.posts.top-middleware-not-applied",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_posts:dbo_posts",
+    "query": [
+      [
+        "title",
+        "magic"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select top (100) [id], [user_id], [title], [views] from (select [id], [user_id], LOWER(title) as [title], [views] from (select [id], [user_id], [title], [views] from [dbo].[posts]) as [top_main]) as [top_complex] where ([title] = 'magic')",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": []
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "gql.delete",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.delete",
+    "kind": "graphql",
+    "query": "mutation { DeleteSeParityUsers(payload: { id: 300 }) { data sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "DeleteSeParityUsers": {
+            "data": 1,
+            "sql": "delete from `se_parity`.`users` where `id` = 300"
+          }
+        }
+      }
+    }
+  }
+}

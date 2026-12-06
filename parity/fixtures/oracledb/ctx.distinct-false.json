@@ -1,0 +1,50 @@
+{
+  "id": "ctx.distinct-false",
+  "corpus": "20-rest-context.json",
+  "request": {
+    "id": "ctx.distinct-false",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_users",
+    "query": [
+      [
+        "|distinct",
+        "false"
+      ],
+      [
+        "|fields",
+        "active"
+      ],
+      [
+        "|orderBy",
+        "active"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select * from (select \"active\" from \"PARITY\".\"users\" order by \"active\" asc) where rownum <= 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "active": 0
+        },
+        {
+          "active": 1
+        },
+        {
+          "active": 1
+        }
+      ]
+    }
+  }
+}

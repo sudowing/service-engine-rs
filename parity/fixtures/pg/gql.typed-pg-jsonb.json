@@ -1,0 +1,146 @@
+{
+  "id": "gql.typed-pg-jsonb",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.typed-pg-jsonb",
+    "kind": "graphql",
+    "query": "{ SearchPublicTypedValues(context: { orderBy: \"id\" }) { data { id c_json c_jsonb c_bigint c_numeric c_timestamp c_bytea c_int_array } } }",
+    "note": "P-199"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errors": [
+          {
+            "message": "String cannot represent value: { a: 1 }",
+            "locations": [
+              {
+                "line": 1,
+                "column": 67
+              }
+            ],
+            "path": [
+              "SearchPublicTypedValues",
+              "data",
+              0,
+              "c_json"
+            ],
+            "extensions": {
+              "code": "INTERNAL_SERVER_ERROR",
+              "exception": {
+                "stacktrace": "<stack>"
+              }
+            }
+          },
+          {
+            "message": "String cannot represent value: { b: [1, 2] }",
+            "locations": [
+              {
+                "line": 1,
+                "column": 74
+              }
+            ],
+            "path": [
+              "SearchPublicTypedValues",
+              "data",
+              0,
+              "c_jsonb"
+            ],
+            "extensions": {
+              "code": "INTERNAL_SERVER_ERROR",
+              "exception": {
+                "stacktrace": "<stack>"
+              }
+            }
+          },
+          {
+            "message": "String cannot represent value: { type: \"Buffer\", data: [Array] }",
+            "locations": [
+              {
+                "line": 1,
+                "column": 113
+              }
+            ],
+            "path": [
+              "SearchPublicTypedValues",
+              "data",
+              0,
+              "c_bytea"
+            ],
+            "extensions": {
+              "code": "INTERNAL_SERVER_ERROR",
+              "exception": {
+                "stacktrace": "<stack>"
+              }
+            }
+          },
+          {
+            "message": "String cannot represent value: [1, 2, 3]",
+            "locations": [
+              {
+                "line": 1,
+                "column": 121
+              }
+            ],
+            "path": [
+              "SearchPublicTypedValues",
+              "data",
+              0,
+              "c_int_array"
+            ],
+            "extensions": {
+              "code": "INTERNAL_SERVER_ERROR",
+              "exception": {
+                "stacktrace": "<stack>"
+              }
+            }
+          }
+        ],
+        "data": {
+          "SearchPublicTypedValues": {
+            "data": [
+              {
+                "id": 1,
+                "c_json": null,
+                "c_jsonb": null,
+                "c_bigint": "9007199254740993",
+                "c_numeric": "1234.56",
+                "c_timestamp": "1704164645000",
+                "c_bytea": null,
+                "c_int_array": null
+              },
+              {
+                "id": 2,
+                "c_json": null,
+                "c_jsonb": null,
+                "c_bigint": null,
+                "c_numeric": null,
+                "c_timestamp": null,
+                "c_bytea": null,
+                "c_int_array": null
+              },
+              {
+                "id": 3,
+                "c_json": null,
+                "c_jsonb": null,
+                "c_bigint": null,
+                "c_numeric": null,
+                "c_timestamp": null,
+                "c_bytea": null,
+                "c_int_array": null
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

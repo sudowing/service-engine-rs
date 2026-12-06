@@ -1,0 +1,34 @@
+{
+  "id": "debug.verify-not-executed",
+  "corpus": "70-rest-debug.json",
+  "request": {
+    "id": "debug.verify-not-executed",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_users/record",
+    "query": [
+      [
+        "id",
+        "1"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "active": 1,
+        "email": "a@x.io",
+        "handle": "alpha",
+        "id": 1,
+        "score": 1.5
+      }
+    }
+  }
+}

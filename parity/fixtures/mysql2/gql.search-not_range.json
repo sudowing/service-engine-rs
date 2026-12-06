@@ -1,0 +1,48 @@
+{
+  "id": "gql.search-not_range",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-not_range",
+    "kind": "graphql",
+    "query": "{ SearchSeParityUsers(payload: { not_range: { id: { min: 1, max: 2 } } }) { data { id } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchSeParityUsers": {
+            "data": [
+              {
+                "id": 3
+              },
+              {
+                "id": 101
+              },
+              {
+                "id": 104
+              },
+              {
+                "id": 105
+              },
+              {
+                "id": 111
+              },
+              {
+                "id": 113
+              }
+            ],
+            "sql": "select `id` from `se_parity`.`users` where (`id` not between 1 and 2) limit 100"
+          }
+        }
+      }
+    }
+  }
+}

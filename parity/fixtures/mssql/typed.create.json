@@ -1,0 +1,58 @@
+{
+  "id": "typed.create",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.create",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/dbo_typed_values",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into [dbo].[typed_values] ([id]) output inserted.[id], inserted.[c_bit], inserted.[c_tinyint], inserted.[c_smallint], inserted.[c_int], inserted.[c_bigint], inserted.[c_decimal], inserted.[c_numeric], inserted.[c_money], inserted.[c_smallmoney], inserted.[c_float], inserted.[c_real], inserted.[c_date], inserted.[c_datetime], inserted.[c_datetime2], inserted.[c_smalldatetime], inserted.[c_datetimeoffset], inserted.[c_time], inserted.[c_char], inserted.[c_varchar], inserted.[c_nchar], inserted.[c_nvarchar], inserted.[c_text], inserted.[c_ntext], inserted.[c_binary], inserted.[c_varbinary], inserted.[c_uniqueidentifier], inserted.[c_xml] values (3)",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "id": 3,
+        "c_bit": null,
+        "c_tinyint": null,
+        "c_smallint": null,
+        "c_int": null,
+        "c_bigint": null,
+        "c_decimal": null,
+        "c_numeric": null,
+        "c_money": null,
+        "c_smallmoney": null,
+        "c_float": null,
+        "c_real": null,
+        "c_date": null,
+        "c_datetime": null,
+        "c_datetime2": null,
+        "c_smalldatetime": null,
+        "c_datetimeoffset": null,
+        "c_time": null,
+        "c_char": null,
+        "c_varchar": null,
+        "c_nchar": null,
+        "c_nvarchar": null,
+        "c_text": null,
+        "c_ntext": null,
+        "c_binary": null,
+        "c_varbinary": null,
+        "c_uniqueidentifier": null,
+        "c_xml": null
+      }
+    }
+  }
+}

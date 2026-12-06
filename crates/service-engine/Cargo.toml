@@ -1,0 +1,60 @@
+[package]
+name = "service-engine"
+description = "Auto-provisioned REST, GraphQL & gRPC CRUD services for database tables, views and materialized views"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+keywords = ["rest", "graphql", "grpc", "crud", "database"]
+categories = ["web-programming::http-server", "database"]
+
+[features]
+# oracle is opt-in: it builds ODPI-C and needs Oracle Instant Client at runtime
+default = ["postgres", "mysql", "sqlite", "mssql"]
+postgres = ["service-engine-dialects/postgres"]
+mysql = ["service-engine-dialects/mysql"]
+sqlite = ["service-engine-dialects/sqlite"]
+mssql = ["service-engine-dialects/mssql"]
+oracle = ["service-engine-dialects/oracle"]
+
+# docs.rs builds with default features; include oracle so its items are documented
+# (building ODPI-C needs only a C compiler, not Instant Client)
+[package.metadata.docs.rs]
+all-features = true
+
+[dependencies]
+service-engine-core.workspace = true
+service-engine-dialects = { workspace = true, default-features = false }
+service-engine-graphql.workspace = true
+service-engine-grpc.workspace = true
+service-engine-rest.workspace = true
+axum.workspace = true
+brotli.workspace = true
+bytes.workspace = true
+chrono.workspace = true
+flate2.workspace = true
+form_urlencoded.workspace = true
+futures-util.workspace = true
+http-body-util.workspace = true
+http.workspace = true
+indexmap.workspace = true
+serde_json.workspace = true
+socket2.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tower.workspace = true
+uuid.workspace = true
+zstd.workspace = true
+
+[dev-dependencies]
+async-trait.workspace = true
+prost.workspace = true
+prost-reflect.workspace = true
+service-engine-grpc.workspace = true
+tonic = { workspace = true, features = ["channel"] }
+tokio = { workspace = true, features = ["test-util"] }
+
+[lints]
+workspace = true

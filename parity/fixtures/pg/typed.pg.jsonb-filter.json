@@ -1,0 +1,46 @@
+{
+  "id": "typed.pg.jsonb-filter",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.pg.jsonb-filter",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_typed_values",
+    "query": [
+      [
+        "c_jsonb",
+        "{\"b\":[1,2]}"
+      ],
+      [
+        "|fields",
+        "id,c_jsonb"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"id\", \"c_jsonb\" from \"public\".\"typed_values\" where (\"c_jsonb\" = '{\"b\":[1,2]}') limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "c_jsonb": {
+            "b": [
+              1,
+              2
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

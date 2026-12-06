@@ -1,0 +1,33 @@
+{
+  "id": "grpc.create-duplicate",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.create-duplicate",
+    "kind": "grpc",
+    "method": "CreateSeParityUsers",
+    "request": {
+      "payload": [
+        {
+          "id": 1,
+          "handle": "dup"
+        }
+      ]
+    }
+  },
+  "response": {
+    "ok": false,
+    "code": 13,
+    "details": {
+      "message": "INTERNAL_SERVER_ERROR",
+      "reqId": "<uuid>",
+      "err": {
+        "code": "ER_DUP_ENTRY",
+        "errno": 1062,
+        "sqlState": "23000",
+        "sqlMessage": "Duplicate entry '1' for key 'users.PRIMARY'",
+        "sql": "insert into `se_parity`.`users` (`handle`, `id`) values ('dup', 1)"
+      },
+      "detail": "insert into `se_parity`.`users` (`handle`, `id`) values ('dup', 1) - Duplicate entry '1' for key 'users.PRIMARY'"
+    }
+  }
+}

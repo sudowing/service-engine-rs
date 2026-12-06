@@ -1,0 +1,34 @@
+{
+  "id": "gql.search-inline-fragment",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-inline-fragment",
+    "kind": "graphql",
+    "query": "{ SearchPublicUsers(context: { orderBy: \"id\", limit: 1 }) { data { id ... on PublicUsers { handle } } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchPublicUsers": {
+            "data": [
+              {
+                "id": 1,
+                "handle": "alpha"
+              }
+            ],
+            "sql": "select \"id\", \"handle\" from \"public\".\"users\" order by \"id\" asc limit 1"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "crud.create-duplicate-many",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-duplicate-many",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/_users",
+    "body": [
+      {
+        "id": 1,
+        "handle": "dup"
+      },
+      {
+        "id": 2,
+        "handle": "dup"
+      }
+    ]
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "error": {
+            "errno": 19,
+            "code": "SQLITE_CONSTRAINT"
+          },
+          "request_detail": {
+            "category": "service",
+            "resource": "_users",
+            "method": "POST",
+            "record": false,
+            "reqId": "<uuid>",
+            "operation": "create",
+            "sql": "insert into `users` (`handle`, `id`) select 'dup' as `handle`, 1 as `id` union all select 'dup' as `handle`, 2 as `id`"
+          }
+        }
+      ]
+    }
+  }
+}

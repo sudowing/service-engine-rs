@@ -1,0 +1,20 @@
+{
+  "id": "svc.options.service-route",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.options.service-route",
+    "kind": "rest",
+    "method": "OPTIONS",
+    "path": "/parity-app/service/PARITY_users"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "allow": "HEAD, GET, POST",
+      "vary": "Origin, Accept-Encoding"
+    },
+    "body": null
+  }
+}

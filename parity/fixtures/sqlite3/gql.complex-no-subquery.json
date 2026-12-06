@@ -1,0 +1,38 @@
+{
+  "id": "gql.complex-no-subquery",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.complex-no-subquery",
+    "kind": "graphql",
+    "query": "{ SearchI001PostCounts_subquery_Posts(context: { orderBy: \"user_id\" }) { data { user_id n } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchI001PostCounts_subquery_Posts": {
+            "data": [
+              {
+                "user_id": 1,
+                "n": "2"
+              },
+              {
+                "user_id": 2,
+                "n": "1"
+              }
+            ],
+            "sql": "select `user_id`, `n` from (select `user_id`, count(id) as `n` from (select `id`, `title`, `user_id`, `views` from `posts`) as `top_main` group by `user_id`) as `top_complex` order by `user_id` asc limit 100"
+          }
+        }
+      }
+    }
+  }
+}

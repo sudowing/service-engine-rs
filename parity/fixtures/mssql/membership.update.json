@@ -1,0 +1,43 @@
+{
+  "id": "membership.update",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "membership.update",
+    "kind": "rest",
+    "method": "PUT",
+    "path": "/parity-app/service/dbo_memberships/record",
+    "query": [
+      [
+        "user_id",
+        "1"
+      ],
+      [
+        "group_id",
+        "20"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "role": "admin"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "update [dbo].[memberships] set [role] = 'admin' output inserted.[user_id], inserted.[group_id], inserted.[role] where [user_id] = 1 and [group_id] = 20",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "user_id": 1,
+        "group_id": 20,
+        "role": "admin"
+      }
+    }
+  }
+}

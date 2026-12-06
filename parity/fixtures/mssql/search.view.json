@@ -1,0 +1,45 @@
+{
+  "id": "search.view",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.view",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_v_users",
+    "query": [
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select top (100) [id], [handle] from [dbo].[v_users] order by [id] asc",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "handle": "alpha"
+        },
+        {
+          "id": 2,
+          "handle": "bravo"
+        },
+        {
+          "id": 3,
+          "handle": "charlie"
+        }
+      ]
+    }
+  }
+}

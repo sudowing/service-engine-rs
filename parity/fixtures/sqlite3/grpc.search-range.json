@@ -1,0 +1,43 @@
+{
+  "id": "grpc.search-range",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.search-range",
+    "kind": "grpc",
+    "method": "SearchUsers",
+    "request": {
+      "payload": {
+        "range": {
+          "id": [
+            1,
+            2
+          ]
+        }
+      },
+      "context": {
+        "orderBy": "id"
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "active": true,
+          "email": "a@x.io",
+          "handle": "alpha",
+          "id": 1,
+          "score": 1
+        },
+        {
+          "active": false,
+          "email": "b@x.io",
+          "handle": "bravo",
+          "id": 2,
+          "score": 2
+        }
+      ]
+    }
+  }
+}

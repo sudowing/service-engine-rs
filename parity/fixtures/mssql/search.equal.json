@@ -1,0 +1,40 @@
+{
+  "id": "search.equal",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.equal",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_users",
+    "query": [
+      [
+        "handle.equal",
+        "alpha"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select top (100) [id], [handle], [email], [score], [active] from [dbo].[users] where ([handle] = 'alpha')",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "handle": "alpha",
+          "email": "a@x.io",
+          "score": 1.5,
+          "active": true
+        }
+      ]
+    }
+  }
+}

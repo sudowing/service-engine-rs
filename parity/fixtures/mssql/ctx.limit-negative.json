@@ -1,0 +1,43 @@
+{
+  "id": "ctx.limit-negative",
+  "corpus": "20-rest-context.json",
+  "request": {
+    "id": "ctx.limit-negative",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_users",
+    "query": [
+      [
+        "|limit",
+        "-1"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "limit",
+            "error": "'limit' must be a whole number of 1 or more (received \"-1\"). Values above 100 are capped at 100."
+          }
+        ]
+      }
+    }
+  }
+}

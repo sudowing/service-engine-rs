@@ -1,0 +1,37 @@
+{
+  "id": "pseries.ctx.fields-only-redacted",
+  "corpus": "97-pseries.json",
+  "request": {
+    "id": "pseries.ctx.fields-only-redacted",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_users",
+    "query": [
+      [
+        "|fields",
+        "secret"
+      ]
+    ],
+    "note": "P4"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "fields",
+            "error": "'fields' in context does not support submitted fields: secret"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "complex.prefixes-on-plain-resource",
+  "corpus": "50-rest-complex.json",
+  "request": {
+    "id": "complex.prefixes-on-plain-resource",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_users",
+    "query": [
+      [
+        ">id",
+        "1"
+      ]
+    ]
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": ">id",
+            "error": "'>id' is not a supported property on this resource"
+          }
+        ]
+      }
+    }
+  }
+}

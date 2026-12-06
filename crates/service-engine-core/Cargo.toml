@@ -1,0 +1,25 @@
+[package]
+name = "service-engine-core"
+description = "Internal crate of service-engine (core model: config, values, validation, query language, resources, permissions). Use the `service-engine` crate; this API has no stability guarantee."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "README.md"
+
+[dependencies]
+async-trait.workspace = true
+chrono.workspace = true
+gethostname.workspace = true
+indexmap.workspace = true
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+
+[lints]
+workspace = true

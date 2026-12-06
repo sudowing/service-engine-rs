@@ -1,0 +1,78 @@
+{
+  "id": "gql.create-duplicate-nonreturning",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.create-duplicate-nonreturning",
+    "kind": "graphql",
+    "query": "mutation { CreatePublicUsers(payload: [{ id: 1, handle: \"dup\" }]) { data { success } } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errors": [
+          {
+            "message": "Internal server error",
+            "locations": [
+              {
+                "line": 1,
+                "column": 12
+              }
+            ],
+            "path": [
+              "CreatePublicUsers"
+            ],
+            "extensions": {
+              "detail": {
+                "result": {
+                  "context": {
+                    "fields": [],
+                    "separator": ",",
+                    "statementContext": "and"
+                  },
+                  "query": [
+                    {
+                      "handle": "dup",
+                      "id": 1
+                    }
+                  ]
+                }
+              },
+              "reqId": "<uuid>",
+              "code": "INTERNAL_SERVER_ERROR",
+              "exception": {
+                "detail": {
+                  "result": {
+                    "context": {
+                      "fields": [],
+                      "separator": ",",
+                      "statementContext": "and"
+                    },
+                    "query": [
+                      {
+                        "handle": "dup",
+                        "id": 1
+                      }
+                    ]
+                  }
+                },
+                "reqId": "<uuid>",
+                "stacktrace": "<stack>"
+              }
+            }
+          }
+        ],
+        "data": {
+          "CreatePublicUsers": null
+        }
+      }
+    }
+  }
+}

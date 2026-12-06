@@ -1,0 +1,30 @@
+{
+  "id": "geo.delete",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.delete",
+    "kind": "rest",
+    "method": "DELETE",
+    "path": "/parity-app/service/public_places/record",
+    "query": [
+      [
+        "id",
+        "10"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "count": 1
+      }
+    }
+  }
+}

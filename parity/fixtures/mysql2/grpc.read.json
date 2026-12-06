@@ -1,0 +1,22 @@
+{
+  "id": "grpc.read",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.read",
+    "kind": "grpc",
+    "method": "ReadSeParityUsers",
+    "request": {
+      "id": 1
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "active": 1,
+      "email": "a@x.io",
+      "handle": "alpha",
+      "id": 1,
+      "score": "1.5"
+    }
+  }
+}

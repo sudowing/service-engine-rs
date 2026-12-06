@@ -1,0 +1,28 @@
+{
+  "id": "membership.create",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "membership.create",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/se_parity_memberships",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "user_id": 3,
+      "group_id": 10,
+      "role": "member"
+    }
+  },
+  "response": {
+    "status": 204,
+    "headers": {
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into `se_parity`.`memberships` (`group_id`, `role`, `user_id`) values (10, 'member', 3)",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": null
+  }
+}

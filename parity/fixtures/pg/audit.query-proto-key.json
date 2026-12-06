@@ -1,0 +1,72 @@
+{
+  "id": "audit.query-proto-key",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.query-proto-key",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_users",
+    "query": [
+      [
+        "__proto__",
+        "x"
+      ],
+      [
+        "|__proto__",
+        "y"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ],
+      [
+        "|fields",
+        "id"
+      ]
+    ],
+    "note": "info[key] = value on a plain object"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1
+        },
+        {
+          "id": 2
+        },
+        {
+          "id": 3
+        },
+        {
+          "id": 101
+        },
+        {
+          "id": 104
+        },
+        {
+          "id": 105
+        },
+        {
+          "id": 111
+        },
+        {
+          "id": 112
+        },
+        {
+          "id": 400
+        },
+        {
+          "id": 401
+        }
+      ]
+    }
+  }
+}

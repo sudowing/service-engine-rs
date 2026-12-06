@@ -1,0 +1,50 @@
+{
+  "id": "grpc.typed-search",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.typed-search",
+    "kind": "grpc",
+    "method": "SearchTypedValues",
+    "request": {
+      "context": {
+        "orderBy": "id"
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "c_bigint": 4294967295,
+          "c_blob": "ޭ��",
+          "c_boolean": true,
+          "c_character": "abc",
+          "c_clob": "clob text",
+          "c_date": 0,
+          "c_datetime": 0,
+          "c_decimal": 1234,
+          "c_double": 2,
+          "c_float": 3,
+          "c_int": 1,
+          "c_integer": 2,
+          "c_numeric": 42,
+          "c_nvarchar": "nv",
+          "c_real": 1,
+          "c_text": "some text",
+          "c_tinyint": 3,
+          "c_unsigned_big_int": 5,
+          "c_untyped": "anything",
+          "c_varchar": "hello",
+          "id": 1
+        },
+        {
+          "id": 2
+        },
+        {
+          "id": 3
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+[package]
+name = "service-engine-rest"
+description = "Internal crate of service-engine (REST interface and OpenAPI generation). Use the `service-engine` crate; this API has no stability guarantee."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "README.md"
+
+[dependencies]
+service-engine-core.workspace = true
+indexmap.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+
+[lints]
+workspace = true

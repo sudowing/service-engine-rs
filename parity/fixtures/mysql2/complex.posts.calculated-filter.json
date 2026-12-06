@@ -1,0 +1,39 @@
+{
+  "id": "complex.posts.calculated-filter",
+  "corpus": "50-rest-complex.json",
+  "request": {
+    "id": "complex.posts.calculated-filter",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_posts:se_parity_posts",
+    "query": [
+      [
+        "title",
+        "p1"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select `id`, `title`, `user_id`, `views` from (select `id`, LOWER(title) as `title`, `user_id`, `views` from (select `id`, `title`, `user_id`, `views` from `se_parity`.`posts`) as `top_main`) as `top_complex` where (`title` = 'p1') limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "title": "p1",
+          "user_id": 1,
+          "views": 10
+        }
+      ]
+    }
+  }
+}

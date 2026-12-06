@@ -1,0 +1,22 @@
+{
+  "id": "route.wrong-app",
+  "corpus": "30-rest-routing.json",
+  "request": {
+    "id": "route.wrong-app",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/other-app/service/dbo_users"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "text": "Not Found"
+    }
+  }
+}

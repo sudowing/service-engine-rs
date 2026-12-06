@@ -1,0 +1,39 @@
+{
+  "id": "search.boolean-f",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.boolean-f",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_users",
+    "query": [
+      [
+        "active",
+        "f"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "active",
+            "error": "'active': number conversion failed to provide meaningful value (f = NaN)"
+          }
+        ]
+      }
+    }
+  }
+}

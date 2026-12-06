@@ -1,0 +1,66 @@
+{
+  "id": "gql.search-unknown-order",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-unknown-order",
+    "kind": "graphql",
+    "query": "{ SearchDboUsers(context: { orderBy: \"nope\" }) { data { id } } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errors": [
+          {
+            "message": "Bad request: context_errors",
+            "locations": [
+              {
+                "line": 1,
+                "column": 3
+              }
+            ],
+            "path": [
+              "SearchDboUsers"
+            ],
+            "extensions": {
+              "detail": {
+                "errorType": "context_errors",
+                "error": [
+                  {
+                    "field": "orderBy",
+                    "error": "'orderBy' in context does not support submitted fields: nope"
+                  }
+                ]
+              },
+              "reqId": "<uuid>",
+              "code": "BAD_USER_INPUT",
+              "exception": {
+                "detail": {
+                  "errorType": "context_errors",
+                  "error": [
+                    {
+                      "field": "orderBy",
+                      "error": "'orderBy' in context does not support submitted fields: nope"
+                    }
+                  ]
+                },
+                "reqId": "<uuid>",
+                "stacktrace": "<stack>"
+              }
+            }
+          }
+        ],
+        "data": {
+          "SearchDboUsers": null
+        }
+      }
+    }
+  }
+}

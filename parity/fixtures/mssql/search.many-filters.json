@@ -1,0 +1,61 @@
+{
+  "id": "search.many-filters",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.many-filters",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_users",
+    "query": [
+      [
+        "score.gt",
+        "1"
+      ],
+      [
+        "handle.not",
+        "bravo"
+      ],
+      [
+        "id.in",
+        "1,2,3"
+      ],
+      [
+        "email.not_null",
+        "1"
+      ],
+      [
+        "id.range",
+        "1,3"
+      ],
+      [
+        "handle.like",
+        "%a%"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "note": "P-112 where-clause order"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select top (100) [id], [handle], [email], [score], [active] from [dbo].[users] where ([email] is not null and [score] > '1' and [handle] <> 'bravo' and ([id]) in (1, 2, 3) and [id] between 1 and 3 and [handle] like '%a%')",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "handle": "alpha",
+          "email": "a@x.io",
+          "score": 1.5,
+          "active": true
+        }
+      ]
+    }
+  }
+}

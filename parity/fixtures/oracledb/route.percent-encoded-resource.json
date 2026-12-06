@@ -1,0 +1,35 @@
+{
+  "id": "route.percent-encoded-resource",
+  "corpus": "30-rest-routing.json",
+  "request": {
+    "id": "route.percent-encoded-resource",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_i001_post_counts%3APARITY_posts",
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select * from (select \"user_id\", \"n\" from (select \"user_id\", count(\"id\") as \"n\" from (select \"id\", \"user_id\", \"title\", \"views\" from \"PARITY\".\"posts\") \"top_main\" group by \"user_id\") \"top_complex\") where rownum <= 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "user_id": 1,
+          "n": 2
+        },
+        {
+          "user_id": 2,
+          "n": 1
+        }
+      ]
+    }
+  }
+}

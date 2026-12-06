@@ -1,0 +1,29 @@
+{
+  "id": "gql.read-missing",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.read-missing",
+    "kind": "graphql",
+    "query": "{ ReadParityUsers(payload: { id: 999 }) { data { id } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "ReadParityUsers": {
+            "data": null,
+            "sql": "select \"id\" from \"PARITY\".\"users\" where \"id\" = 999"
+          }
+        }
+      }
+    }
+  }
+}

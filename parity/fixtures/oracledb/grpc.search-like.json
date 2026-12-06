@@ -1,0 +1,55 @@
+{
+  "id": "grpc.search-like",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.search-like",
+    "kind": "grpc",
+    "method": "SearchParityUsers",
+    "request": {
+      "payload": {
+        "like": {
+          "handle": "%a%"
+        }
+      },
+      "context": {
+        "orderBy": "id"
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "id": 1,
+          "handle": "alpha",
+          "email": "a@x.io",
+          "score": 1,
+          "active": 1
+        },
+        {
+          "id": 2,
+          "handle": "bravo",
+          "email": "b@x.io",
+          "score": 2,
+          "active": 0
+        },
+        {
+          "id": 3,
+          "handle": "charlie",
+          "score": 3,
+          "active": 1
+        },
+        {
+          "id": 105,
+          "handle": "india"
+        },
+        {
+          "id": 113,
+          "handle": "lima",
+          "active": 1
+        }
+      ]
+    }
+  }
+}

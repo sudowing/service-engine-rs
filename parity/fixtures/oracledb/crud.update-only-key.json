@@ -1,0 +1,52 @@
+{
+  "id": "crud.update-only-key",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.update-only-key",
+    "kind": "rest",
+    "method": "PUT",
+    "path": "/parity-app/service/PARITY_users/record",
+    "query": [
+      [
+        "id",
+        "100"
+      ]
+    ],
+    "body": {}
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "id": 100
+          },
+          "details": [
+            {
+              "message": "\"value\" must include at least one field to update besides the key (id)",
+              "path": [],
+              "type": "object.min",
+              "context": {
+                "label": "value",
+                "value": {
+                  "id": 100
+                },
+                "keys": [
+                  "id"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

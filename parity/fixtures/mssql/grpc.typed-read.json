@@ -1,0 +1,45 @@
+{
+  "id": "grpc.typed-read",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.typed-read",
+    "kind": "grpc",
+    "method": "ReadDboTypedValues",
+    "request": {
+      "id": 1
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "id": 1,
+      "c_bit": 1,
+      "c_tinyint": 1,
+      "c_smallint": 2,
+      "c_int": 3,
+      "c_bigint": "9007199254740993",
+      "c_decimal": "1234.56",
+      "c_numeric": "99.5",
+      "c_money": "12.34",
+      "c_smallmoney": "1.25",
+      "c_float": "2.25",
+      "c_real": "1.5",
+      "c_date": "Tue Jan 02 2024 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "c_datetime": "Tue Jan 02 2024 03:04:05 GMT+0000 (Coordinated Universal Time)",
+      "c_datetime2": "Tue Jan 02 2024 03:04:05 GMT+0000 (Coordinated Universal Time)",
+      "c_smalldatetime": "Tue Jan 02 2024 03:04:00 GMT+0000 (Coordinated Universal Time)",
+      "c_datetimeoffset": "Tue Jan 02 2024 03:04:05 GMT+0000 (Coordinated Universal Time)",
+      "c_time": "Thu Jan 01 1970 03:04:05 GMT+0000 (Coordinated Universal Time)",
+      "c_char": "abc  ",
+      "c_varchar": "hello",
+      "c_nchar": "nc   ",
+      "c_nvarchar": "nvarchar",
+      "c_text": "some text",
+      "c_ntext": "some ntext",
+      "c_binary": "abcd",
+      "c_varbinary": "ޭ��",
+      "c_uniqueidentifier": "A0EEBC99-9C0B-1EF8-0B6D-6BB9BD380A11",
+      "c_xml": "<a>1</a>"
+    }
+  }
+}

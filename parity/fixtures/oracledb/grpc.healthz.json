@@ -1,0 +1,35 @@
+{
+  "id": "grpc.healthz",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.healthz",
+    "kind": "grpc",
+    "method": "service_healthz",
+    "request": {}
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "serviceVersion": "0.0.0-parity",
+      "timestamp": "<ts>",
+      "metadata": {
+        "appShortName": "parity-app",
+        "title": "Parity App",
+        "description": "service-engine parity reference app",
+        "termsOfService": "http://example.com/terms",
+        "name": "Parity",
+        "email": "parity@example.com",
+        "url": "http://example.com",
+        "servers": [
+          "http://localhost:18080"
+        ],
+        "appName": "parity-app",
+        "routerPrefix": "/parity-app"
+      },
+      "db_info": {
+        "dialect": "oracledb",
+        "version": "Oracle AI Database 26ai Free Release 23.26.4.0.0 - Develop, Learn, and Run for Free\nVersion 23.26.4.0.0"
+      }
+    }
+  }
+}

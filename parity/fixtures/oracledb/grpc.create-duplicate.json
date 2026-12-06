@@ -1,0 +1,32 @@
+{
+  "id": "grpc.create-duplicate",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.create-duplicate",
+    "kind": "grpc",
+    "method": "CreateParityUsers",
+    "request": {
+      "payload": [
+        {
+          "id": 1,
+          "handle": "dup"
+        }
+      ]
+    }
+  },
+  "response": {
+    "ok": false,
+    "code": 13,
+    "details": {
+      "message": "INTERNAL_SERVER_ERROR",
+      "reqId": "<uuid>",
+      "err": {
+        "offset": 0,
+        "errorNum": 1,
+        "isRecoverable": false,
+        "code": "ORA-00001"
+      },
+      "detail": "insert into \"PARITY\".\"users\" (\"handle\", \"id\") values (:1, :2) - ORA-00001: unique constraint (PARITY.users_pkey) violated on table PARITY.users columns (id)\nORA-03301: (ORA-00001 details) row with column values (id:1) already exists\nHelp: https://docs.oracle.com/error-help/db/ora-00001/"
+    }
+  }
+}

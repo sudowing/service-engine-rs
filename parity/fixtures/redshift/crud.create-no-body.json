@@ -1,0 +1,49 @@
+{
+  "id": "crud.create-no-body",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-no-body",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/public_users",
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into \"public\".\"users\" default values",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "error": {
+          "length": 216,
+          "name": "error",
+          "severity": "ERROR",
+          "code": "23502",
+          "detail": "Failing row contains (null, null, null, null, null, null).",
+          "schema": "public",
+          "table": "users",
+          "column": "id",
+          "file": "execMain.c",
+          "line": "1982",
+          "routine": "ExecConstraints"
+        },
+        "request_detail": {
+          "category": "service",
+          "resource": "public_users",
+          "method": "POST",
+          "record": false,
+          "reqId": "<uuid>",
+          "operation": "create",
+          "sql": "insert into \"public\".\"users\" default values"
+        }
+      }
+    }
+  }
+}

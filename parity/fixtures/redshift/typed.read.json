@@ -1,0 +1,47 @@
+{
+  "id": "typed.read",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.read",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_typed_values/record",
+    "query": [
+      [
+        "id",
+        "1"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"c_bigint\", \"c_boolean\", \"c_char\", \"c_date\", \"c_decimal\", \"c_double\", \"c_integer\", \"c_real\", \"c_smallint\", \"c_text\", \"c_timestamp\", \"c_timestamptz\", \"c_varchar\", \"id\" from \"public\".\"typed_values\" where \"id\" = 1",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "c_bigint": "9007199254740993",
+        "c_boolean": true,
+        "c_char": "abc  ",
+        "c_date": "2024-01-02T00:00:00.000Z",
+        "c_decimal": "1234.56",
+        "c_double": 2.25,
+        "c_integer": 2,
+        "c_real": 1.5,
+        "c_smallint": 1,
+        "c_text": "some text",
+        "c_timestamp": "2024-01-02T03:04:05.000Z",
+        "c_timestamptz": "2024-01-02T03:04:05.000Z",
+        "c_varchar": "hello",
+        "id": 1
+      }
+    }
+  }
+}

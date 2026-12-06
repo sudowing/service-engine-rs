@@ -1,0 +1,66 @@
+{
+  "id": "gql.search-invalid-value",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-invalid-value",
+    "kind": "graphql",
+    "query": "{ SearchSeParityUsers(payload: { equal: { id: 1.5 } }) { data { id } } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errors": [
+          {
+            "message": "Bad request: context_errors",
+            "locations": [
+              {
+                "line": 1,
+                "column": 3
+              }
+            ],
+            "path": [
+              "SearchSeParityUsers"
+            ],
+            "extensions": {
+              "detail": {
+                "errorType": "context_errors",
+                "error": [
+                  {
+                    "field": "id",
+                    "error": "'id': 1.5"
+                  }
+                ]
+              },
+              "reqId": "<uuid>",
+              "code": "BAD_USER_INPUT",
+              "exception": {
+                "detail": {
+                  "errorType": "context_errors",
+                  "error": [
+                    {
+                      "field": "id",
+                      "error": "'id': 1.5"
+                    }
+                  ]
+                },
+                "reqId": "<uuid>",
+                "stacktrace": "<stack>"
+              }
+            }
+          }
+        ],
+        "data": {
+          "SearchSeParityUsers": null
+        }
+      }
+    }
+  }
+}

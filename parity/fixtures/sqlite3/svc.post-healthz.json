@@ -1,0 +1,24 @@
+{
+  "id": "svc.post-healthz",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.post-healthz",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/healthz",
+    "note": "allowedMethods -> 405"
+  },
+  "response": {
+    "status": 405,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "allow": "HEAD, GET",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "text": "Method Not Allowed"
+    }
+  }
+}

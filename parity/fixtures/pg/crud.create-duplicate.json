@@ -1,0 +1,53 @@
+{
+  "id": "crud.create-duplicate",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-duplicate",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/public_users",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 1,
+      "handle": "dup"
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into \"public\".\"users\" (\"handle\", \"id\") values ('dup', 1) returning \"active\", \"email\", \"handle\", \"id\", \"score\"",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "error": {
+          "length": 180,
+          "name": "error",
+          "severity": "ERROR",
+          "code": "23505",
+          "detail": "Key (id)=(1) already exists.",
+          "schema": "public",
+          "table": "users",
+          "constraint": "users_pkey",
+          "file": "nbtinsert.c",
+          "line": "666",
+          "routine": "_bt_check_unique"
+        },
+        "request_detail": {
+          "category": "service",
+          "resource": "public_users",
+          "method": "POST",
+          "record": false,
+          "reqId": "<uuid>",
+          "operation": "create",
+          "sql": "insert into \"public\".\"users\" (\"handle\", \"id\") values ('dup', 1) returning \"active\", \"email\", \"handle\", \"id\", \"score\""
+        }
+      }
+    }
+  }
+}

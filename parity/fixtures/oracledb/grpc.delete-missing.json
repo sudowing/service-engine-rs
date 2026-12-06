@@ -1,0 +1,18 @@
+{
+  "id": "grpc.delete-missing",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.delete-missing",
+    "kind": "grpc",
+    "method": "DeleteParityUsers",
+    "request": {
+      "id": 999
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "number": 0
+    }
+  }
+}

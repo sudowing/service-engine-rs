@@ -1,0 +1,31 @@
+{
+  "id": "pseries.gql.update-missing",
+  "corpus": "97-pseries.json",
+  "request": {
+    "id": "pseries.gql.update-missing",
+    "kind": "graphql",
+    "query": "mutation { UpdatePublicUsers(keys: { id: 9999 }, payload: { handle: \"nobody\" }) { data { success } } }",
+    "note": "P7"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "UpdatePublicUsers": {
+            "data": {
+              "success": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

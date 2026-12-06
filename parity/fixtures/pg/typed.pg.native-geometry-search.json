@@ -1,0 +1,47 @@
+{
+  "id": "typed.pg.native-geometry-search",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.pg.native-geometry-search",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_pg_geom_native",
+    "query": [
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"c_box\", \"c_circle\", \"c_line\", \"c_lseg\", \"c_path\", \"c_point\", \"c_polygon\", \"id\" from \"public\".\"pg_geom_native\" order by \"id\" asc limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "error": {
+            "code": "ERR_BUFFER_OUT_OF_BOUNDS"
+          },
+          "request_detail": {
+            "category": "service",
+            "resource": "public_pg_geom_native",
+            "method": "GET",
+            "record": false,
+            "reqId": "<uuid>",
+            "operation": "search",
+            "sql": "select \"c_box\", \"c_circle\", \"c_line\", \"c_lseg\", \"c_path\", \"c_point\", \"c_polygon\", \"id\" from \"public\".\"pg_geom_native\" order by \"id\" asc limit 100"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "crud.create-query-payload-ignored",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-query-payload-ignored",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/dbo_users",
+    "query": [
+      [
+        "handle",
+        "zzz"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 104,
+      "handle": "hotel"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into [dbo].[users] ([handle], [id]) output inserted.[id], inserted.[handle], inserted.[email], inserted.[score], inserted.[active] values ('hotel', 104)",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "id": 104,
+        "handle": "hotel",
+        "email": null,
+        "score": null,
+        "active": null
+      }
+    }
+  }
+}

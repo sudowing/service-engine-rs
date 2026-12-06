@@ -1,0 +1,48 @@
+{
+  "id": "svc.cors.simple",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.cors.simple",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/healthz",
+    "headers": {
+      "origin": "http://example.com"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "serviceVersion": "0.0.0-parity",
+        "hostname": "<hostname>",
+        "timestamp": "<ts>",
+        "metadata": {
+          "appShortName": "parity-app",
+          "title": "Parity App",
+          "description": "service-engine parity reference app",
+          "termsOfService": "http://example.com/terms",
+          "name": "Parity",
+          "email": "parity@example.com",
+          "url": "http://example.com",
+          "servers": [
+            "http://localhost:18080"
+          ],
+          "appName": "parity-app",
+          "routerPrefix": "/parity-app"
+        },
+        "db_info": {
+          "dialect": "mysql2",
+          "version": "8.4.13",
+          "pageLimit": 100
+        }
+      }
+    }
+  }
+}

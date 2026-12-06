@@ -1,0 +1,74 @@
+{
+  "id": "typed.create-pg",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.create-pg",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/public_typed_values",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 3,
+      "c_smallserial": 3,
+      "c_serial": 3,
+      "c_bigserial": "3"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into \"public\".\"typed_values\" (\"c_bigserial\", \"c_serial\", \"c_smallserial\", \"id\") values ('3', 3, 3, 3) returning \"c_bigint\", \"c_bigserial\", \"c_bit\", \"c_boolean\", \"c_bytea\", \"c_char\", \"c_cidr\", \"c_date\", \"c_daterange\", \"c_double\", \"c_inet\", \"c_int4range\", \"c_int8range\", \"c_int_array\", \"c_integer\", \"c_interval\", \"c_json\", \"c_jsonb\", \"c_macaddr\", \"c_money\", \"c_mood\", \"c_name\", \"c_numeric\", \"c_numrange\", \"c_oid\", \"c_real\", \"c_serial\", \"c_smallint\", \"c_smallserial\", \"c_text\", \"c_text_array\", \"c_time\", \"c_timestamp\", \"c_timestamptz\", \"c_tsrange\", \"c_tsvector\", \"c_uuid\", \"c_varbit\", \"c_varchar\", \"c_xml\", \"id\"",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "c_bigint": null,
+        "c_bigserial": "3",
+        "c_bit": null,
+        "c_boolean": null,
+        "c_bytea": null,
+        "c_char": null,
+        "c_cidr": null,
+        "c_date": null,
+        "c_daterange": null,
+        "c_double": null,
+        "c_inet": null,
+        "c_int4range": null,
+        "c_int8range": null,
+        "c_int_array": null,
+        "c_integer": null,
+        "c_interval": null,
+        "c_json": null,
+        "c_jsonb": null,
+        "c_macaddr": null,
+        "c_money": null,
+        "c_mood": null,
+        "c_name": null,
+        "c_numeric": null,
+        "c_numrange": null,
+        "c_oid": null,
+        "c_real": null,
+        "c_serial": 3,
+        "c_smallint": null,
+        "c_smallserial": 3,
+        "c_text": null,
+        "c_text_array": null,
+        "c_time": null,
+        "c_timestamp": null,
+        "c_timestamptz": null,
+        "c_tsrange": null,
+        "c_tsvector": null,
+        "c_uuid": null,
+        "c_varbit": null,
+        "c_varchar": null,
+        "c_xml": null,
+        "id": 3
+      }
+    }
+  }
+}

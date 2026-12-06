@@ -1,0 +1,48 @@
+{
+  "id": "gql.search-null",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-null",
+    "kind": "graphql",
+    "query": "{ SearchPublicUsers(payload: { null: { email: \"x\" } }, context: { orderBy: \"id\" }) { data { id } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchPublicUsers": {
+            "data": [
+              {
+                "id": 3
+              },
+              {
+                "id": 101
+              },
+              {
+                "id": 104
+              },
+              {
+                "id": 105
+              },
+              {
+                "id": 111
+              },
+              {
+                "id": 112
+              }
+            ],
+            "sql": "select \"id\" from \"public\".\"users\" where (\"email\" is null) order by \"id\" asc limit 100"
+          }
+        }
+      }
+    }
+  }
+}

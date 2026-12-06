@@ -1,0 +1,44 @@
+{
+  "id": "search.duplicate-single",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.duplicate-single",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_users",
+    "query": [
+      [
+        "handle",
+        "alpha"
+      ],
+      [
+        "handle",
+        "bravo"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "note": "P-118"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "handle",
+            "error": "'handle' was sent more than once; the 'equal' operation takes a single value"
+          }
+        ]
+      }
+    }
+  }
+}

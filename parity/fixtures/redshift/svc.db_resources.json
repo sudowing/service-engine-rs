@@ -1,0 +1,483 @@
+{
+  "id": "svc.db_resources",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.db_resources",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/db_resources"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "public_i001_post_counts": {
+          "n": {
+            "resource_schema": "public",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 2,
+            "resource_column_name": "n",
+            "notnull": false,
+            "type": "bigint",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "user_id": {
+            "resource_schema": "public",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 1,
+            "resource_column_name": "user_id",
+            "notnull": false,
+            "type": "integer",
+            "primarykey": false,
+            "uniquekey": false
+          }
+        },
+        "public_logs": {
+          "level": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "logs",
+            "resource_column_id": 2,
+            "resource_column_name": "level",
+            "notnull": false,
+            "type": "integer",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "msg": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "logs",
+            "resource_column_id": 1,
+            "resource_column_name": "msg",
+            "notnull": false,
+            "type": "character varying(20)",
+            "primarykey": false,
+            "uniquekey": false
+          }
+        },
+        "public_memberships": {
+          "group_id": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "memberships",
+            "resource_column_id": 2,
+            "resource_column_name": "group_id",
+            "notnull": true,
+            "type": "integer",
+            "primarykey": true,
+            "uniquekey": false
+          },
+          "role": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "memberships",
+            "resource_column_id": 3,
+            "resource_column_name": "role",
+            "notnull": false,
+            "type": "character varying(20)",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "user_id": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "memberships",
+            "resource_column_id": 1,
+            "resource_column_name": "user_id",
+            "notnull": true,
+            "type": "integer",
+            "primarykey": true,
+            "uniquekey": false
+          }
+        },
+        "public_posts": {
+          "id": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": true,
+            "type": "integer",
+            "primarykey": true,
+            "uniquekey": false
+          },
+          "title": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 3,
+            "resource_column_name": "title",
+            "notnull": false,
+            "type": "character varying(100)",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "user_id": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 2,
+            "resource_column_name": "user_id",
+            "notnull": false,
+            "type": "integer",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "views": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 4,
+            "resource_column_name": "views",
+            "notnull": false,
+            "type": "integer",
+            "primarykey": false,
+            "uniquekey": false
+          }
+        },
+        "public_ro_items": {
+          "id": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "ro_items",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": true,
+            "type": "integer",
+            "primarykey": true,
+            "uniquekey": false
+          },
+          "name": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "ro_items",
+            "resource_column_id": 2,
+            "resource_column_name": "name",
+            "notnull": false,
+            "type": "character varying(50)",
+            "primarykey": false,
+            "uniquekey": false
+          }
+        },
+        "public_typed_values": {
+          "c_bigint": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 4,
+            "resource_column_name": "c_bigint",
+            "notnull": false,
+            "type": "bigint",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "c_boolean": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 8,
+            "resource_column_name": "c_boolean",
+            "notnull": false,
+            "type": "boolean",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "c_char": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 9,
+            "resource_column_name": "c_char",
+            "notnull": false,
+            "type": "character(5)",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "c_date": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 12,
+            "resource_column_name": "c_date",
+            "notnull": false,
+            "type": "date",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "c_decimal": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 5,
+            "resource_column_name": "c_decimal",
+            "notnull": false,
+            "type": "numeric(10,2)",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "c_double": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 7,
+            "resource_column_name": "c_double",
+            "notnull": false,
+            "type": "double precision",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "c_integer": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 3,
+            "resource_column_name": "c_integer",
+            "notnull": false,
+            "type": "integer",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "c_real": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 6,
+            "resource_column_name": "c_real",
+            "notnull": false,
+            "type": "real",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "c_smallint": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 2,
+            "resource_column_name": "c_smallint",
+            "notnull": false,
+            "type": "smallint",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "c_text": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 11,
+            "resource_column_name": "c_text",
+            "notnull": false,
+            "type": "text",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "c_timestamp": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 13,
+            "resource_column_name": "c_timestamp",
+            "notnull": false,
+            "type": "timestamp without time zone",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "c_timestamptz": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 14,
+            "resource_column_name": "c_timestamptz",
+            "notnull": false,
+            "type": "timestamp with time zone",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "c_varchar": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 10,
+            "resource_column_name": "c_varchar",
+            "notnull": false,
+            "type": "character varying(20)",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "id": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": true,
+            "type": "integer",
+            "primarykey": true,
+            "uniquekey": false
+          }
+        },
+        "public_users": {
+          "active": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 5,
+            "resource_column_name": "active",
+            "notnull": false,
+            "type": "boolean",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "email": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 3,
+            "resource_column_name": "email",
+            "notnull": false,
+            "type": "character varying(100)",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "handle": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 2,
+            "resource_column_name": "handle",
+            "notnull": true,
+            "type": "character varying(50)",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "id": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": true,
+            "type": "integer",
+            "primarykey": true,
+            "uniquekey": false
+          },
+          "score": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 4,
+            "resource_column_name": "score",
+            "notnull": false,
+            "type": "real",
+            "primarykey": false,
+            "uniquekey": false
+          }
+        },
+        "public_v_users": {
+          "handle": {
+            "resource_schema": "public",
+            "resource_type": "view",
+            "resource_name": "v_users",
+            "resource_column_id": 2,
+            "resource_column_name": "handle",
+            "notnull": false,
+            "type": "character varying(50)",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "id": {
+            "resource_schema": "public",
+            "resource_type": "view",
+            "resource_name": "v_users",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": false,
+            "type": "integer",
+            "primarykey": false,
+            "uniquekey": false
+          }
+        },
+        "public_i001_post_counts:public_posts": {
+          "n": {
+            "resource_schema": "public",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 2,
+            "resource_column_name": "n",
+            "notnull": false,
+            "type": "bigint",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "user_id": {
+            "resource_schema": "public",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 1,
+            "resource_column_name": "user_id",
+            "notnull": false,
+            "type": "integer",
+            "primarykey": false,
+            "uniquekey": false
+          }
+        },
+        "public_posts:public_posts": {
+          "id": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": true,
+            "type": "integer",
+            "primarykey": true,
+            "uniquekey": false
+          },
+          "title": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 3,
+            "resource_column_name": "title",
+            "notnull": false,
+            "type": "character varying(100)",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "user_id": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 2,
+            "resource_column_name": "user_id",
+            "notnull": false,
+            "type": "integer",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "views": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 4,
+            "resource_column_name": "views",
+            "notnull": false,
+            "type": "integer",
+            "primarykey": false,
+            "uniquekey": false
+          }
+        }
+      }
+    }
+  }
+}

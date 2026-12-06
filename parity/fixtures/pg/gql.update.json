@@ -1,0 +1,32 @@
+{
+  "id": "gql.update",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.update",
+    "kind": "graphql",
+    "query": "mutation { UpdatePublicUsers(keys: { id: 300 }, payload: { handle: \"gql2\" }) { data { id handle } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "UpdatePublicUsers": {
+            "data": {
+              "id": 300,
+              "handle": "gql2"
+            },
+            "sql": "update \"public\".\"users\" set \"handle\" = 'gql2' where \"id\" = 300 returning \"id\", \"handle\""
+          }
+        }
+      }
+    }
+  }
+}

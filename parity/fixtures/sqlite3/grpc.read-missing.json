@@ -1,0 +1,22 @@
+{
+  "id": "grpc.read-missing",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.read-missing",
+    "kind": "grpc",
+    "method": "ReadUsers",
+    "request": {
+      "id": 999
+    }
+  },
+  "response": {
+    "ok": false,
+    "code": 5,
+    "details": {
+      "message": "BAD_REQUEST",
+      "reqId": "<uuid>",
+      "err": {},
+      "detail": "Unique Record Not Found with those keys"
+    }
+  }
+}

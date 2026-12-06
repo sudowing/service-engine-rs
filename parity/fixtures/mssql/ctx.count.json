@@ -1,0 +1,46 @@
+{
+  "id": "ctx.count",
+  "corpus": "20-rest-context.json",
+  "request": {
+    "id": "ctx.count",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_users",
+    "query": [
+      [
+        "|limit",
+        "1"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-count": "1",
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select top (1) [id], [handle], [email], [score], [active] from [dbo].[users] order by [id] asc",
+      "x-count": "3",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "handle": "alpha",
+          "email": "a@x.io",
+          "score": 1.5,
+          "active": true
+        }
+      ]
+    }
+  }
+}

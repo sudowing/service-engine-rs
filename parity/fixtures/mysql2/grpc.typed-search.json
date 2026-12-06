@@ -1,0 +1,133 @@
+{
+  "id": "grpc.typed-search",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.typed-search",
+    "kind": "grpc",
+    "method": "SearchSeParityTypedValues",
+    "request": {
+      "context": {
+        "orderBy": "id"
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "c_bigint": "9007199254740992",
+          "c_binary": "abcd",
+          "c_bit": 0,
+          "c_blob": "blob",
+          "c_char": "abc",
+          "c_date": "Tue Jan 02 2024 00:00:00 GMT+0000 (Coordinated Universal Time)",
+          "c_datetime": "Tue Jan 02 2024 03:04:05 GMT+0000 (Coordinated Universal Time)",
+          "c_decimal": "1234.56",
+          "c_double": "2.25",
+          "c_enum": "a",
+          "c_float": "1.5",
+          "c_geometry": {
+            "fields": {
+              "0": {
+                "listValue": {
+                  "values": [
+                    {
+                      "structValue": {
+                        "fields": {
+                          "x": {
+                            "numberValue": 0
+                          },
+                          "y": {
+                            "numberValue": 0
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "structValue": {
+                        "fields": {
+                          "x": {
+                            "numberValue": 1
+                          },
+                          "y": {
+                            "numberValue": 0
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "structValue": {
+                        "fields": {
+                          "x": {
+                            "numberValue": 1
+                          },
+                          "y": {
+                            "numberValue": 1
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "structValue": {
+                        "fields": {
+                          "x": {
+                            "numberValue": 0
+                          },
+                          "y": {
+                            "numberValue": 0
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "c_int": 4,
+          "c_json": {
+            "structValue": {
+              "fields": {
+                "a": {
+                  "numberValue": 1
+                }
+              }
+            }
+          },
+          "c_mediumint": 3,
+          "c_point": {
+            "fields": {
+              "x": {
+                "numberValue": 1
+              },
+              "y": {
+                "numberValue": 2
+              }
+            }
+          },
+          "c_set": "x,y",
+          "c_smallint": 2,
+          "c_text": "some text",
+          "c_time": "03:04:05",
+          "c_timestamp": "Tue Jan 02 2024 03:04:05 GMT+0000 (Coordinated Universal Time)",
+          "c_tinyint": 1,
+          "c_varbinary": "ޭ��",
+          "c_varchar": "hello",
+          "c_year": 2024,
+          "id": 1
+        },
+        {
+          "c_geometry": {},
+          "c_point": {},
+          "id": 2
+        },
+        {
+          "c_geometry": {},
+          "c_point": {},
+          "id": 3
+        }
+      ]
+    }
+  }
+}

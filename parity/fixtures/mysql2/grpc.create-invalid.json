@@ -1,0 +1,51 @@
+{
+  "id": "grpc.create-invalid",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.create-invalid",
+    "kind": "grpc",
+    "method": "CreateSeParityUsers",
+    "request": {
+      "payload": [
+        {
+          "id": 403,
+          "handle": ""
+        }
+      ]
+    }
+  },
+  "response": {
+    "ok": false,
+    "code": 3,
+    "details": {
+      "message": "BAD_REQUEST",
+      "detail": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": [
+            {
+              "handle": "",
+              "id": 403
+            }
+          ],
+          "details": [
+            {
+              "message": "\"[0].handle\" is not allowed to be empty",
+              "path": [
+                0,
+                "handle"
+              ],
+              "type": "string.empty",
+              "context": {
+                "label": "[0].handle",
+                "value": "",
+                "key": "handle"
+              }
+            }
+          ]
+        }
+      },
+      "reqId": "<uuid>"
+    }
+  }
+}

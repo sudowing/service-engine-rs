@@ -1,0 +1,40 @@
+{
+  "id": "crud.create-empty-array",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-empty-array",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/public_users",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": []
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "error": {},
+          "request_detail": {
+            "category": "service",
+            "resource": "public_users",
+            "method": "POST",
+            "record": false,
+            "reqId": "<uuid>",
+            "operation": "create",
+            "sql": ""
+          }
+        }
+      ]
+    }
+  }
+}

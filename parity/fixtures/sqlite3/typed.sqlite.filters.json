@@ -1,0 +1,51 @@
+{
+  "id": "typed.sqlite.filters",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.sqlite.filters",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/_typed_values",
+    "query": [
+      [
+        "c_boolean",
+        "1"
+      ],
+      [
+        "c_real.gt",
+        "1"
+      ],
+      [
+        "c_decimal",
+        "1234.56"
+      ],
+      [
+        "|fields",
+        "id,c_boolean,c_real,c_decimal"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select `id`, `c_boolean`, `c_real`, `c_decimal` from `typed_values` where (`c_boolean` = true and `c_real` > 1 and `c_decimal` = 1234.56) limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "c_boolean": true,
+          "c_real": 1.5,
+          "c_decimal": 1234.56
+        }
+      ]
+    }
+  }
+}

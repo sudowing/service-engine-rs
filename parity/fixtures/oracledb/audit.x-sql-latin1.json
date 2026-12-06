@@ -1,0 +1,32 @@
+{
+  "id": "audit.x-sql-latin1",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.x-sql-latin1",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_users",
+    "query": [
+      [
+        "handle",
+        "José"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select%20*%20from%20(select%20%22id%22%2C%20%22handle%22%2C%20%22email%22%2C%20%22score%22%2C%20%22active%22%20from%20%22PARITY%22.%22users%22%20where%20(%22handle%22%20%3D%20'Jos%C3%A9'))%20where%20rownum%20%3C%3D%20100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": []
+    }
+  }
+}

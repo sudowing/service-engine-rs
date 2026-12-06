@@ -1,0 +1,53 @@
+{
+  "id": "geo.radius-far",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.radius-far",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_places",
+    "query": [
+      [
+        "pt.geo_radius",
+        "-77.0365,38.8977,400000"
+      ],
+      [
+        "|fields",
+        "id,name"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"id\", \"name\" from \"public\".\"places\" where (\"pt\" && ST_Expand(ST_SetSRID(ST_MakePoint(-77.0365, 38.8977), 4326), 4.663143656310762) and ST_DWithin(\"pt\"::geography, (ST_SetSRID(ST_MakePoint(-77.0365, 38.8977), 4326))::geography, 400000)) order by \"id\" asc limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "name": "white house"
+        },
+        {
+          "id": 2,
+          "name": "capitol"
+        },
+        {
+          "id": 3,
+          "name": "times square"
+        }
+      ]
+    }
+  }
+}

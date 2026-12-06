@@ -1,0 +1,48 @@
+{
+  "id": "search.duplicate-multi",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.duplicate-multi",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_users",
+    "query": [
+      [
+        "id.in",
+        "1"
+      ],
+      [
+        "id.in",
+        "2"
+      ]
+    ],
+    "note": "P-118 -> 500"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "active": 1,
+          "email": "a@x.io",
+          "handle": "alpha",
+          "id": 1,
+          "score": 1.5
+        },
+        {
+          "active": 0,
+          "email": "b@x.io",
+          "handle": "bravo",
+          "id": 2,
+          "score": 2.5
+        }
+      ]
+    }
+  }
+}

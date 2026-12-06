@@ -1,0 +1,53 @@
+{
+  "id": "svc.db_resources.complex",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.db_resources.complex",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/db_resources",
+    "query": [
+      [
+        "resource",
+        "_i001_post_counts:_posts"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "_i001_post_counts:_posts": {
+          "n": {
+            "resource_schema": "",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 1,
+            "resource_column_name": "n",
+            "notnull": 0,
+            "type": "",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "user_id": {
+            "resource_schema": "",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 0,
+            "resource_column_name": "user_id",
+            "notnull": 0,
+            "type": "integer",
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        }
+      }
+    }
+  }
+}

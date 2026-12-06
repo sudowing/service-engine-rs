@@ -1,0 +1,100 @@
+{
+  "id": "gql.create-invalid",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.create-invalid",
+    "kind": "graphql",
+    "query": "mutation { CreatePublicUsers(payload: [{ id: 301, handle: \"\" }]) { sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errors": [
+          {
+            "message": "Bad request: validation_error",
+            "locations": [
+              {
+                "line": 1,
+                "column": 12
+              }
+            ],
+            "path": [
+              "CreatePublicUsers"
+            ],
+            "extensions": {
+              "detail": {
+                "errorType": "validation_error",
+                "error": {
+                  "_original": [
+                    {
+                      "handle": "",
+                      "id": 301
+                    }
+                  ],
+                  "details": [
+                    {
+                      "message": "\"[0].handle\" is not allowed to be empty",
+                      "path": [
+                        0,
+                        "handle"
+                      ],
+                      "type": "string.empty",
+                      "context": {
+                        "label": "[0].handle",
+                        "value": "",
+                        "key": "handle"
+                      }
+                    }
+                  ]
+                }
+              },
+              "reqId": "<uuid>",
+              "code": "BAD_USER_INPUT",
+              "exception": {
+                "detail": {
+                  "errorType": "validation_error",
+                  "error": {
+                    "_original": [
+                      {
+                        "handle": "",
+                        "id": 301
+                      }
+                    ],
+                    "details": [
+                      {
+                        "message": "\"[0].handle\" is not allowed to be empty",
+                        "path": [
+                          0,
+                          "handle"
+                        ],
+                        "type": "string.empty",
+                        "context": {
+                          "label": "[0].handle",
+                          "value": "",
+                          "key": "handle"
+                        }
+                      }
+                    ]
+                  }
+                },
+                "reqId": "<uuid>",
+                "stacktrace": "<stack>"
+              }
+            }
+          }
+        ],
+        "data": {
+          "CreatePublicUsers": null
+        }
+      }
+    }
+  }
+}

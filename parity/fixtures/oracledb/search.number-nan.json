@@ -1,0 +1,36 @@
+{
+  "id": "search.number-nan",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.number-nan",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_users",
+    "query": [
+      [
+        "id",
+        "abc"
+      ]
+    ]
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "id",
+            "error": "'id': number conversion failed to provide meaningful value (abc = NaN)"
+          }
+        ]
+      }
+    }
+  }
+}

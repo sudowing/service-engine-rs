@@ -1,0 +1,48 @@
+{
+  "id": "search.memberships",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.memberships",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_memberships",
+    "query": [
+      [
+        "|orderBy",
+        "user_id,group_id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"group_id\", \"role\", \"user_id\" from \"public\".\"memberships\" order by \"user_id\" asc, \"group_id\" asc limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "group_id": 10,
+          "role": "owner",
+          "user_id": 1
+        },
+        {
+          "group_id": 20,
+          "role": "member",
+          "user_id": 1
+        },
+        {
+          "group_id": 10,
+          "role": "member",
+          "user_id": 2
+        }
+      ]
+    }
+  }
+}

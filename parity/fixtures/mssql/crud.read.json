@@ -1,0 +1,38 @@
+{
+  "id": "crud.read",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.read",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_users/record",
+    "query": [
+      [
+        "id",
+        "1"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select [id], [handle], [email], [score], [active] from [dbo].[users] where [id] = 1",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "id": 1,
+        "handle": "alpha",
+        "email": "a@x.io",
+        "score": 1.5,
+        "active": true
+      }
+    }
+  }
+}

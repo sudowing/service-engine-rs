@@ -1,0 +1,38 @@
+{
+  "id": "membership.delete",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "membership.delete",
+    "kind": "rest",
+    "method": "DELETE",
+    "path": "/parity-app/service/_memberships/record",
+    "query": [
+      [
+        "user_id",
+        "2"
+      ],
+      [
+        "group_id",
+        "10"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "delete from `memberships` where `user_id` = 2 and `group_id` = 10",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "count": 1
+      }
+    }
+  }
+}

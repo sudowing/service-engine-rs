@@ -1,0 +1,37 @@
+{
+  "id": "pseries.gql.fragment-spread-top",
+  "corpus": "97-pseries.json",
+  "request": {
+    "id": "pseries.gql.fragment-spread-top",
+    "kind": "graphql",
+    "query": "{ SearchDboUsers(context: { limit: 2, orderBy: \"id\" }) { ... { data { ... on DboUsers { id } } } sql } }",
+    "note": "P21"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchDboUsers": {
+            "data": [
+              {
+                "id": 1
+              },
+              {
+                "id": 2
+              }
+            ],
+            "sql": "select top (2) [id] from [dbo].[users] order by [id] asc"
+          }
+        }
+      }
+    }
+  }
+}

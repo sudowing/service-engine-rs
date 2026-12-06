@@ -1,0 +1,48 @@
+{
+  "id": "crud.create-missing-not-null",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-missing-not-null",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/dbo_users",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 109
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into [dbo].[users] ([id]) output inserted.[id], inserted.[handle], inserted.[email], inserted.[score], inserted.[active] values (109)",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "error": {
+          "code": "EREQUEST",
+          "number": 515,
+          "state": 2,
+          "class": 16,
+          "serverName": "se-mssql",
+          "procName": "",
+          "lineNumber": 1
+        },
+        "request_detail": {
+          "category": "service",
+          "resource": "dbo_users",
+          "method": "POST",
+          "record": false,
+          "reqId": "<uuid>",
+          "operation": "create",
+          "sql": "insert into [dbo].[users] ([id]) output inserted.[id], inserted.[handle], inserted.[email], inserted.[score], inserted.[active] values (109)"
+        }
+      }
+    }
+  }
+}

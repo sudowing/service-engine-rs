@@ -1,0 +1,637 @@
+{
+  "id": "svc.db_resources",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.db_resources",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/db_resources"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "dbo_logs": {
+          "msg": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "logs",
+            "resource_column_id": 1,
+            "resource_column_name": "msg",
+            "notnull": 0,
+            "type": "nvarchar",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "level": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "logs",
+            "resource_column_id": 2,
+            "resource_column_name": "level",
+            "notnull": 0,
+            "type": "int",
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "dbo_memberships": {
+          "user_id": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "memberships",
+            "resource_column_id": 1,
+            "resource_column_name": "user_id",
+            "notnull": 1,
+            "type": "int",
+            "primarykey": 1,
+            "uniquekey": 0
+          },
+          "group_id": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "memberships",
+            "resource_column_id": 2,
+            "resource_column_name": "group_id",
+            "notnull": 1,
+            "type": "int",
+            "primarykey": 1,
+            "uniquekey": 0
+          },
+          "role": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "memberships",
+            "resource_column_id": 3,
+            "resource_column_name": "role",
+            "notnull": 0,
+            "type": "nvarchar",
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "dbo_posts": {
+          "id": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": 1,
+            "type": "int",
+            "primarykey": 1,
+            "uniquekey": 0
+          },
+          "user_id": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 2,
+            "resource_column_name": "user_id",
+            "notnull": 0,
+            "type": "int",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "title": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 3,
+            "resource_column_name": "title",
+            "notnull": 0,
+            "type": "nvarchar",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "views": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 4,
+            "resource_column_name": "views",
+            "notnull": 0,
+            "type": "int",
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "dbo_ro_items": {
+          "id": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "ro_items",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": 1,
+            "type": "int",
+            "primarykey": 1,
+            "uniquekey": 0
+          },
+          "name": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "ro_items",
+            "resource_column_id": 2,
+            "resource_column_name": "name",
+            "notnull": 0,
+            "type": "nvarchar",
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "dbo_typed_values": {
+          "id": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": 1,
+            "type": "int",
+            "primarykey": 1,
+            "uniquekey": 0
+          },
+          "c_bit": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 2,
+            "resource_column_name": "c_bit",
+            "notnull": 0,
+            "type": "bit",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_tinyint": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 3,
+            "resource_column_name": "c_tinyint",
+            "notnull": 0,
+            "type": "tinyint",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_smallint": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 4,
+            "resource_column_name": "c_smallint",
+            "notnull": 0,
+            "type": "smallint",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_int": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 5,
+            "resource_column_name": "c_int",
+            "notnull": 0,
+            "type": "int",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_bigint": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 6,
+            "resource_column_name": "c_bigint",
+            "notnull": 0,
+            "type": "bigint",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_decimal": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 7,
+            "resource_column_name": "c_decimal",
+            "notnull": 0,
+            "type": "decimal",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_numeric": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 8,
+            "resource_column_name": "c_numeric",
+            "notnull": 0,
+            "type": "numeric",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_money": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 9,
+            "resource_column_name": "c_money",
+            "notnull": 0,
+            "type": "money",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_smallmoney": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 10,
+            "resource_column_name": "c_smallmoney",
+            "notnull": 0,
+            "type": "smallmoney",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_float": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 11,
+            "resource_column_name": "c_float",
+            "notnull": 0,
+            "type": "float",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_real": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 12,
+            "resource_column_name": "c_real",
+            "notnull": 0,
+            "type": "real",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_date": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 13,
+            "resource_column_name": "c_date",
+            "notnull": 0,
+            "type": "date",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_datetime": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 14,
+            "resource_column_name": "c_datetime",
+            "notnull": 0,
+            "type": "datetime",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_datetime2": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 15,
+            "resource_column_name": "c_datetime2",
+            "notnull": 0,
+            "type": "datetime2",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_smalldatetime": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 16,
+            "resource_column_name": "c_smalldatetime",
+            "notnull": 0,
+            "type": "smalldatetime",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_datetimeoffset": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 17,
+            "resource_column_name": "c_datetimeoffset",
+            "notnull": 0,
+            "type": "datetimeoffset",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_time": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 18,
+            "resource_column_name": "c_time",
+            "notnull": 0,
+            "type": "time",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_char": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 19,
+            "resource_column_name": "c_char",
+            "notnull": 0,
+            "type": "char",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_varchar": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 20,
+            "resource_column_name": "c_varchar",
+            "notnull": 0,
+            "type": "varchar",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_nchar": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 21,
+            "resource_column_name": "c_nchar",
+            "notnull": 0,
+            "type": "nchar",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_nvarchar": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 22,
+            "resource_column_name": "c_nvarchar",
+            "notnull": 0,
+            "type": "nvarchar",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_text": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 23,
+            "resource_column_name": "c_text",
+            "notnull": 0,
+            "type": "text",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_ntext": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 24,
+            "resource_column_name": "c_ntext",
+            "notnull": 0,
+            "type": "ntext",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_binary": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 25,
+            "resource_column_name": "c_binary",
+            "notnull": 0,
+            "type": "binary",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_varbinary": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 26,
+            "resource_column_name": "c_varbinary",
+            "notnull": 0,
+            "type": "varbinary",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_uniqueidentifier": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 27,
+            "resource_column_name": "c_uniqueidentifier",
+            "notnull": 0,
+            "type": "uniqueidentifier",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_xml": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 28,
+            "resource_column_name": "c_xml",
+            "notnull": 0,
+            "type": "xml",
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "dbo_users": {
+          "id": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": 1,
+            "type": "int",
+            "primarykey": 1,
+            "uniquekey": 0
+          },
+          "handle": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 2,
+            "resource_column_name": "handle",
+            "notnull": 1,
+            "type": "nvarchar",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "email": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 3,
+            "resource_column_name": "email",
+            "notnull": 0,
+            "type": "nvarchar",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "score": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 4,
+            "resource_column_name": "score",
+            "notnull": 0,
+            "type": "float",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "active": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 5,
+            "resource_column_name": "active",
+            "notnull": 0,
+            "type": "bit",
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "dbo_i001_post_counts": {
+          "user_id": {
+            "resource_schema": "dbo",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 1,
+            "resource_column_name": "user_id",
+            "notnull": 0,
+            "type": "int",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "n": {
+            "resource_schema": "dbo",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 2,
+            "resource_column_name": "n",
+            "notnull": 0,
+            "type": "int",
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "dbo_v_users": {
+          "id": {
+            "resource_schema": "dbo",
+            "resource_type": "view",
+            "resource_name": "v_users",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": 1,
+            "type": "int",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "handle": {
+            "resource_schema": "dbo",
+            "resource_type": "view",
+            "resource_name": "v_users",
+            "resource_column_id": 2,
+            "resource_column_name": "handle",
+            "notnull": 1,
+            "type": "nvarchar",
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "dbo_i001_post_counts:dbo_posts": {
+          "user_id": {
+            "resource_schema": "dbo",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 1,
+            "resource_column_name": "user_id",
+            "notnull": 0,
+            "type": "int",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "n": {
+            "resource_schema": "dbo",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 2,
+            "resource_column_name": "n",
+            "notnull": 0,
+            "type": "int",
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "dbo_posts:dbo_posts": {
+          "id": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": 1,
+            "type": "int",
+            "primarykey": 1,
+            "uniquekey": 0
+          },
+          "user_id": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 2,
+            "resource_column_name": "user_id",
+            "notnull": 0,
+            "type": "int",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "title": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 3,
+            "resource_column_name": "title",
+            "notnull": 0,
+            "type": "nvarchar",
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "views": {
+            "resource_schema": "dbo",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 4,
+            "resource_column_name": "views",
+            "notnull": 0,
+            "type": "int",
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        }
+      }
+    }
+  }
+}

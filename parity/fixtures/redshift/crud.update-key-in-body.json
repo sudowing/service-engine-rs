@@ -1,0 +1,33 @@
+{
+  "id": "crud.update-key-in-body",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.update-key-in-body",
+    "kind": "rest",
+    "method": "PUT",
+    "path": "/parity-app/service/public_users/record",
+    "query": [
+      [
+        "id",
+        "100"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 999,
+      "email": "new@x.io"
+    }
+  },
+  "response": {
+    "status": 204,
+    "headers": {
+      "x-request-id": "<uuid>",
+      "x-sql": "update \"public\".\"users\" set \"email\" = 'new@x.io' where \"id\" = 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": null
+  }
+}

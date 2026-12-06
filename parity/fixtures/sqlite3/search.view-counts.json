@@ -1,0 +1,41 @@
+{
+  "id": "search.view-counts",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.view-counts",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/_i001_post_counts",
+    "query": [
+      [
+        "|orderBy",
+        "user_id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select `n`, `user_id` from `i001_post_counts` order by `user_id` asc limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "n": 2,
+          "user_id": 1
+        },
+        {
+          "n": 1,
+          "user_id": 2
+        }
+      ]
+    }
+  }
+}

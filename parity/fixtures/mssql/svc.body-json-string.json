@@ -1,0 +1,25 @@
+{
+  "id": "svc.body-json-string",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.body-json-string",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/dbo_users",
+    "headers": {
+      "content-type": "application/json"
+    },
+    "rawBody": "\"str\""
+  },
+  "response": {
+    "status": 422,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "vary": "Origin",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "text": "body parse error"
+    }
+  }
+}

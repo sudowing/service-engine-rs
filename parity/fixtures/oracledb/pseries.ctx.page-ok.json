@@ -1,0 +1,56 @@
+{
+  "id": "pseries.ctx.page-ok",
+  "corpus": "97-pseries.json",
+  "request": {
+    "id": "pseries.ctx.page-ok",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_users",
+    "query": [
+      [
+        "|page",
+        "2"
+      ],
+      [
+        "|limit",
+        "2"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "note": "P8"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select * from (select row_.*, ROWNUM rownum_ from (select \"id\", \"handle\", \"email\", \"score\", \"active\" from \"PARITY\".\"users\" order by \"id\" asc) row_ where rownum <= 4) where rownum_ > 2",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 3,
+          "handle": "charlie",
+          "email": null,
+          "score": 3.5,
+          "active": 1
+        },
+        {
+          "id": 101,
+          "handle": "echo",
+          "email": null,
+          "score": null,
+          "active": null
+        }
+      ]
+    }
+  }
+}

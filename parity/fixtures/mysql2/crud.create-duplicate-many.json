@@ -1,0 +1,51 @@
+{
+  "id": "crud.create-duplicate-many",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-duplicate-many",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/se_parity_users",
+    "body": [
+      {
+        "id": 1,
+        "handle": "dup"
+      },
+      {
+        "id": 2,
+        "handle": "dup"
+      }
+    ]
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "error": {
+            "code": "ER_DUP_ENTRY",
+            "errno": 1062,
+            "sqlState": "23000",
+            "sqlMessage": "Duplicate entry '1' for key 'users.PRIMARY'",
+            "sql": "insert into `se_parity`.`users` (`handle`, `id`) values ('dup', 1), ('dup', 2)"
+          },
+          "request_detail": {
+            "category": "service",
+            "resource": "se_parity_users",
+            "method": "POST",
+            "record": false,
+            "reqId": "<uuid>",
+            "operation": "create",
+            "sql": "insert into `se_parity`.`users` (`handle`, `id`) values ('dup', 1), ('dup', 2)"
+          }
+        }
+      ]
+    }
+  }
+}

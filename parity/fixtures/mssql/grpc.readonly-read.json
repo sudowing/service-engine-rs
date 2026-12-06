@@ -1,0 +1,19 @@
+{
+  "id": "grpc.readonly-read",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.readonly-read",
+    "kind": "grpc",
+    "method": "ReadDboRoItems",
+    "request": {
+      "id": 1
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "id": 1,
+      "name": "thing"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "geo.geography-column",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.geography-column",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_places",
+    "query": [
+      [
+        "geog.geo_bbox",
+        "-78,38,-76,40"
+      ]
+    ]
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "geog",
+            "error": "'geo_bbox' operation not supported on 'geog' (not a geometry column)"
+          }
+        ]
+      }
+    }
+  }
+}

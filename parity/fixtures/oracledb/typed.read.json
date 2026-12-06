@@ -1,0 +1,57 @@
+{
+  "id": "typed.read",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.read",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_typed_values/record",
+    "query": [
+      [
+        "id",
+        "1"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"id\", \"c_number\", \"c_number_10\", \"c_number_dec\", \"c_float\", \"c_binary_float\", \"c_binary_double\", \"c_varchar2\", \"c_nvarchar2\", \"c_char\", \"c_nchar\", \"c_clob\", \"c_date\", \"c_timestamp\", \"c_timestamptz\", \"c_raw\" from \"PARITY\".\"typed_values\" where \"id\" = 1",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "id": 1,
+        "c_number": 42,
+        "c_number_10": 7,
+        "c_number_dec": 1234.56,
+        "c_float": 2.25,
+        "c_binary_float": 1.5,
+        "c_binary_double": 2.5,
+        "c_varchar2": "hello",
+        "c_nvarchar2": "nvarchar",
+        "c_char": "abc  ",
+        "c_nchar": "nc   ",
+        "c_clob": "clob text",
+        "c_date": "2024-01-02T00:00:00.000Z",
+        "c_timestamp": "2024-01-02T03:04:05.000Z",
+        "c_timestamptz": "2024-01-02T03:04:05.000Z",
+        "c_raw": {
+          "type": "Buffer",
+          "data": [
+            222,
+            173,
+            190,
+            239
+          ]
+        }
+      }
+    }
+  }
+}

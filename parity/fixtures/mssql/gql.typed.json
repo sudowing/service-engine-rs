@@ -1,0 +1,39 @@
+{
+  "id": "gql.typed",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.typed",
+    "kind": "graphql",
+    "query": "{ SearchDboTypedValues(context: { orderBy: \"id\" }) { data { id } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchDboTypedValues": {
+            "data": [
+              {
+                "id": 1
+              },
+              {
+                "id": 2
+              },
+              {
+                "id": 3
+              }
+            ],
+            "sql": "select top (100) [id] from [dbo].[typed_values] order by [id] asc"
+          }
+        }
+      }
+    }
+  }
+}

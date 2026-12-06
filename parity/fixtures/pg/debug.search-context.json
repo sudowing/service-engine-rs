@@ -1,0 +1,85 @@
+{
+  "id": "debug.search-context",
+  "corpus": "70-rest-debug.json",
+  "request": {
+    "id": "debug.search-context",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/debug/public_users",
+    "query": [
+      [
+        "|notWhere",
+        "true"
+      ],
+      [
+        "|statementContext",
+        "or"
+      ],
+      [
+        "|seperator",
+        ";"
+      ],
+      [
+        "|distinct",
+        "yes"
+      ],
+      [
+        "|page",
+        "3"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "now": "<ts>",
+        "reqId": "<uuid>",
+        "url": "/parity-app/debug/public_users?%7CnotWhere=true&%7CstatementContext=or&%7Cseperator=%3B&%7Cdistinct=yes&%7Cpage=3",
+        "record": false,
+        "method": "GET",
+        "category": "debug",
+        "resource": "public_users",
+        "operation": "search",
+        "input": {
+          "payload": {},
+          "context": {
+            "notWhere": "true",
+            "statementContext": "or",
+            "seperator": ";",
+            "distinct": "yes",
+            "page": "3"
+          },
+          "apiType": "REST"
+        },
+        "serviceResponse": {
+          "result": {
+            "query": [],
+            "context": {
+              "fields": [
+                "active",
+                "email",
+                "handle",
+                "id",
+                "score"
+              ],
+              "separator": ";",
+              "notWhere": false,
+              "statementContext": false,
+              "distinct": true,
+              "page": 3,
+              "limit": 100
+            },
+            "sqlString": "select distinct \"active\", \"email\", \"handle\", \"id\", \"score\" from \"public\".\"users\" limit 100 offset 200"
+          }
+        }
+      }
+    }
+  }
+}

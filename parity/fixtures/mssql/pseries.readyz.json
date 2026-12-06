@@ -1,0 +1,52 @@
+{
+  "id": "pseries.readyz",
+  "corpus": "97-pseries.json",
+  "request": {
+    "id": "pseries.readyz",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/readyz",
+    "recordHeaders": [
+      "x-served-by"
+    ],
+    "note": "P2"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*",
+      "x-served-by": "<hostname>"
+    },
+    "body": {
+      "json": {
+        "status": "ready",
+        "hostname": "<hostname>",
+        "serviceVersion": "0.0.0-parity",
+        "timestamp": "<ts>",
+        "uptimeMs": "<ms>",
+        "checks": {
+          "database": {
+            "status": "up",
+            "latencyMs": "<ms>",
+            "dialect": "mssql"
+          },
+          "pool": {
+            "status": "up",
+            "used": 0,
+            "free": 2,
+            "pending": 0,
+            "max": 10
+          },
+          "grpc": {
+            "status": "up",
+            "port": 15051
+          }
+        }
+      }
+    }
+  }
+}

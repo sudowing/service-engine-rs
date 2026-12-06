@@ -1,0 +1,30 @@
+{
+  "id": "grpc.search",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.search",
+    "kind": "grpc",
+    "method": "SearchSeParityUsers",
+    "request": {
+      "payload": {
+        "equal": {
+          "handle": "alpha"
+        }
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "active": 1,
+          "email": "a@x.io",
+          "handle": "alpha",
+          "id": 1,
+          "score": "1.5"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "typed.read-nulls",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.read-nulls",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_typed_values/record",
+    "query": [
+      [
+        "id",
+        "2"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "id": 2,
+        "c_number": null,
+        "c_number_10": null,
+        "c_number_dec": null,
+        "c_float": null,
+        "c_binary_float": null,
+        "c_binary_double": null,
+        "c_varchar2": null,
+        "c_nvarchar2": null,
+        "c_char": null,
+        "c_nchar": null,
+        "c_clob": null,
+        "c_date": null,
+        "c_timestamp": null,
+        "c_timestamptz": null,
+        "c_raw": null
+      }
+    }
+  }
+}

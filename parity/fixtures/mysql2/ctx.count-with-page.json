@@ -1,0 +1,48 @@
+{
+  "id": "ctx.count-with-page",
+  "corpus": "20-rest-context.json",
+  "request": {
+    "id": "ctx.count-with-page",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_users",
+    "query": [
+      [
+        "|page",
+        "2"
+      ],
+      [
+        "|limit",
+        "1"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-count": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-count": "3",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "active": 0,
+          "email": "b@x.io",
+          "handle": "bravo",
+          "id": 2,
+          "score": 2.5
+        }
+      ]
+    }
+  }
+}

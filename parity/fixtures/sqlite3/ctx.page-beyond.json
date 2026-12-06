@@ -1,0 +1,40 @@
+{
+  "id": "ctx.page-beyond",
+  "corpus": "20-rest-context.json",
+  "request": {
+    "id": "ctx.page-beyond",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/_users",
+    "query": [
+      [
+        "|page",
+        "9"
+      ],
+      [
+        "|limit",
+        "2"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select `active`, `email`, `handle`, `id`, `score` from `users` order by `id` asc limit 2 offset 16",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": []
+    }
+  }
+}

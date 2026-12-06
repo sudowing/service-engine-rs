@@ -1,0 +1,33 @@
+{
+  "id": "audit.x-sql-newline",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.x-sql-newline",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_users",
+    "query": [
+      [
+        "handle",
+        "a\nb"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "note": "setHeader throws ERR_INVALID_CHAR: 500"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select%20%22active%22%2C%20%22email%22%2C%20%22handle%22%2C%20%22id%22%2C%20%22score%22%20from%20%22public%22.%22users%22%20where%20(%22handle%22%20%3D%20'a%0Ab')%20limit%20100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": []
+    }
+  }
+}

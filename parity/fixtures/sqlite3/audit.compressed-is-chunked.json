@@ -1,0 +1,2294 @@
+{
+  "id": "audit.compressed-is-chunked",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.compressed-is-chunked",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/resources",
+    "headers": {
+      "accept-encoding": "gzip"
+    },
+    "recordHeaders": [
+      "transfer-encoding",
+      "content-length"
+    ],
+    "note": "koa-compress removes Content-Length and streams"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "content-encoding": "gzip",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*",
+      "transfer-encoding": "chunked"
+    },
+    "body": {
+      "json": {
+        "_i001_post_counts": {
+          "create": {
+            "n": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "read": {
+            "n": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "update": {
+            "n": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "delete": {},
+          "search": {
+            "n": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          }
+        },
+        "_logs": {
+          "create": {
+            "level": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "msg": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "read": {
+            "level": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "msg": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "update": {
+            "level": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "msg": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "delete": {},
+          "search": {
+            "level": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "msg": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          }
+        },
+        "_memberships": {
+          "create": {
+            "group_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "role": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "read": {
+            "group_id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "role": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "update": {
+            "group_id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "role": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "delete": {
+            "group_id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "search": {
+            "group_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "role": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          }
+        },
+        "_posts": {
+          "create": {
+            "id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "title": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "views": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "read": {
+            "id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "title": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "views": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "update": {
+            "id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "title": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "views": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "delete": {
+            "id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "search": {
+            "id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "title": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "views": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          }
+        },
+        "_ro_items": {
+          "create": {
+            "id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "name": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "read": {
+            "id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "name": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "update": {
+            "id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "name": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "delete": {
+            "id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "search": {
+            "id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "name": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          }
+        },
+        "_typed_values": {
+          "create": {
+            "c_bigint": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_blob": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_boolean": {
+              "type": "boolean",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_character": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_clob": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_date": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_datetime": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_decimal": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_double": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_float": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_int": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_integer": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_numeric": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_nvarchar": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_real": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_text": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_tinyint": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_unsigned_big_int": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_untyped": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_varchar": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "read": {
+            "c_bigint": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_blob": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_boolean": {
+              "type": "boolean",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_character": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_clob": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_date": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_datetime": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_decimal": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_double": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_float": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_int": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_integer": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_numeric": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_nvarchar": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_real": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_text": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_tinyint": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_unsigned_big_int": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_untyped": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_varchar": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "update": {
+            "c_bigint": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_blob": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_boolean": {
+              "type": "boolean",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_character": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_clob": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_date": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_datetime": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_decimal": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_double": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_float": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_int": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_integer": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_numeric": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_nvarchar": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_real": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_text": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_tinyint": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_unsigned_big_int": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_untyped": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_varchar": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "delete": {
+            "id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "search": {
+            "c_bigint": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_blob": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_boolean": {
+              "type": "boolean",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_character": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_clob": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_date": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_datetime": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_decimal": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_double": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_float": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_int": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_integer": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_numeric": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_nvarchar": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_real": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_text": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_tinyint": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_unsigned_big_int": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_untyped": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "c_varchar": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          }
+        },
+        "_users": {
+          "create": {
+            "active": {
+              "type": "boolean",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "email": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "handle": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "score": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "read": {
+            "active": {
+              "type": "boolean",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "email": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "handle": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "score": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "update": {
+            "active": {
+              "type": "boolean",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "email": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "handle": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "score": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "delete": {
+            "id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "search": {
+            "active": {
+              "type": "boolean",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "email": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "handle": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "score": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          }
+        },
+        "_v_users": {
+          "create": {
+            "handle": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "read": {
+            "handle": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "update": {
+            "handle": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "delete": {},
+          "search": {
+            "handle": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          }
+        },
+        "_i001_post_counts:_posts": {
+          "create": {
+            "n": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "read": {
+            "n": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "update": {
+            "n": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "delete": {},
+          "search": {
+            "n": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          }
+        },
+        "_posts:_posts": {
+          "create": {
+            "id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "title": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "views": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "read": {
+            "id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "title": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "views": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "update": {
+            "id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "title": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "views": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "delete": {
+            "id": {
+              "type": "number",
+              "required": true,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          },
+          "search": {
+            "id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": true,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "title": {
+              "type": "string",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "user_id": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            },
+            "views": {
+              "type": "number",
+              "required": false,
+              "keyComponent": false,
+              "geoqueryType": null,
+              "jsonType": false,
+              "softDeleteFlag": false,
+              "updateDisabled": false,
+              "createRequired": false,
+              "createDisabled": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

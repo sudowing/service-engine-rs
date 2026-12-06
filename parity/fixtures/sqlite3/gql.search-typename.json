@@ -1,0 +1,70 @@
+{
+  "id": "gql.search-typename",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-typename",
+    "kind": "graphql",
+    "query": "{ SearchUsers { data { id __typename } } }",
+    "note": "P-184"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchUsers": {
+            "data": [
+              {
+                "id": 1,
+                "__typename": "Users"
+              },
+              {
+                "id": 2,
+                "__typename": "Users"
+              },
+              {
+                "id": 3,
+                "__typename": "Users"
+              },
+              {
+                "id": 100,
+                "__typename": "Users"
+              },
+              {
+                "id": 101,
+                "__typename": "Users"
+              },
+              {
+                "id": 104,
+                "__typename": "Users"
+              },
+              {
+                "id": 105,
+                "__typename": "Users"
+              },
+              {
+                "id": 111,
+                "__typename": "Users"
+              },
+              {
+                "id": 112,
+                "__typename": "Users"
+              },
+              {
+                "id": 113,
+                "__typename": "Users"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

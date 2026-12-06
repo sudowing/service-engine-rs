@@ -1,0 +1,50 @@
+{
+  "id": "gql.search-variables",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-variables",
+    "kind": "graphql",
+    "query": "query Q($p: searchSeParityUsers, $c: inputContext) { SearchSeParityUsers(payload: $p, context: $c) { data { id } sql } }",
+    "variables": {
+      "p": {
+        "in": {
+          "id": [
+            2,
+            3
+          ]
+        }
+      },
+      "c": {
+        "orderBy": "id:desc"
+      }
+    },
+    "operationName": "Q"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchSeParityUsers": {
+            "data": [
+              {
+                "id": 3
+              },
+              {
+                "id": 2
+              }
+            ],
+            "sql": "select `id` from `se_parity`.`users` where ((`id`) in (2, 3)) order by `id` desc limit 100"
+          }
+        }
+      }
+    }
+  }
+}

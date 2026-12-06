@@ -1,0 +1,39 @@
+{
+  "id": "search.posts.middleware",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.posts.middleware",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/_posts",
+    "query": [
+      [
+        "title",
+        "magic"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select `id`, `title`, `user_id`, `views` from `posts` where (`title` = 'p1') limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "title": "p1",
+          "user_id": 1,
+          "views": 10
+        }
+      ]
+    }
+  }
+}

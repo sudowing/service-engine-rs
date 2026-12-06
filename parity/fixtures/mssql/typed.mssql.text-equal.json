@@ -1,0 +1,53 @@
+{
+  "id": "typed.mssql.text-equal",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.mssql.text-equal",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_typed_values",
+    "query": [
+      [
+        "c_text",
+        "some text"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select top (100) [id], [c_bit], [c_tinyint], [c_smallint], [c_int], [c_bigint], [c_decimal], [c_numeric], [c_money], [c_smallmoney], [c_float], [c_real], [c_date], [c_datetime], [c_datetime2], [c_smalldatetime], [c_datetimeoffset], [c_time], [c_char], [c_varchar], [c_nchar], [c_nvarchar], [c_text], [c_ntext], [c_binary], [c_varbinary], [c_uniqueidentifier], [c_xml] from [dbo].[typed_values] where ([c_text] = 'some text')",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "error": {
+            "code": "EREQUEST",
+            "number": 402,
+            "state": 1,
+            "class": 16,
+            "serverName": "se-mssql",
+            "procName": "",
+            "lineNumber": 1
+          },
+          "request_detail": {
+            "category": "service",
+            "resource": "dbo_typed_values",
+            "method": "GET",
+            "record": false,
+            "reqId": "<uuid>",
+            "operation": "search",
+            "sql": "select top (100) [id], [c_bit], [c_tinyint], [c_smallint], [c_int], [c_bigint], [c_decimal], [c_numeric], [c_money], [c_smallmoney], [c_float], [c_real], [c_date], [c_datetime], [c_datetime2], [c_smalldatetime], [c_datetimeoffset], [c_time], [c_char], [c_varchar], [c_nchar], [c_nvarchar], [c_text], [c_ntext], [c_binary], [c_varbinary], [c_uniqueidentifier], [c_xml] from [dbo].[typed_values] where ([c_text] = 'some text')"
+          }
+        }
+      ]
+    }
+  }
+}

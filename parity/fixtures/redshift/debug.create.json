@@ -1,0 +1,67 @@
+{
+  "id": "debug.create",
+  "corpus": "70-rest-debug.json",
+  "request": {
+    "id": "debug.create",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/debug/public_users",
+    "body": {
+      "id": 200,
+      "handle": "dbg"
+    },
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into \"public\".\"users\" (\"handle\", \"id\") values ('dbg', 200)",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "now": "<ts>",
+        "reqId": "<uuid>",
+        "url": "/parity-app/debug/public_users",
+        "record": false,
+        "method": "POST",
+        "category": "debug",
+        "resource": "public_users",
+        "operation": "create",
+        "input": {
+          "payload": {
+            "id": 200,
+            "handle": "dbg"
+          },
+          "context": {},
+          "apiType": "REST"
+        },
+        "serviceResponse": {
+          "result": {
+            "context": {
+              "fields": [
+                "active",
+                "email",
+                "handle",
+                "id",
+                "score"
+              ],
+              "separator": ",",
+              "statementContext": "and"
+            },
+            "query": {
+              "id": 200,
+              "handle": "dbg"
+            },
+            "sqlString": "insert into \"public\".\"users\" (\"handle\", \"id\") values ('dbg', 200)"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "crud.update-missing-record",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.update-missing-record",
+    "kind": "rest",
+    "method": "PUT",
+    "path": "/parity-app/service/public_users/record",
+    "query": [
+      [
+        "id",
+        "999"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "handle": "q"
+    }
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "update \"public\".\"users\" set \"handle\" = 'q' where \"id\" = 999 returning \"active\", \"email\", \"handle\", \"id\", \"score\"",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "text": "Not Found"
+    }
+  }
+}

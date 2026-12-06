@@ -1,0 +1,45 @@
+{
+  "id": "crud.update-no-key",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.update-no-key",
+    "kind": "rest",
+    "method": "PUT",
+    "path": "/parity-app/service/dbo_users/record",
+    "body": {
+      "handle": "x"
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "handle": "x"
+          },
+          "details": [
+            {
+              "message": "\"id\" is required",
+              "path": [
+                "id"
+              ],
+              "type": "any.required",
+              "context": {
+                "label": "id",
+                "key": "id"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

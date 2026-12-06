@@ -1,0 +1,40 @@
+{
+  "id": "gql.hidden-absent",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.hidden-absent",
+    "kind": "graphql",
+    "query": "{ SearchPublicHiddenItems { sql } }"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errors": [
+          {
+            "message": "Cannot query field \"SearchPublicHiddenItems\" on type \"Query\". Did you mean \"SearchPublicRoItems\", \"SearchPublicMemberships\", \"SearchPublicPosts\", \"SearchPublicTypedValues\", or \"SearchPublicUsers\"?",
+            "locations": [
+              {
+                "line": 1,
+                "column": 3
+              }
+            ],
+            "extensions": {
+              "code": "GRAPHQL_VALIDATION_FAILED",
+              "exception": {
+                "stacktrace": "<stack>"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

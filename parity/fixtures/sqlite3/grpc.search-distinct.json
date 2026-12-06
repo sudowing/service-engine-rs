@@ -1,0 +1,53 @@
+{
+  "id": "grpc.search-distinct",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.search-distinct",
+    "kind": "grpc",
+    "method": "SearchUsers",
+    "request": {
+      "context": {
+        "distinct": true,
+        "fields": "handle",
+        "orderBy": "handle"
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "handle": "alpha"
+        },
+        {
+          "handle": "bravo"
+        },
+        {
+          "handle": "charlie"
+        },
+        {
+          "handle": "echo"
+        },
+        {
+          "handle": "hotel"
+        },
+        {
+          "handle": "india"
+        },
+        {
+          "handle": "juliet"
+        },
+        {
+          "handle": "kilo"
+        },
+        {
+          "handle": "lima"
+        },
+        {
+          "handle": "via-query"
+        }
+      ]
+    }
+  }
+}

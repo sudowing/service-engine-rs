@@ -1,0 +1,16 @@
+{
+  "id": "audit.unknown-method",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.unknown-method",
+    "kind": "rest",
+    "method": "FOO",
+    "path": "/healthz",
+    "note": "Node's HTTP parser answers 400 before Koa"
+  },
+  "response": {
+    "status": 400,
+    "headers": {},
+    "body": null
+  }
+}

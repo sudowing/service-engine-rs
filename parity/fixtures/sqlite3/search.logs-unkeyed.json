@@ -1,0 +1,45 @@
+{
+  "id": "search.logs-unkeyed",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.logs-unkeyed",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/_logs",
+    "query": [
+      [
+        "|orderBy",
+        "level"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select `level`, `msg` from `logs` order by `level` asc limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "level": 0,
+          "msg": "m0"
+        },
+        {
+          "level": 1,
+          "msg": "m1"
+        },
+        {
+          "level": 2,
+          "msg": "m2"
+        }
+      ]
+    }
+  }
+}

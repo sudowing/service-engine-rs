@@ -1,0 +1,26 @@
+{
+  "id": "typed.create",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.create",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/_typed_values",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 3
+    }
+  },
+  "response": {
+    "status": 204,
+    "headers": {
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into `typed_values` (`id`) values (3)",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": null
+  }
+}

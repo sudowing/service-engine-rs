@@ -1,0 +1,31 @@
+{
+  "id": "grpc.typed-read",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.typed-read",
+    "kind": "grpc",
+    "method": "ReadPublicTypedValues",
+    "request": {
+      "id": 1
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "c_bigint": "9007199254740993",
+      "c_boolean": true,
+      "c_char": "abc  ",
+      "c_date": "Tue Jan 02 2024 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "c_decimal": "1234.56",
+      "c_double": "2.25",
+      "c_integer": 2,
+      "c_real": "1.5",
+      "c_smallint": 1,
+      "c_text": "some text",
+      "c_timestamp": "Tue Jan 02 2024 03:04:05 GMT+0000 (Coordinated Universal Time)",
+      "c_timestamptz": "Tue Jan 02 2024 03:04:05 GMT+0000 (Coordinated Universal Time)",
+      "c_varchar": "hello",
+      "id": 1
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "pseries.search.repeated-in",
+  "corpus": "97-pseries.json",
+  "request": {
+    "id": "pseries.search.repeated-in",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_users",
+    "query": [
+      [
+        "id.in",
+        "1"
+      ],
+      [
+        "id.in",
+        "2"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "note": "P12"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select top (100) [id], [handle], [email], [score], [active] from [dbo].[users] where (([id]) in (1, 2)) order by [id] asc",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "handle": "alpha",
+          "email": "a@x.io",
+          "score": 1.5,
+          "active": true
+        },
+        {
+          "id": 2,
+          "handle": "bravo",
+          "email": "b@x.io",
+          "score": 2.5,
+          "active": false
+        }
+      ]
+    }
+  }
+}

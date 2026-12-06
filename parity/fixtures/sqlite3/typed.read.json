@@ -1,0 +1,62 @@
+{
+  "id": "typed.read",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.read",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/_typed_values/record",
+    "query": [
+      [
+        "id",
+        "1"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select `c_bigint`, `c_blob`, `c_boolean`, `c_character`, `c_clob`, `c_date`, `c_datetime`, `c_decimal`, `c_double`, `c_float`, `c_int`, `c_integer`, `c_numeric`, `c_nvarchar`, `c_real`, `c_text`, `c_tinyint`, `c_unsigned_big_int`, `c_untyped`, `c_varchar`, `id` from `typed_values` where `id` = 1",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "c_bigint": 9007199254740991,
+        "c_blob": {
+          "type": "Buffer",
+          "data": [
+            222,
+            173,
+            190,
+            239
+          ]
+        },
+        "c_boolean": true,
+        "c_character": "abc",
+        "c_clob": "clob text",
+        "c_date": "2024-01-02",
+        "c_datetime": "2024-01-02 03:04:05",
+        "c_decimal": 1234.56,
+        "c_double": 2.25,
+        "c_float": 3.5,
+        "c_int": 1,
+        "c_integer": 2,
+        "c_numeric": 42,
+        "c_nvarchar": "nv",
+        "c_real": 1.5,
+        "c_text": "some text",
+        "c_tinyint": 3,
+        "c_unsigned_big_int": 5,
+        "c_untyped": "anything",
+        "c_varchar": "hello",
+        "id": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "grpc.search-not_in",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.search-not_in",
+    "kind": "grpc",
+    "method": "SearchParityUsers",
+    "request": {
+      "payload": {
+        "not_in": {
+          "handle": [
+            "alpha"
+          ]
+        }
+      },
+      "context": {
+        "orderBy": "id"
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "id": 2,
+          "handle": "bravo",
+          "email": "b@x.io",
+          "score": 2,
+          "active": 0
+        },
+        {
+          "id": 3,
+          "handle": "charlie",
+          "score": 3,
+          "active": 1
+        },
+        {
+          "id": 101,
+          "handle": "echo"
+        },
+        {
+          "id": 104,
+          "handle": "hotel"
+        },
+        {
+          "id": 105,
+          "handle": "india"
+        },
+        {
+          "id": 111,
+          "handle": "juliet"
+        },
+        {
+          "id": 113,
+          "handle": "lima",
+          "active": 1
+        }
+      ]
+    }
+  }
+}

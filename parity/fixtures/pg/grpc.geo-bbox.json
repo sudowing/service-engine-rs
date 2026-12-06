@@ -1,0 +1,196 @@
+{
+  "id": "grpc.geo-bbox",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.geo-bbox",
+    "kind": "grpc",
+    "method": "SearchPublicPlaces",
+    "request": {
+      "payload": {
+        "geo": {
+          "bbox_pt": {
+            "xMin": -78,
+            "yMin": 38,
+            "xMax": -76,
+            "yMax": 40
+          }
+        }
+      },
+      "context": {
+        "fields": "id,area",
+        "orderBy": "id"
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "area": {
+            "fields": {
+              "type": {
+                "stringValue": "Polygon"
+              },
+              "coordinates": {
+                "listValue": {
+                  "values": [
+                    {
+                      "listValue": {
+                        "values": [
+                          {
+                            "listValue": {
+                              "values": [
+                                {
+                                  "numberValue": -77.04
+                                },
+                                {
+                                  "numberValue": 38.89
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "listValue": {
+                              "values": [
+                                {
+                                  "numberValue": -77.03
+                                },
+                                {
+                                  "numberValue": 38.89
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "listValue": {
+                              "values": [
+                                {
+                                  "numberValue": -77.03
+                                },
+                                {
+                                  "numberValue": 38.9
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "listValue": {
+                              "values": [
+                                {
+                                  "numberValue": -77.04
+                                },
+                                {
+                                  "numberValue": 38.9
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "listValue": {
+                              "values": [
+                                {
+                                  "numberValue": -77.04
+                                },
+                                {
+                                  "numberValue": 38.89
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "id": 1
+        },
+        {
+          "area": {
+            "fields": {
+              "type": {
+                "stringValue": "Polygon"
+              },
+              "coordinates": {
+                "listValue": {
+                  "values": [
+                    {
+                      "listValue": {
+                        "values": [
+                          {
+                            "listValue": {
+                              "values": [
+                                {
+                                  "numberValue": -77.02
+                                },
+                                {
+                                  "numberValue": 38.88
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "listValue": {
+                              "values": [
+                                {
+                                  "numberValue": -77
+                                },
+                                {
+                                  "numberValue": 38.88
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "listValue": {
+                              "values": [
+                                {
+                                  "numberValue": -77
+                                },
+                                {
+                                  "numberValue": 38.9
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "listValue": {
+                              "values": [
+                                {
+                                  "numberValue": -77.02
+                                },
+                                {
+                                  "numberValue": 38.9
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "listValue": {
+                              "values": [
+                                {
+                                  "numberValue": -77.02
+                                },
+                                {
+                                  "numberValue": 38.88
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "id": 2
+        }
+      ]
+    }
+  }
+}

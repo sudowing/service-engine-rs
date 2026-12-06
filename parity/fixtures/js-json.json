@@ -1,0 +1,466 @@
+[
+  {
+    "name": "number 0",
+    "value": {
+      "$num": "0"
+    },
+    "json": "0"
+  },
+  {
+    "name": "number -0",
+    "value": {
+      "$num": "-0"
+    },
+    "json": "0"
+  },
+  {
+    "name": "number 1",
+    "value": {
+      "$num": "1"
+    },
+    "json": "1"
+  },
+  {
+    "name": "number -1",
+    "value": {
+      "$num": "-1"
+    },
+    "json": "-1"
+  },
+  {
+    "name": "number 1.5",
+    "value": {
+      "$num": "1.5"
+    },
+    "json": "1.5"
+  },
+  {
+    "name": "number 0.1",
+    "value": {
+      "$num": "0.1"
+    },
+    "json": "0.1"
+  },
+  {
+    "name": "number 0.30000000000000004",
+    "value": {
+      "$num": "0.30000000000000004"
+    },
+    "json": "0.30000000000000004"
+  },
+  {
+    "name": "number 100",
+    "value": {
+      "$num": "100"
+    },
+    "json": "100"
+  },
+  {
+    "name": "number 1234.56",
+    "value": {
+      "$num": "1234.56"
+    },
+    "json": "1234.56"
+  },
+  {
+    "name": "number 2.25",
+    "value": {
+      "$num": "2.25"
+    },
+    "json": "2.25"
+  },
+  {
+    "name": "number 1e21",
+    "value": {
+      "$num": "1e21"
+    },
+    "json": "1e+21"
+  },
+  {
+    "name": "number -1e21",
+    "value": {
+      "$num": "-1e21"
+    },
+    "json": "-1e+21"
+  },
+  {
+    "name": "number 1e20",
+    "value": {
+      "$num": "1e20"
+    },
+    "json": "100000000000000000000"
+  },
+  {
+    "name": "number 123456789012345680000",
+    "value": {
+      "$num": "123456789012345680000"
+    },
+    "json": "123456789012345680000"
+  },
+  {
+    "name": "number 999999999999999900000",
+    "value": {
+      "$num": "999999999999999900000"
+    },
+    "json": "999999999999999900000"
+  },
+  {
+    "name": "number 1.5e21",
+    "value": {
+      "$num": "1.5e21"
+    },
+    "json": "1.5e+21"
+  },
+  {
+    "name": "number 1e-6",
+    "value": {
+      "$num": "1e-6"
+    },
+    "json": "0.000001"
+  },
+  {
+    "name": "number 1e-7",
+    "value": {
+      "$num": "1e-7"
+    },
+    "json": "1e-7"
+  },
+  {
+    "name": "number 1.5e-7",
+    "value": {
+      "$num": "1.5e-7"
+    },
+    "json": "1.5e-7"
+  },
+  {
+    "name": "number 0.000001234",
+    "value": {
+      "$num": "0.000001234"
+    },
+    "json": "0.000001234"
+  },
+  {
+    "name": "number 5e-324",
+    "value": {
+      "$num": "5e-324"
+    },
+    "json": "5e-324"
+  },
+  {
+    "name": "number 1.7976931348623157e308",
+    "value": {
+      "$num": "1.7976931348623157e308"
+    },
+    "json": "1.7976931348623157e+308"
+  },
+  {
+    "name": "number 9007199254740991",
+    "value": {
+      "$num": "9007199254740991"
+    },
+    "json": "9007199254740991"
+  },
+  {
+    "name": "number 9007199254740992",
+    "value": {
+      "$num": "9007199254740992"
+    },
+    "json": "9007199254740992"
+  },
+  {
+    "name": "number 9007199254740993",
+    "value": {
+      "$num": "9007199254740993"
+    },
+    "json": "9007199254740992"
+  },
+  {
+    "name": "number 4294967296.5",
+    "value": {
+      "$num": "4294967296.5"
+    },
+    "json": "4294967296.5"
+  },
+  {
+    "name": "number NaN",
+    "value": {
+      "$num": "NaN"
+    },
+    "json": "null"
+  },
+  {
+    "name": "number Infinity",
+    "value": {
+      "$num": "Infinity"
+    },
+    "json": "null"
+  },
+  {
+    "name": "number -Infinity",
+    "value": {
+      "$num": "-Infinity"
+    },
+    "json": "null"
+  },
+  {
+    "name": "number 3.14159",
+    "value": {
+      "$num": "3.14159"
+    },
+    "json": "3.14159"
+  },
+  {
+    "name": "number 1e100",
+    "value": {
+      "$num": "1e100"
+    },
+    "json": "1e+100"
+  },
+  {
+    "name": "number 123e-20",
+    "value": {
+      "$num": "123e-20"
+    },
+    "json": "1.23e-18"
+  },
+  {
+    "name": "date epoch",
+    "value": {
+      "$date": 0
+    },
+    "json": "\"1970-01-01T00:00:00.000Z\""
+  },
+  {
+    "name": "date 2024",
+    "value": {
+      "$date": 1704164645000
+    },
+    "json": "\"2024-01-02T03:04:05.000Z\""
+  },
+  {
+    "name": "date millis",
+    "value": {
+      "$date": 1704164645123
+    },
+    "json": "\"2024-01-02T03:04:05.123Z\""
+  },
+  {
+    "name": "date before epoch",
+    "value": {
+      "$date": -1
+    },
+    "json": "\"1969-12-31T23:59:59.999Z\""
+  },
+  {
+    "name": "date year 10000",
+    "value": {
+      "$date": 253402300800000
+    },
+    "json": "\"+010000-01-01T00:00:00.000Z\""
+  },
+  {
+    "name": "date year -1",
+    "value": {
+      "$date": -62198755200000
+    },
+    "json": "\"-000001-01-01T00:00:00.000Z\""
+  },
+  {
+    "name": "date year 0",
+    "value": {
+      "$date": -62167219200000
+    },
+    "json": "\"0000-01-01T00:00:00.000Z\""
+  },
+  {
+    "name": "date invalid",
+    "value": {
+      "$date": "invalid"
+    },
+    "json": "null"
+  },
+  {
+    "name": "buffer",
+    "value": {
+      "$buffer": [
+        222,
+        173,
+        190,
+        239
+      ]
+    },
+    "json": "{\"type\":\"Buffer\",\"data\":[222,173,190,239]}"
+  },
+  {
+    "name": "buffer empty",
+    "value": {
+      "$buffer": []
+    },
+    "json": "{\"type\":\"Buffer\",\"data\":[]}"
+  },
+  {
+    "name": "top-level undefined",
+    "value": {
+      "$undefined": true
+    },
+    "json": null
+  },
+  {
+    "name": "null",
+    "value": null,
+    "json": "null"
+  },
+  {
+    "name": "booleans",
+    "value": [
+      true,
+      false
+    ],
+    "json": "[true,false]"
+  },
+  {
+    "name": "undefined in array",
+    "value": [
+      1,
+      {
+        "$undefined": true
+      },
+      {
+        "$num": "NaN"
+      },
+      null
+    ],
+    "json": "[1,null,null,null]"
+  },
+  {
+    "name": "undefined in object",
+    "value": {
+      "$object": [
+        [
+          "a",
+          1
+        ],
+        [
+          "b",
+          {
+            "$undefined": true
+          }
+        ],
+        [
+          "c",
+          null
+        ]
+      ]
+    },
+    "json": "{\"a\":1,\"c\":null}"
+  },
+  {
+    "name": "integer-like keys first",
+    "value": {
+      "$object": [
+        [
+          "b",
+          1
+        ],
+        [
+          "2",
+          2
+        ],
+        [
+          "a",
+          3
+        ],
+        [
+          "1",
+          4
+        ],
+        [
+          "01",
+          5
+        ],
+        [
+          "-1",
+          6
+        ],
+        [
+          "4294967295",
+          7
+        ],
+        [
+          "4294967294",
+          8
+        ],
+        [
+          "1.5",
+          9
+        ],
+        [
+          "0",
+          10
+        ],
+        [
+          "",
+          11
+        ]
+      ]
+    },
+    "json": "{\"0\":10,\"1\":4,\"2\":2,\"4294967294\":8,\"b\":1,\"a\":3,\"01\":5,\"-1\":6,\"4294967295\":7,\"1.5\":9,\"\":11}"
+  },
+  {
+    "name": "nested",
+    "value": {
+      "$object": [
+        [
+          "data",
+          [
+            {
+              "$object": [
+                [
+                  "id",
+                  1
+                ],
+                [
+                  "at",
+                  {
+                    "$date": 0
+                  }
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "count",
+          {
+            "$num": "3"
+          }
+        ]
+      ]
+    },
+    "json": "{\"data\":[{\"id\":1,\"at\":\"1970-01-01T00:00:00.000Z\"}],\"count\":3}"
+  },
+  {
+    "name": "strings",
+    "value": [
+      "plain",
+      "quote \" backslash \\ slash /",
+      "tab\t nl\n cr\r ff\f bs\b",
+      "\u0000\u0001\u001f",
+      "é ü 中文 😀",
+      "  ",
+      "<a>1</a>"
+    ],
+    "json": "[\"plain\",\"quote \\\" backslash \\\\ slash /\",\"tab\\t nl\\n cr\\r ff\\f bs\\b\",\"\\u0000\\u0001\\u001f\",\"é ü 中文 😀\",\"  \",\"<a>1</a>\"]"
+  },
+  {
+    "name": "empty",
+    "value": [
+      [],
+      {
+        "$object": []
+      },
+      ""
+    ],
+    "json": "[[],{},\"\"]"
+  }
+]

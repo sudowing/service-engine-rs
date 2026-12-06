@@ -1,0 +1,28 @@
+{
+  "id": "crud.create-boolean-number",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-boolean-number",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/PARITY_users",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 113,
+      "handle": "lima",
+      "active": 1
+    }
+  },
+  "response": {
+    "status": 204,
+    "headers": {
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into \"PARITY\".\"users\" (\"active\", \"handle\", \"id\") values (1, 'lima', 113)",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": null
+  }
+}

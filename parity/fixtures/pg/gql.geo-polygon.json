@@ -1,0 +1,36 @@
+{
+  "id": "gql.geo-polygon",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.geo-polygon",
+    "kind": "graphql",
+    "query": "{ SearchPublicPlaces(payload: { geo: { polygon_area: \"POLYGON((-77.05 38.88, -77.0 38.88, -77.0 38.91, -77.05 38.91, -77.05 38.88))\" } }, context: { orderBy: \"id\" }) { data { id } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchPublicPlaces": {
+            "data": [
+              {
+                "id": 1
+              },
+              {
+                "id": 2
+              }
+            ],
+            "sql": "select \"id\" from \"public\".\"places\" where (ST_intersects(\"area\", ST_geomFromText('POLYGON((-77.05 38.88, -77.0 38.88, -77.0 38.91, -77.05 38.91, -77.05 38.88))', 4326))) order by \"id\" asc limit 100"
+          }
+        }
+      }
+    }
+  }
+}

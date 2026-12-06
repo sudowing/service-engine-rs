@@ -1,0 +1,35 @@
+{
+  "id": "search.number-spaces",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.number-spaces",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_users",
+    "rawQuery": "id=%201%20",
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select `active`, `email`, `handle`, `id`, `score` from `se_parity`.`users` where (`id` = 1) limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "active": 1,
+          "email": "a@x.io",
+          "handle": "alpha",
+          "id": 1,
+          "score": 1.5
+        }
+      ]
+    }
+  }
+}

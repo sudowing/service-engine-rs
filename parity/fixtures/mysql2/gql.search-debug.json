@@ -1,0 +1,76 @@
+{
+  "id": "gql.search-debug",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-debug",
+    "kind": "graphql",
+    "query": "{ SearchSeParityUsers(payload: { equal: { id: 1 } }, context: { notWhere: true }) { data { id } debug } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchSeParityUsers": {
+            "data": [
+              {
+                "id": 1
+              }
+            ],
+            "debug": {
+              "now": "<ts>",
+              "reqId": "<uuid>",
+              "input": {
+                "payload": {
+                  "equal": {
+                    "id": 1
+                  }
+                },
+                "context": {
+                  "notWhere": true,
+                  "fields": [
+                    "id"
+                  ]
+                },
+                "options": {},
+                "subPayload": {
+                  "requestId": "<uuid>",
+                  "apiType": "GRAPHQL"
+                }
+              },
+              "serviceResponse": {
+                "result": {
+                  "query": [
+                    {
+                      "field": "id",
+                      "rawValue": 1,
+                      "operation": "equal",
+                      "type": "number",
+                      "value": 1
+                    }
+                  ],
+                  "context": {
+                    "fields": [
+                      "id"
+                    ],
+                    "separator": ",",
+                    "notWhere": true,
+                    "statementContext": "and",
+                    "limit": 100
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

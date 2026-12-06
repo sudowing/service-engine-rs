@@ -1,0 +1,22 @@
+{
+  "id": "gql.path-without-slash",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.path-without-slash",
+    "kind": "graphql",
+    "path": "/parity-app/graphql",
+    "query": "{ service_healthz { serviceVersion } }"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "text": "Not Found"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "pseries.gql.update-empty",
+  "corpus": "97-pseries.json",
+  "request": {
+    "id": "pseries.gql.update-empty",
+    "kind": "graphql",
+    "query": "mutation { UpdateParityUsers(keys: { id: 1 }, payload: { }) { sql } }",
+    "note": "P3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errors": [
+          {
+            "message": "Bad request: validation_error",
+            "locations": [
+              {
+                "line": 1,
+                "column": 12
+              }
+            ],
+            "path": [
+              "UpdateParityUsers"
+            ],
+            "extensions": {
+              "detail": {
+                "errorType": "validation_error",
+                "error": {
+                  "_original": {
+                    "id": 1
+                  },
+                  "details": [
+                    {
+                      "message": "\"value\" must include at least one field to update besides the key (id)",
+                      "path": [],
+                      "type": "object.min",
+                      "context": {
+                        "label": "value",
+                        "value": {
+                          "id": 1
+                        },
+                        "keys": [
+                          "id"
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              "reqId": "<uuid>",
+              "code": "BAD_USER_INPUT",
+              "exception": {
+                "detail": {
+                  "errorType": "validation_error",
+                  "error": {
+                    "_original": {
+                      "id": 1
+                    },
+                    "details": [
+                      {
+                        "message": "\"value\" must include at least one field to update besides the key (id)",
+                        "path": [],
+                        "type": "object.min",
+                        "context": {
+                          "label": "value",
+                          "value": {
+                            "id": 1
+                          },
+                          "keys": [
+                            "id"
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                "reqId": "<uuid>",
+                "stacktrace": "<stack>"
+              }
+            }
+          }
+        ],
+        "data": {
+          "UpdateParityUsers": null
+        }
+      }
+    }
+  }
+}

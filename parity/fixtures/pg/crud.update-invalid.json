@@ -1,0 +1,51 @@
+{
+  "id": "crud.update-invalid",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.update-invalid",
+    "kind": "rest",
+    "method": "PUT",
+    "path": "/parity-app/service/public_users/record",
+    "query": [
+      [
+        "id",
+        "100"
+      ]
+    ],
+    "body": {
+      "score": "abc"
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "error": {
+          "length": 139,
+          "name": "error",
+          "severity": "ERROR",
+          "code": "22P02",
+          "where": "unnamed portal parameter $1 = '...'",
+          "file": "float.c",
+          "line": "285",
+          "routine": "float4in_internal"
+        },
+        "request_detail": {
+          "category": "service",
+          "resource": "public_users",
+          "method": "PUT",
+          "record": true,
+          "reqId": "<uuid>",
+          "operation": "update",
+          "sql": "update \"public\".\"users\" set \"score\" = 'abc' where \"id\" = 100 returning \"active\", \"email\", \"handle\", \"id\", \"score\""
+        }
+      }
+    }
+  }
+}

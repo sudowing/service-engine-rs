@@ -1,0 +1,37 @@
+{
+  "id": "search.in-partly-invalid",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.in-partly-invalid",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/_users",
+    "query": [
+      [
+        "id.in",
+        "1,x,2,y"
+      ]
+    ],
+    "note": "P-107 error index is within failures"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "id",
+            "error": "'id' argument #0: number conversion failed to provide meaningful value (x = NaN),'id' argument #1: number conversion failed to provide meaningful value (y = NaN)"
+          }
+        ]
+      }
+    }
+  }
+}

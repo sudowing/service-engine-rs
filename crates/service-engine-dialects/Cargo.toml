@@ -1,0 +1,57 @@
+[package]
+name = "service-engine-dialects"
+description = "Internal crate of service-engine (dialects: survey queries, type maps, knex-compatible SQL compiler, drivers). Use the `service-engine` crate; this API has no stability guarantee."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "README.md"
+
+[features]
+default = ["postgres", "mysql", "sqlite", "mssql"]
+# pg + redshift (redshift is the pg wire protocol): our own text-protocol
+# client on postgres-protocol, like node-pg (see drivers/postgres.rs)
+postgres = ["dep:tokio", "dep:postgres-protocol", "dep:bytes", "dep:fallible-iterator", "tls"]
+mysql = ["dep:tokio", "dep:sqlx", "sqlx/mysql", "sqlx/mysql-rsa", "sqlx/tls-rustls-ring-webpki"]
+sqlite = ["dep:tokio", "dep:sqlx", "sqlx/sqlite"]
+mssql = ["dep:tokio", "dep:tiberius", "dep:tokio-util", "tls"]
+# rustls client config shared by the postgres driver (internal)
+tls = ["dep:rustls", "dep:tokio-rustls", "dep:webpki-roots", "dep:rustls-pki-types"]
+# needs Oracle Instant Client at runtime (ODPI-C loads it dynamically)
+oracle = ["dep:tokio", "dep:oracle"]
+
+# docs.rs builds with default features; include oracle so its items are documented
+# (building ODPI-C needs only a C compiler, not Instant Client)
+[package.metadata.docs.rs]
+all-features = true
+
+[dependencies]
+service-engine-core.workspace = true
+async-trait.workspace = true
+indexmap.workspace = true
+regex.workspace = true
+serde_json.workspace = true
+tokio = { workspace = true, optional = true }
+tracing.workspace = true
+bytes = { workspace = true, optional = true }
+chrono.workspace = true
+fallible-iterator = { workspace = true, optional = true }
+oracle = { workspace = true, optional = true }
+postgres-protocol = { workspace = true, optional = true }
+sqlx = { workspace = true, optional = true }
+tiberius = { workspace = true, optional = true }
+tokio-util = { workspace = true, optional = true }
+rustls = { workspace = true, optional = true }
+tokio-rustls = { workspace = true, optional = true }
+webpki-roots = { workspace = true, optional = true }
+rustls-pki-types = { workspace = true, optional = true }
+
+[dev-dependencies]
+rcgen.workspace = true
+rustls.workspace = true
+tokio-rustls.workspace = true
+rustls-pki-types.workspace = true
+
+[lints]
+workspace = true

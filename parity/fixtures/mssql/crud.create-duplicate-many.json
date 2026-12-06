@@ -1,0 +1,53 @@
+{
+  "id": "crud.create-duplicate-many",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-duplicate-many",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/dbo_users",
+    "body": [
+      {
+        "id": 1,
+        "handle": "dup"
+      },
+      {
+        "id": 2,
+        "handle": "dup"
+      }
+    ]
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "error": {
+            "code": "EREQUEST",
+            "number": 2627,
+            "state": 1,
+            "class": 14,
+            "serverName": "se-mssql",
+            "procName": "",
+            "lineNumber": 1
+          },
+          "request_detail": {
+            "category": "service",
+            "resource": "dbo_users",
+            "method": "POST",
+            "record": false,
+            "reqId": "<uuid>",
+            "operation": "create",
+            "sql": "insert into [dbo].[users] ([handle], [id]) output inserted.[id], inserted.[handle], inserted.[email], inserted.[score], inserted.[active] values ('dup', 1), ('dup', 2)"
+          }
+        }
+      ]
+    }
+  }
+}

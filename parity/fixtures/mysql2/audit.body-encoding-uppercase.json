@@ -1,0 +1,27 @@
+{
+  "id": "audit.body-encoding-uppercase",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.body-encoding-uppercase",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/debug/se_parity_users",
+    "headers": {
+      "content-type": "application/json",
+      "content-encoding": "GZIP"
+    },
+    "rawBodyBase64": "H4sIAAAAAAAAE6tWykjMS8lJVbJSqqpSqgUACrmkrg8AAAA=",
+    "note": "inflation matches the header exactly"
+  },
+  "response": {
+    "status": 422,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "vary": "Origin",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "text": "body parse error"
+    }
+  }
+}

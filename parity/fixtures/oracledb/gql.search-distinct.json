@@ -1,0 +1,54 @@
+{
+  "id": "gql.search-distinct",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-distinct",
+    "kind": "graphql",
+    "query": "{ SearchParityUsers(context: { distinct: true, orderBy: \"handle\" }) { data { handle } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchParityUsers": {
+            "data": [
+              {
+                "handle": "alpha"
+              },
+              {
+                "handle": "bravo"
+              },
+              {
+                "handle": "charlie"
+              },
+              {
+                "handle": "echo"
+              },
+              {
+                "handle": "hotel"
+              },
+              {
+                "handle": "india"
+              },
+              {
+                "handle": "juliet"
+              },
+              {
+                "handle": "lima"
+              }
+            ],
+            "sql": "select * from (select distinct \"handle\" from \"PARITY\".\"users\" order by \"handle\" asc) where rownum <= 100"
+          }
+        }
+      }
+    }
+  }
+}

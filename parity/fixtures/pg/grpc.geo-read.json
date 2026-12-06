@@ -1,0 +1,176 @@
+{
+  "id": "grpc.geo-read",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.geo-read",
+    "kind": "grpc",
+    "method": "ReadPublicPlaces",
+    "request": {
+      "id": 1
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "area": {
+        "fields": {
+          "type": {
+            "stringValue": "Polygon"
+          },
+          "coordinates": {
+            "listValue": {
+              "values": [
+                {
+                  "listValue": {
+                    "values": [
+                      {
+                        "listValue": {
+                          "values": [
+                            {
+                              "numberValue": -77.04
+                            },
+                            {
+                              "numberValue": 38.89
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "listValue": {
+                          "values": [
+                            {
+                              "numberValue": -77.03
+                            },
+                            {
+                              "numberValue": 38.89
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "listValue": {
+                          "values": [
+                            {
+                              "numberValue": -77.03
+                            },
+                            {
+                              "numberValue": 38.9
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "listValue": {
+                          "values": [
+                            {
+                              "numberValue": -77.04
+                            },
+                            {
+                              "numberValue": 38.9
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "listValue": {
+                          "values": [
+                            {
+                              "numberValue": -77.04
+                            },
+                            {
+                              "numberValue": 38.89
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "geog": "0101000020E610000075931804564253C042CF66D5E7724340",
+      "home_pt": {
+        "fields": {
+          "type": {
+            "stringValue": "Point"
+          },
+          "coordinates": {
+            "listValue": {
+              "values": [
+                {
+                  "numberValue": -77.0365
+                },
+                {
+                  "numberValue": 38.8977
+                }
+              ]
+            }
+          }
+        }
+      },
+      "id": 1,
+      "multi_pt": "0104000020E610000001000000010100000075931804564253C042CF66D5E7724340",
+      "name": "white house",
+      "pt": {
+        "fields": {
+          "type": {
+            "stringValue": "Point"
+          },
+          "coordinates": {
+            "listValue": {
+              "values": [
+                {
+                  "numberValue": -77.0365
+                },
+                {
+                  "numberValue": 38.8977
+                }
+              ]
+            }
+          }
+        }
+      },
+      "pt_3857": {
+        "fields": {
+          "type": {
+            "stringValue": "Point"
+          },
+          "coordinates": {
+            "listValue": {
+              "values": [
+                {
+                  "numberValue": -8575663.95249602
+                },
+                {
+                  "numberValue": 4707028.550805139
+                }
+              ]
+            }
+          }
+        }
+      },
+      "pt_nosrid": {
+        "fields": {
+          "type": {
+            "stringValue": "Point"
+          },
+          "coordinates": {
+            "listValue": {
+              "values": [
+                {
+                  "numberValue": -77.0365
+                },
+                {
+                  "numberValue": 38.8977
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

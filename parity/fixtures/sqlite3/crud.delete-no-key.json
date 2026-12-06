@@ -1,0 +1,40 @@
+{
+  "id": "crud.delete-no-key",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.delete-no-key",
+    "kind": "rest",
+    "method": "DELETE",
+    "path": "/parity-app/service/_users/record"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {},
+          "details": [
+            {
+              "message": "\"id\" is required",
+              "path": [
+                "id"
+              ],
+              "type": "any.required",
+              "context": {
+                "label": "id",
+                "key": "id"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

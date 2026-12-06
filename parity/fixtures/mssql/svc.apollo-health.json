@@ -1,0 +1,24 @@
+{
+  "id": "svc.apollo-health",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.apollo-health",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/.well-known/apollo/server-health"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "status": "pass"
+      }
+    }
+  }
+}

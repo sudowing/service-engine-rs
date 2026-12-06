@@ -1,0 +1,48 @@
+{
+  "id": "crud.create-number-for-string",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-number-for-string",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/_users",
+    "body": {
+      "id": 106,
+      "handle": 123
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "id": 106,
+            "handle": 123
+          },
+          "details": [
+            {
+              "message": "\"handle\" must be a string",
+              "path": [
+                "handle"
+              ],
+              "type": "string.base",
+              "context": {
+                "label": "handle",
+                "value": 123,
+                "key": "handle"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

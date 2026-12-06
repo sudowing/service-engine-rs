@@ -1,0 +1,37 @@
+{
+  "id": "route.record-trailing-slash",
+  "corpus": "30-rest-routing.json",
+  "request": {
+    "id": "route.record-trailing-slash",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_users/record/",
+    "query": [
+      [
+        "id",
+        "1"
+      ]
+    ]
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "message": "use the checklist below to determine why you have received this response",
+        "checklist": [
+          "db resource (table, view, matView) must exist",
+          "db resources are enabled via configured permissions: check systemPermissions & resourcePermissions",
+          "category must be \"debug\" or \"service\"",
+          "url structure \"/:category/:resource/record\" does not have a trailing slash",
+          "HTTP method does not map to supported db CRUD operation for this resource"
+        ]
+      }
+    }
+  }
+}

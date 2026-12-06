@@ -1,0 +1,44 @@
+{
+  "id": "membership.state-after",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "membership.state-after",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/_memberships",
+    "query": [
+      [
+        "|orderBy",
+        "user_id,group_id"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "group_id": 10,
+          "role": "owner",
+          "user_id": 1
+        },
+        {
+          "group_id": 20,
+          "role": "admin",
+          "user_id": 1
+        },
+        {
+          "group_id": 10,
+          "role": "member",
+          "user_id": 3
+        }
+      ]
+    }
+  }
+}

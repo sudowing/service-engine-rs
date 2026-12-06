@@ -1,0 +1,16 @@
+{
+  "cases": [
+    { "id": "debug.search", "kind": "rest", "method": "GET", "path": "/{app}/debug/{R:users}", "query": [["handle", "alpha"], ["id.in", "1,2"], ["|limit", "1"], ["|orderBy", "id:desc"], ["|fields", "id,handle"]], "headers": { "x-get-sql": "1", "x-get-count": "1" } },
+    { "id": "debug.search-context", "kind": "rest", "method": "GET", "path": "/{app}/debug/{R:users}", "query": [["|notWhere", "true"], ["|statementContext", "or"], ["|seperator", ";"], ["|distinct", "yes"], ["|page", "3"]] },
+    { "id": "debug.search-errors", "kind": "rest", "method": "GET", "path": "/{app}/debug/{R:users}", "query": [["id", "abc"]] },
+    { "id": "debug.read", "kind": "rest", "method": "GET", "path": "/{app}/debug/{R:users}/record", "query": [["id", "1"]], "headers": { "x-get-sql": "1" } },
+    { "id": "debug.create", "kind": "rest", "method": "POST", "path": "/{app}/debug/{R:users}", "body": { "id": 200, "handle": "dbg" }, "headers": { "x-get-sql": "1" } },
+    { "id": "debug.create-many", "kind": "rest", "method": "POST", "path": "/{app}/debug/{R:users}", "body": [{ "id": 201, "handle": "a" }, { "id": 202, "handle": "b" }] },
+    { "id": "debug.create-invalid", "kind": "rest", "method": "POST", "path": "/{app}/debug/{R:users}", "body": { "id": "x" } },
+    { "id": "debug.update", "kind": "rest", "method": "PUT", "path": "/{app}/debug/{R:users}/record", "query": [["id", "1"]], "body": { "handle": "nope" }, "headers": { "x-get-sql": "1" } },
+    { "id": "debug.delete", "kind": "rest", "method": "DELETE", "path": "/{app}/debug/{R:users}/record", "query": [["id", "1"]], "headers": { "x-get-sql": "1" } },
+    { "id": "debug.complex", "kind": "rest", "method": "GET", "path": "/{app}/debug/{R:i001_post_counts:posts}", "query": [[">user_id", "1"], ["]separator", "|"], ["n.gt", "0"]], "headers": { "x-get-sql": "1" } },
+    { "id": "debug.unpublished", "kind": "rest", "method": "GET", "path": "/{app}/debug/{R:hidden_items}" },
+    { "id": "debug.verify-not-executed", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:users}/record", "query": [["id", "1"]] }
+  ]
+}

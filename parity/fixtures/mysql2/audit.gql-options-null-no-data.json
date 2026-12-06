@@ -1,0 +1,84 @@
+{
+  "id": "audit.gql-options-null-no-data",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.gql-options-null-no-data",
+    "kind": "graphql",
+    "query": "{ SearchSeParityUsers(options: null) { sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errors": [
+          {
+            "message": "Internal server error",
+            "locations": [
+              {
+                "line": 1,
+                "column": 3
+              }
+            ],
+            "path": [
+              "SearchSeParityUsers"
+            ],
+            "extensions": {
+              "detail": {
+                "result": {
+                  "query": [],
+                  "context": {
+                    "fields": [
+                      "active",
+                      "email",
+                      "handle",
+                      "id",
+                      "score"
+                    ],
+                    "separator": ",",
+                    "statementContext": "and",
+                    "limit": 100
+                  },
+                  "sqlString": "select `active`, `email`, `handle`, `id`, `score` from `se_parity`.`users` limit 100"
+                }
+              },
+              "reqId": "<uuid>",
+              "code": "INTERNAL_SERVER_ERROR",
+              "exception": {
+                "detail": {
+                  "result": {
+                    "query": [],
+                    "context": {
+                      "fields": [
+                        "active",
+                        "email",
+                        "handle",
+                        "id",
+                        "score"
+                      ],
+                      "separator": ",",
+                      "statementContext": "and",
+                      "limit": 100
+                    },
+                    "sqlString": "select `active`, `email`, `handle`, `id`, `score` from `se_parity`.`users` limit 100"
+                  }
+                },
+                "reqId": "<uuid>",
+                "stacktrace": "<stack>"
+              }
+            }
+          }
+        ],
+        "data": {
+          "SearchSeParityUsers": null
+        }
+      }
+    }
+  }
+}

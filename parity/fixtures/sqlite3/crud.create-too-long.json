@@ -1,0 +1,49 @@
+{
+  "id": "crud.create-too-long",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-too-long",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/_users",
+    "body": {
+      "id": 108,
+      "handle": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "id": 108,
+            "handle": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "details": [
+            {
+              "message": "\"handle\" length must be less than or equal to 50 characters long",
+              "path": [
+                "handle"
+              ],
+              "type": "string.max",
+              "context": {
+                "limit": 50,
+                "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                "label": "handle",
+                "key": "handle"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

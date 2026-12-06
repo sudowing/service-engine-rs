@@ -1,0 +1,39 @@
+{
+  "id": "search.posts.zero",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.posts.zero",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_posts",
+    "query": [
+      [
+        "views",
+        "0"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select top (100) [id], [user_id], [title], [views] from [dbo].[posts] where ([views] = 0)",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 2,
+          "user_id": 1,
+          "title": "p2",
+          "views": 0
+        }
+      ]
+    }
+  }
+}

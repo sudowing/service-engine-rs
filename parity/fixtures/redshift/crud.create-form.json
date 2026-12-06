@@ -1,0 +1,25 @@
+{
+  "id": "crud.create-form",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-form",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/public_users",
+    "headers": {
+      "content-type": "application/x-www-form-urlencoded",
+      "x-get-sql": "1"
+    },
+    "rawBody": "id=111&handle=juliet"
+  },
+  "response": {
+    "status": 204,
+    "headers": {
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into \"public\".\"users\" (\"handle\", \"id\") values ('juliet', 111)",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": null
+  }
+}

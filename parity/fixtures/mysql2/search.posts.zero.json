@@ -1,0 +1,39 @@
+{
+  "id": "search.posts.zero",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.posts.zero",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_posts",
+    "query": [
+      [
+        "views",
+        "0"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select `id`, `title`, `user_id`, `views` from `se_parity`.`posts` where (`views` = 0) limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 2,
+          "title": "p2",
+          "user_id": 1,
+          "views": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "svc.db_resources.one",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.db_resources.one",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/db_resources",
+    "query": [
+      [
+        "resource",
+        "PARITY_users"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "PARITY_users": {
+          "id": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": 1,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 1,
+            "uniquekey": 1
+          },
+          "handle": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 2,
+            "resource_column_name": "handle",
+            "notnull": 1,
+            "type": "VARCHAR2",
+            "data_precision": null,
+            "data_length": 50,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "email": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 3,
+            "resource_column_name": "email",
+            "notnull": 0,
+            "type": "VARCHAR2",
+            "data_precision": null,
+            "data_length": 100,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "score": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 4,
+            "resource_column_name": "score",
+            "notnull": 0,
+            "type": "FLOAT",
+            "data_precision": 126,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "active": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 5,
+            "resource_column_name": "active",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": 1,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        }
+      }
+    }
+  }
+}

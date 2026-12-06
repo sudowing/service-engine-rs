@@ -1,0 +1,51 @@
+{
+  "id": "crud.create-many",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-many",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/dbo_users",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": [
+      {
+        "id": 102,
+        "handle": "foxtrot"
+      },
+      {
+        "id": 103,
+        "handle": "golf"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into [dbo].[users] ([handle], [id]) output inserted.[id], inserted.[handle], inserted.[email], inserted.[score], inserted.[active] values ('foxtrot', 102), ('golf', 103)",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 102,
+          "handle": "foxtrot",
+          "email": null,
+          "score": null,
+          "active": null
+        },
+        {
+          "id": 103,
+          "handle": "golf",
+          "email": null,
+          "score": null,
+          "active": null
+        }
+      ]
+    }
+  }
+}

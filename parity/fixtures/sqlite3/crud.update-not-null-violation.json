@@ -1,0 +1,56 @@
+{
+  "id": "crud.update-not-null-violation",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.update-not-null-violation",
+    "kind": "rest",
+    "method": "PUT",
+    "path": "/parity-app/service/_users/record",
+    "query": [
+      [
+        "id",
+        "100"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "handle": null
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "handle": null,
+            "id": "100"
+          },
+          "details": [
+            {
+              "message": "\"handle\" must be a string",
+              "path": [
+                "handle"
+              ],
+              "type": "string.base",
+              "context": {
+                "label": "handle",
+                "value": null,
+                "key": "handle"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

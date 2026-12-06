@@ -1,0 +1,31 @@
+{
+  "id": "gql.update-nonreturning",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.update-nonreturning",
+    "kind": "graphql",
+    "query": "mutation { UpdateUsers(keys: { id: 300 }, payload: { handle: \"gql2\" }) { data { success } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "UpdateUsers": {
+            "data": {
+              "success": true
+            },
+            "sql": "update `users` set `handle` = 'gql2' where `id` = 300"
+          }
+        }
+      }
+    }
+  }
+}

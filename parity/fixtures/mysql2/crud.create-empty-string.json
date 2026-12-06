@@ -1,0 +1,48 @@
+{
+  "id": "crud.create-empty-string",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-empty-string",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/se_parity_users",
+    "body": {
+      "id": 107,
+      "handle": ""
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "id": 107,
+            "handle": ""
+          },
+          "details": [
+            {
+              "message": "\"handle\" is not allowed to be empty",
+              "path": [
+                "handle"
+              ],
+              "type": "string.empty",
+              "context": {
+                "label": "handle",
+                "value": "",
+                "key": "handle"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

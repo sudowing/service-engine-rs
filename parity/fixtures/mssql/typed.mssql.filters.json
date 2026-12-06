@@ -1,0 +1,50 @@
+{
+  "id": "typed.mssql.filters",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.mssql.filters",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_typed_values",
+    "query": [
+      [
+        "c_bit",
+        "1"
+      ],
+      [
+        "c_real.gt",
+        "1"
+      ],
+      [
+        "c_uniqueidentifier",
+        "a0eebc99-9c0b-1ef8-0b6d-6bb9bd380a11"
+      ],
+      [
+        "|fields",
+        "id,c_bit,c_real"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select top (100) [id], [c_bit], [c_real] from [dbo].[typed_values] where ([c_bit] = 1 and [c_real] > 1 and [c_uniqueidentifier] = 'a0eebc99-9c0b-1ef8-0b6d-6bb9bd380a11')",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "c_bit": true,
+          "c_real": 1.5
+        }
+      ]
+    }
+  }
+}

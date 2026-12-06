@@ -1,0 +1,37 @@
+{
+  "id": "ctx.count-on-read",
+  "corpus": "20-rest-context.json",
+  "request": {
+    "id": "ctx.count-on-read",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_users/record",
+    "query": [
+      [
+        "id",
+        "1"
+      ]
+    ],
+    "headers": {
+      "x-get-count": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "id": 1,
+        "handle": "alpha",
+        "email": "a@x.io",
+        "score": 1.5,
+        "active": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "typed.mysql.geo-op",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.mysql.geo-op",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_typed_values",
+    "query": [
+      [
+        "c_point.geo_bbox",
+        "0,0,5,5"
+      ]
+    ],
+    "note": "P-129"
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "vary": "Origin",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "text": "Internal Server Error"
+    }
+  }
+}

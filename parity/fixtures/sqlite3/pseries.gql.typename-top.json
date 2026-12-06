@@ -1,0 +1,34 @@
+{
+  "id": "pseries.gql.typename-top",
+  "corpus": "97-pseries.json",
+  "request": {
+    "id": "pseries.gql.typename-top",
+    "kind": "graphql",
+    "query": "{ SearchUsers(context: { limit: 1, orderBy: \"id\" }) { __typename data { id } } }",
+    "note": "P21"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchUsers": {
+            "__typename": "resSearchUsers",
+            "data": [
+              {
+                "id": 1
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

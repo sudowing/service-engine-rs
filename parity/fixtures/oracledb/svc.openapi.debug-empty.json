@@ -1,0 +1,3559 @@
+{
+  "id": "svc.openapi.debug-empty",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.openapi.debug-empty",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/openapi",
+    "query": [
+      [
+        "debug",
+        ""
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "components": {
+          "schemas": {
+            "_service_count": {
+              "type": "object",
+              "properties": {
+                "count": {
+                  "type": "number"
+                }
+              }
+            },
+            "_search_interfaces": {
+              "type": "object",
+              "properties": {
+                "field.equal": {
+                  "type": "string"
+                },
+                "field.gt": {
+                  "type": "string"
+                },
+                "field.gte": {
+                  "type": "string"
+                },
+                "field.lt": {
+                  "type": "string"
+                },
+                "field.lte": {
+                  "type": "string"
+                },
+                "field.not": {
+                  "type": "string"
+                },
+                "field.like": {
+                  "type": "string"
+                },
+                "field.null": {
+                  "type": "string"
+                },
+                "field.not_null": {
+                  "type": "string"
+                },
+                "field.in": {
+                  "type": "string"
+                },
+                "field.not_in": {
+                  "type": "string"
+                },
+                "field.range": {
+                  "type": "string"
+                },
+                "field.not_range": {
+                  "type": "string"
+                },
+                "field.geo_bbox": {
+                  "type": "string"
+                },
+                "field.geo_radius": {
+                  "type": "string"
+                },
+                "field.geo_polygon": {
+                  "type": "string"
+                }
+              }
+            },
+            "_debug_resource_response": {
+              "type": "object",
+              "properties": {
+                "payload": {
+                  "type": "object"
+                },
+                "context": {
+                  "type": "object"
+                },
+                "requestId": {
+                  "type": "string"
+                },
+                "searchQuery": {
+                  "type": "object",
+                  "nullable": true
+                },
+                "hardDelete": {
+                  "type": "boolean",
+                  "nullable": true
+                },
+                "sql": {
+                  "type": "string"
+                }
+              }
+            },
+            "ParityMvPostCounts": {
+              "type": "object",
+              "properties": {
+                "user_id": {
+                  "type": "NUMBER",
+                  "nullable": true
+                },
+                "n": {
+                  "type": "NUMBER",
+                  "nullable": true
+                }
+              }
+            },
+            "ParityLogs": {
+              "type": "object",
+              "properties": {
+                "msg": {
+                  "type": "string",
+                  "nullable": true
+                },
+                "level": {
+                  "type": "NUMBER",
+                  "nullable": true
+                }
+              }
+            },
+            "ParityMemberships": {
+              "type": "object",
+              "properties": {
+                "user_id": {
+                  "type": "NUMBER"
+                },
+                "group_id": {
+                  "type": "NUMBER"
+                },
+                "role": {
+                  "type": "string",
+                  "nullable": true
+                }
+              }
+            },
+            "ParityPosts": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "NUMBER"
+                },
+                "user_id": {
+                  "type": "NUMBER",
+                  "nullable": true
+                },
+                "title": {
+                  "type": "string",
+                  "nullable": true
+                },
+                "views": {
+                  "type": "NUMBER",
+                  "nullable": true
+                }
+              }
+            },
+            "ParityRoItems": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "NUMBER"
+                },
+                "name": {
+                  "type": "string",
+                  "nullable": true
+                }
+              }
+            },
+            "ParityTypedValues": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "NUMBER"
+                },
+                "c_number": {
+                  "type": "NUMBER",
+                  "nullable": true
+                },
+                "c_number_10": {
+                  "type": "NUMBER",
+                  "nullable": true
+                },
+                "c_number_dec": {
+                  "type": "NUMBER",
+                  "nullable": true
+                },
+                "c_float": {
+                  "type": "FLOAT",
+                  "nullable": true
+                },
+                "c_binary_float": {
+                  "type": "string",
+                  "nullable": true
+                },
+                "c_binary_double": {
+                  "type": "string",
+                  "nullable": true
+                },
+                "c_varchar2": {
+                  "type": "string",
+                  "nullable": true
+                },
+                "c_nvarchar2": {
+                  "type": "string",
+                  "nullable": true
+                },
+                "c_char": {
+                  "type": "string",
+                  "nullable": true
+                },
+                "c_nchar": {
+                  "type": "string",
+                  "nullable": true
+                },
+                "c_clob": {
+                  "type": "string",
+                  "nullable": true
+                },
+                "c_date": {
+                  "type": "string",
+                  "nullable": true
+                },
+                "c_timestamp": {
+                  "type": "string",
+                  "nullable": true
+                },
+                "c_timestamptz": {
+                  "type": "string",
+                  "nullable": true
+                },
+                "c_raw": {
+                  "type": "string",
+                  "nullable": true
+                }
+              }
+            },
+            "ParityUsers": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "NUMBER"
+                },
+                "handle": {
+                  "type": "string"
+                },
+                "email": {
+                  "type": "string",
+                  "nullable": true
+                },
+                "score": {
+                  "type": "FLOAT",
+                  "nullable": true
+                },
+                "active": {
+                  "type": "NUMBER",
+                  "nullable": true
+                }
+              }
+            },
+            "ParityI001PostCounts": {
+              "type": "object",
+              "properties": {
+                "user_id": {
+                  "type": "NUMBER",
+                  "nullable": true
+                },
+                "n": {
+                  "type": "NUMBER",
+                  "nullable": true
+                }
+              }
+            },
+            "ParityVUsers": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "NUMBER"
+                },
+                "handle": {
+                  "type": "string"
+                }
+              }
+            },
+            "ParityI001PostCountsParityPosts": {
+              "type": "object",
+              "properties": {
+                "user_id": {
+                  "type": "NUMBER",
+                  "nullable": true
+                },
+                "n": {
+                  "type": "NUMBER",
+                  "nullable": true
+                },
+                ">id": {
+                  "type": "NUMBER"
+                },
+                ">user_id": {
+                  "type": "NUMBER",
+                  "nullable": true
+                },
+                ">title": {
+                  "type": "string",
+                  "nullable": true
+                },
+                ">views": {
+                  "type": "NUMBER",
+                  "nullable": true
+                },
+                "]separator": {
+                  "type": "string"
+                },
+                "]notWhere": {
+                  "type": "string"
+                },
+                "]statementContext": {
+                  "type": "string"
+                }
+              }
+            },
+            "ParityPostsParityPosts": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "NUMBER"
+                },
+                "user_id": {
+                  "type": "NUMBER",
+                  "nullable": true
+                },
+                "title": {
+                  "type": "string",
+                  "nullable": true
+                },
+                "views": {
+                  "type": "NUMBER",
+                  "nullable": true
+                },
+                ">id": {
+                  "type": "NUMBER"
+                },
+                ">user_id": {
+                  "type": "NUMBER",
+                  "nullable": true
+                },
+                ">title": {
+                  "type": "string",
+                  "nullable": true
+                },
+                ">views": {
+                  "type": "NUMBER",
+                  "nullable": true
+                },
+                "]separator": {
+                  "type": "string"
+                },
+                "]notWhere": {
+                  "type": "string"
+                },
+                "]statementContext": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "paths": {
+          "/parity-app/service/PARITY_mv_post_counts": {
+            "get": {
+              "summary": "search PARITY_mv_post_counts",
+              "operationId": "searchParityMvPostCounts",
+              "tags": [
+                "ParityMvPostCounts"
+              ],
+              "parameters": [
+                {
+                  "name": "user_id",
+                  "description": "user_id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "n",
+                  "description": "n",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|separator",
+                  "description": "character used to separate multiple values in context & operation values. default is comma `,`",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|notWhere",
+                  "description": "SQL query context. Apply query components to where OR get the inverse. Default is false.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|statementContext",
+                  "description": "SQL query context. Apply query components all together (and each) OR select any matching (OR).",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|orderBy",
+                  "description": "comma separated list of orderBy fields + direction (field desc || field asc). acs is default.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|distinct",
+                  "description": "return distinct records from result set",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|page",
+                  "description": "pagination page",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "|limit",
+                  "description": "pagination limit",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "x-get-count",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request Search Query count(*) be sent back in a response header."
+                },
+                {
+                  "name": "x-get-sql",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request plaintext SQL be sent back in a response header."
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    },
+                    "x-count": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "full count of all records that meet query criteria (omitting any pagiation specs). useful for rendering pagiation limits without making another service call."
+                    }
+                  },
+                  "description": "A paged array of ParityMvPostCounts Records",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/components/schemas/ParityMvPostCounts"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "post": {
+              "summary": "create PARITY_mv_post_counts",
+              "operationId": "createParityMvPostCounts",
+              "tags": [
+                "ParityMvPostCounts"
+              ],
+              "parameters": [
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "requestBody": {
+                "description": "Single ParityMvPostCounts or array of ParityMvPostCounts",
+                "required": true,
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ParityMvPostCounts"
+                      }
+                    }
+                  }
+                }
+              },
+              "responses": {
+                "204": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A NO BODY Response as DB does not support returning on CREATE or UPDATE"
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_logs": {
+            "get": {
+              "summary": "search PARITY_logs",
+              "operationId": "searchParityLogs",
+              "tags": [
+                "ParityLogs"
+              ],
+              "parameters": [
+                {
+                  "name": "msg",
+                  "description": "msg",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "level",
+                  "description": "level",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|separator",
+                  "description": "character used to separate multiple values in context & operation values. default is comma `,`",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|notWhere",
+                  "description": "SQL query context. Apply query components to where OR get the inverse. Default is false.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|statementContext",
+                  "description": "SQL query context. Apply query components all together (and each) OR select any matching (OR).",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|orderBy",
+                  "description": "comma separated list of orderBy fields + direction (field desc || field asc). acs is default.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|distinct",
+                  "description": "return distinct records from result set",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|page",
+                  "description": "pagination page",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "|limit",
+                  "description": "pagination limit",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "x-get-count",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request Search Query count(*) be sent back in a response header."
+                },
+                {
+                  "name": "x-get-sql",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request plaintext SQL be sent back in a response header."
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    },
+                    "x-count": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "full count of all records that meet query criteria (omitting any pagiation specs). useful for rendering pagiation limits without making another service call."
+                    }
+                  },
+                  "description": "A paged array of ParityLogs Records",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/components/schemas/ParityLogs"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "post": {
+              "summary": "create PARITY_logs",
+              "operationId": "createParityLogs",
+              "tags": [
+                "ParityLogs"
+              ],
+              "parameters": [
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "requestBody": {
+                "description": "Single ParityLogs or array of ParityLogs",
+                "required": true,
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ParityLogs"
+                      }
+                    }
+                  }
+                }
+              },
+              "responses": {
+                "204": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A NO BODY Response as DB does not support returning on CREATE or UPDATE"
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_memberships": {
+            "get": {
+              "summary": "search PARITY_memberships",
+              "operationId": "searchParityMemberships",
+              "tags": [
+                "ParityMemberships"
+              ],
+              "parameters": [
+                {
+                  "name": "user_id",
+                  "description": "user_id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "group_id",
+                  "description": "group_id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "role",
+                  "description": "role",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|separator",
+                  "description": "character used to separate multiple values in context & operation values. default is comma `,`",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|notWhere",
+                  "description": "SQL query context. Apply query components to where OR get the inverse. Default is false.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|statementContext",
+                  "description": "SQL query context. Apply query components all together (and each) OR select any matching (OR).",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|orderBy",
+                  "description": "comma separated list of orderBy fields + direction (field desc || field asc). acs is default.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|distinct",
+                  "description": "return distinct records from result set",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|page",
+                  "description": "pagination page",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "|limit",
+                  "description": "pagination limit",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "x-get-count",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request Search Query count(*) be sent back in a response header."
+                },
+                {
+                  "name": "x-get-sql",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request plaintext SQL be sent back in a response header."
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    },
+                    "x-count": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "full count of all records that meet query criteria (omitting any pagiation specs). useful for rendering pagiation limits without making another service call."
+                    }
+                  },
+                  "description": "A paged array of ParityMemberships Records",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/components/schemas/ParityMemberships"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "post": {
+              "summary": "create PARITY_memberships",
+              "operationId": "createParityMemberships",
+              "tags": [
+                "ParityMemberships"
+              ],
+              "parameters": [
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "requestBody": {
+                "description": "Single ParityMemberships or array of ParityMemberships",
+                "required": true,
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ParityMemberships"
+                      }
+                    }
+                  }
+                }
+              },
+              "responses": {
+                "204": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A NO BODY Response as DB does not support returning on CREATE or UPDATE"
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_memberships/record": {
+            "get": {
+              "summary": "read PARITY_memberships",
+              "operationId": "readParityMemberships",
+              "tags": [
+                "ParityMemberships"
+              ],
+              "parameters": [
+                {
+                  "name": "user_id",
+                  "description": "user_id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "group_id",
+                  "description": "group_id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A ParityMemberships Record",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "$ref": "#/components/schemas/ParityMemberships"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "put": {
+              "summary": "update PARITY_memberships",
+              "operationId": "updateParityMemberships",
+              "tags": [
+                "ParityMemberships"
+              ],
+              "parameters": [
+                {
+                  "name": "user_id",
+                  "description": "user_id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "group_id",
+                  "description": "group_id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "requestBody": {
+                "description": "Single ParityMemberships",
+                "required": true,
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/ParityMemberships"
+                    }
+                  }
+                }
+              },
+              "responses": {
+                "204": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A NO BODY Response as DB does not support returning on CREATE or UPDATE"
+                }
+              }
+            },
+            "delete": {
+              "summary": "delete PARITY_memberships",
+              "operationId": "deleteParityMemberships",
+              "tags": [
+                "ParityMemberships"
+              ],
+              "parameters": [
+                {
+                  "name": "user_id",
+                  "description": "user_id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "group_id",
+                  "description": "group_id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A ParityMemberships Record",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "$ref": "#/components/schemas/_service_count"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_posts": {
+            "get": {
+              "summary": "search PARITY_posts",
+              "operationId": "searchParityPosts",
+              "tags": [
+                "ParityPosts"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "user_id",
+                  "description": "user_id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "title",
+                  "description": "title",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "views",
+                  "description": "views",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|separator",
+                  "description": "character used to separate multiple values in context & operation values. default is comma `,`",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|notWhere",
+                  "description": "SQL query context. Apply query components to where OR get the inverse. Default is false.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|statementContext",
+                  "description": "SQL query context. Apply query components all together (and each) OR select any matching (OR).",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|orderBy",
+                  "description": "comma separated list of orderBy fields + direction (field desc || field asc). acs is default.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|distinct",
+                  "description": "return distinct records from result set",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|page",
+                  "description": "pagination page",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "|limit",
+                  "description": "pagination limit",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "x-get-count",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request Search Query count(*) be sent back in a response header."
+                },
+                {
+                  "name": "x-get-sql",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request plaintext SQL be sent back in a response header."
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    },
+                    "x-count": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "full count of all records that meet query criteria (omitting any pagiation specs). useful for rendering pagiation limits without making another service call."
+                    }
+                  },
+                  "description": "A paged array of ParityPosts Records",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/components/schemas/ParityPosts"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "post": {
+              "summary": "create PARITY_posts",
+              "operationId": "createParityPosts",
+              "tags": [
+                "ParityPosts"
+              ],
+              "parameters": [
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "requestBody": {
+                "description": "Single ParityPosts or array of ParityPosts",
+                "required": true,
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ParityPosts"
+                      }
+                    }
+                  }
+                }
+              },
+              "responses": {
+                "204": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A NO BODY Response as DB does not support returning on CREATE or UPDATE"
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_posts/record": {
+            "get": {
+              "summary": "read PARITY_posts",
+              "operationId": "readParityPosts",
+              "tags": [
+                "ParityPosts"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A ParityPosts Record",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "$ref": "#/components/schemas/ParityPosts"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "put": {
+              "summary": "update PARITY_posts",
+              "operationId": "updateParityPosts",
+              "tags": [
+                "ParityPosts"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "requestBody": {
+                "description": "Single ParityPosts",
+                "required": true,
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/ParityPosts"
+                    }
+                  }
+                }
+              },
+              "responses": {
+                "204": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A NO BODY Response as DB does not support returning on CREATE or UPDATE"
+                }
+              }
+            },
+            "delete": {
+              "summary": "delete PARITY_posts",
+              "operationId": "deleteParityPosts",
+              "tags": [
+                "ParityPosts"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A ParityPosts Record",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "$ref": "#/components/schemas/_service_count"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_ro_items": {
+            "get": {
+              "summary": "search PARITY_ro_items",
+              "operationId": "searchParityRoItems",
+              "tags": [
+                "ParityRoItems"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "name",
+                  "description": "name",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|separator",
+                  "description": "character used to separate multiple values in context & operation values. default is comma `,`",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|notWhere",
+                  "description": "SQL query context. Apply query components to where OR get the inverse. Default is false.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|statementContext",
+                  "description": "SQL query context. Apply query components all together (and each) OR select any matching (OR).",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|orderBy",
+                  "description": "comma separated list of orderBy fields + direction (field desc || field asc). acs is default.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|distinct",
+                  "description": "return distinct records from result set",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|page",
+                  "description": "pagination page",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "|limit",
+                  "description": "pagination limit",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "x-get-count",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request Search Query count(*) be sent back in a response header."
+                },
+                {
+                  "name": "x-get-sql",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request plaintext SQL be sent back in a response header."
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    },
+                    "x-count": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "full count of all records that meet query criteria (omitting any pagiation specs). useful for rendering pagiation limits without making another service call."
+                    }
+                  },
+                  "description": "A paged array of ParityRoItems Records",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/components/schemas/ParityRoItems"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_ro_items/record": {
+            "get": {
+              "summary": "read PARITY_ro_items",
+              "operationId": "readParityRoItems",
+              "tags": [
+                "ParityRoItems"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A ParityRoItems Record",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "$ref": "#/components/schemas/ParityRoItems"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_typed_values": {
+            "get": {
+              "summary": "search PARITY_typed_values",
+              "operationId": "searchParityTypedValues",
+              "tags": [
+                "ParityTypedValues"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "c_number",
+                  "description": "c_number",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "c_number_10",
+                  "description": "c_number_10",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "c_number_dec",
+                  "description": "c_number_dec",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "c_float",
+                  "description": "c_float",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "FLOAT",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "c_binary_float",
+                  "description": "c_binary_float",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "c_binary_double",
+                  "description": "c_binary_double",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "c_varchar2",
+                  "description": "c_varchar2",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "c_nvarchar2",
+                  "description": "c_nvarchar2",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "c_char",
+                  "description": "c_char",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "c_nchar",
+                  "description": "c_nchar",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "c_clob",
+                  "description": "c_clob",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "c_date",
+                  "description": "c_date",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "c_timestamp",
+                  "description": "c_timestamp",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "c_timestamptz",
+                  "description": "c_timestamptz",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "c_raw",
+                  "description": "c_raw",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|separator",
+                  "description": "character used to separate multiple values in context & operation values. default is comma `,`",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|notWhere",
+                  "description": "SQL query context. Apply query components to where OR get the inverse. Default is false.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|statementContext",
+                  "description": "SQL query context. Apply query components all together (and each) OR select any matching (OR).",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|orderBy",
+                  "description": "comma separated list of orderBy fields + direction (field desc || field asc). acs is default.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|distinct",
+                  "description": "return distinct records from result set",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|page",
+                  "description": "pagination page",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "|limit",
+                  "description": "pagination limit",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "x-get-count",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request Search Query count(*) be sent back in a response header."
+                },
+                {
+                  "name": "x-get-sql",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request plaintext SQL be sent back in a response header."
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    },
+                    "x-count": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "full count of all records that meet query criteria (omitting any pagiation specs). useful for rendering pagiation limits without making another service call."
+                    }
+                  },
+                  "description": "A paged array of ParityTypedValues Records",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/components/schemas/ParityTypedValues"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "post": {
+              "summary": "create PARITY_typed_values",
+              "operationId": "createParityTypedValues",
+              "tags": [
+                "ParityTypedValues"
+              ],
+              "parameters": [
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "requestBody": {
+                "description": "Single ParityTypedValues or array of ParityTypedValues",
+                "required": true,
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ParityTypedValues"
+                      }
+                    }
+                  }
+                }
+              },
+              "responses": {
+                "204": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A NO BODY Response as DB does not support returning on CREATE or UPDATE"
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_typed_values/record": {
+            "get": {
+              "summary": "read PARITY_typed_values",
+              "operationId": "readParityTypedValues",
+              "tags": [
+                "ParityTypedValues"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A ParityTypedValues Record",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "$ref": "#/components/schemas/ParityTypedValues"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "put": {
+              "summary": "update PARITY_typed_values",
+              "operationId": "updateParityTypedValues",
+              "tags": [
+                "ParityTypedValues"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "requestBody": {
+                "description": "Single ParityTypedValues",
+                "required": true,
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/ParityTypedValues"
+                    }
+                  }
+                }
+              },
+              "responses": {
+                "204": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A NO BODY Response as DB does not support returning on CREATE or UPDATE"
+                }
+              }
+            },
+            "delete": {
+              "summary": "delete PARITY_typed_values",
+              "operationId": "deleteParityTypedValues",
+              "tags": [
+                "ParityTypedValues"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A ParityTypedValues Record",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "$ref": "#/components/schemas/_service_count"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_users": {
+            "get": {
+              "summary": "search PARITY_users",
+              "operationId": "searchParityUsers",
+              "tags": [
+                "ParityUsers"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "handle",
+                  "description": "handle",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "email",
+                  "description": "email",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "score",
+                  "description": "score",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "FLOAT",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "active",
+                  "description": "active",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|separator",
+                  "description": "character used to separate multiple values in context & operation values. default is comma `,`",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|notWhere",
+                  "description": "SQL query context. Apply query components to where OR get the inverse. Default is false.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|statementContext",
+                  "description": "SQL query context. Apply query components all together (and each) OR select any matching (OR).",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|orderBy",
+                  "description": "comma separated list of orderBy fields + direction (field desc || field asc). acs is default.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|distinct",
+                  "description": "return distinct records from result set",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|page",
+                  "description": "pagination page",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "|limit",
+                  "description": "pagination limit",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "x-get-count",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request Search Query count(*) be sent back in a response header."
+                },
+                {
+                  "name": "x-get-sql",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request plaintext SQL be sent back in a response header."
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    },
+                    "x-count": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "full count of all records that meet query criteria (omitting any pagiation specs). useful for rendering pagiation limits without making another service call."
+                    }
+                  },
+                  "description": "A paged array of ParityUsers Records",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/components/schemas/ParityUsers"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "post": {
+              "summary": "create PARITY_users",
+              "operationId": "createParityUsers",
+              "tags": [
+                "ParityUsers"
+              ],
+              "parameters": [
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "requestBody": {
+                "description": "Single ParityUsers or array of ParityUsers",
+                "required": true,
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/ParityUsers"
+                      }
+                    }
+                  }
+                }
+              },
+              "responses": {
+                "204": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A NO BODY Response as DB does not support returning on CREATE or UPDATE"
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_users/record": {
+            "get": {
+              "summary": "read PARITY_users",
+              "operationId": "readParityUsers",
+              "tags": [
+                "ParityUsers"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A ParityUsers Record",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "$ref": "#/components/schemas/ParityUsers"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "put": {
+              "summary": "update PARITY_users",
+              "operationId": "updateParityUsers",
+              "tags": [
+                "ParityUsers"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "requestBody": {
+                "description": "Single ParityUsers",
+                "required": true,
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/ParityUsers"
+                    }
+                  }
+                }
+              },
+              "responses": {
+                "204": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A NO BODY Response as DB does not support returning on CREATE or UPDATE"
+                }
+              }
+            },
+            "delete": {
+              "summary": "delete PARITY_users",
+              "operationId": "deleteParityUsers",
+              "tags": [
+                "ParityUsers"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": true,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    }
+                  },
+                  "description": "A ParityUsers Record",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "$ref": "#/components/schemas/_service_count"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_i001_post_counts": {
+            "get": {
+              "summary": "search PARITY_i001_post_counts",
+              "operationId": "searchParityI001PostCounts",
+              "tags": [
+                "ParityI001PostCounts"
+              ],
+              "parameters": [
+                {
+                  "name": "user_id",
+                  "description": "user_id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "n",
+                  "description": "n",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|separator",
+                  "description": "character used to separate multiple values in context & operation values. default is comma `,`",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|notWhere",
+                  "description": "SQL query context. Apply query components to where OR get the inverse. Default is false.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|statementContext",
+                  "description": "SQL query context. Apply query components all together (and each) OR select any matching (OR).",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|orderBy",
+                  "description": "comma separated list of orderBy fields + direction (field desc || field asc). acs is default.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|distinct",
+                  "description": "return distinct records from result set",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|page",
+                  "description": "pagination page",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "|limit",
+                  "description": "pagination limit",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "x-get-count",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request Search Query count(*) be sent back in a response header."
+                },
+                {
+                  "name": "x-get-sql",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request plaintext SQL be sent back in a response header."
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    },
+                    "x-count": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "full count of all records that meet query criteria (omitting any pagiation specs). useful for rendering pagiation limits without making another service call."
+                    }
+                  },
+                  "description": "A paged array of ParityI001PostCounts Records",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/components/schemas/ParityI001PostCounts"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_v_users": {
+            "get": {
+              "summary": "search PARITY_v_users",
+              "operationId": "searchParityVUsers",
+              "tags": [
+                "ParityVUsers"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "handle",
+                  "description": "handle",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|separator",
+                  "description": "character used to separate multiple values in context & operation values. default is comma `,`",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|notWhere",
+                  "description": "SQL query context. Apply query components to where OR get the inverse. Default is false.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|statementContext",
+                  "description": "SQL query context. Apply query components all together (and each) OR select any matching (OR).",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|orderBy",
+                  "description": "comma separated list of orderBy fields + direction (field desc || field asc). acs is default.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|distinct",
+                  "description": "return distinct records from result set",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|page",
+                  "description": "pagination page",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "|limit",
+                  "description": "pagination limit",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "x-get-count",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request Search Query count(*) be sent back in a response header."
+                },
+                {
+                  "name": "x-get-sql",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request plaintext SQL be sent back in a response header."
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    },
+                    "x-count": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "full count of all records that meet query criteria (omitting any pagiation specs). useful for rendering pagiation limits without making another service call."
+                    }
+                  },
+                  "description": "A paged array of ParityVUsers Records",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/components/schemas/ParityVUsers"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_i001_post_counts:PARITY_posts": {
+            "get": {
+              "summary": "search PARITY_i001_post_counts:PARITY_posts",
+              "operationId": "searchParityI001PostCountsParityPosts",
+              "tags": [
+                "ParityI001PostCountsParityPosts"
+              ],
+              "parameters": [
+                {
+                  "name": "user_id",
+                  "description": "user_id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "n",
+                  "description": "n",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": ">id",
+                  "description": ">id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": ">user_id",
+                  "description": ">user_id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": ">title",
+                  "description": ">title",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": ">views",
+                  "description": ">views",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|separator",
+                  "description": "character used to separate multiple values in context & operation values. default is comma `,`",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|notWhere",
+                  "description": "SQL query context. Apply query components to where OR get the inverse. Default is false.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|statementContext",
+                  "description": "SQL query context. Apply query components all together (and each) OR select any matching (OR).",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|orderBy",
+                  "description": "comma separated list of orderBy fields + direction (field desc || field asc). acs is default.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|distinct",
+                  "description": "return distinct records from result set",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|page",
+                  "description": "pagination page",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "|limit",
+                  "description": "pagination limit",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "]separator",
+                  "description": "character used to separate multiple values in context & operation values. default is comma `,`",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "]notWhere",
+                  "description": "SQL query context. Apply query components to where OR get the inverse. Default is false.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "]statementContext",
+                  "description": "SQL query context. Apply query components all together (and each) OR select any matching (OR).",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "x-get-count",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request Search Query count(*) be sent back in a response header."
+                },
+                {
+                  "name": "x-get-sql",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request plaintext SQL be sent back in a response header."
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    },
+                    "x-count": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "full count of all records that meet query criteria (omitting any pagiation specs). useful for rendering pagiation limits without making another service call."
+                    }
+                  },
+                  "description": "A paged array of ParityI001PostCountsParityPosts Records",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/components/schemas/ParityI001PostCountsParityPosts"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_posts:PARITY_posts": {
+            "get": {
+              "summary": "search PARITY_posts:PARITY_posts",
+              "operationId": "searchParityPostsParityPosts",
+              "tags": [
+                "ParityPostsParityPosts"
+              ],
+              "parameters": [
+                {
+                  "name": "id",
+                  "description": "id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": "user_id",
+                  "description": "user_id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "title",
+                  "description": "title",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "views",
+                  "description": "views",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": ">id",
+                  "description": ">id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER"
+                  }
+                },
+                {
+                  "name": ">user_id",
+                  "description": ">user_id",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": ">title",
+                  "description": ">title",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": ">views",
+                  "description": ">views",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "NUMBER",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "|fields",
+                  "description": "record fields to return in results",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|separator",
+                  "description": "character used to separate multiple values in context & operation values. default is comma `,`",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|notWhere",
+                  "description": "SQL query context. Apply query components to where OR get the inverse. Default is false.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|statementContext",
+                  "description": "SQL query context. Apply query components all together (and each) OR select any matching (OR).",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|orderBy",
+                  "description": "comma separated list of orderBy fields + direction (field desc || field asc). acs is default.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|distinct",
+                  "description": "return distinct records from result set",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "|page",
+                  "description": "pagination page",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "|limit",
+                  "description": "pagination limit",
+                  "in": "query",
+                  "schema": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "name": "]separator",
+                  "description": "character used to separate multiple values in context & operation values. default is comma `,`",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "]notWhere",
+                  "description": "SQL query context. Apply query components to where OR get the inverse. Default is false.",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "]statementContext",
+                  "description": "SQL query context. Apply query components all together (and each) OR select any matching (OR).",
+                  "in": "query",
+                  "schema": {
+                    "type": "string"
+                  }
+                },
+                {
+                  "name": "x-get-count",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request Search Query count(*) be sent back in a response header."
+                },
+                {
+                  "name": "x-get-sql",
+                  "in": "header",
+                  "schema": {
+                    "type": "string"
+                  },
+                  "description": "Request plaintext SQL be sent back in a response header."
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    },
+                    "x-sql": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "plaintext SQL used to complete db transaction."
+                    },
+                    "x-count": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "full count of all records that meet query criteria (omitting any pagiation specs). useful for rendering pagiation limits without making another service call."
+                    }
+                  },
+                  "description": "A paged array of ParityPostsParityPosts Records",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/components/schemas/ParityPostsParityPosts"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "/parity-app/service/PARITY_posts:PARITY_posts/record": {},
+          "/healthz": {
+            "get": {
+              "summary": "healthcheck resource",
+              "operationId": "healthz",
+              "tags": [
+                "_service"
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    }
+                  },
+                  "description": "heathcheck resource",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "/schema": {
+            "get": {
+              "summary": "graphql schema txt",
+              "operationId": "schema",
+              "tags": [
+                "_service"
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    }
+                  },
+                  "description": "definition of dynamically generated graphql schema."
+                }
+              }
+            }
+          },
+          "/proto": {
+            "get": {
+              "summary": "proto txt",
+              "operationId": "proto",
+              "tags": [
+                "_service"
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    }
+                  },
+                  "description": "definition of dynamically generated .proto file."
+                }
+              }
+            }
+          },
+          "/openapi": {
+            "get": {
+              "summary": "openapi json",
+              "operationId": "openapi",
+              "tags": [
+                "_service"
+              ],
+              "parameters": [
+                {
+                  "name": "debug",
+                  "description": "include debug routes (disabled by default)",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    }
+                  },
+                  "description": "A paged array of Account Records",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "/resources": {
+            "get": {
+              "summary": "resources available in service (resource & CRUD + Search Operations)",
+              "operationId": "resources",
+              "tags": [
+                "_service"
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    }
+                  },
+                  "description": "blah blah blah",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "/db_resources": {
+            "get": {
+              "summary": "db resources available in service (tables, views, mat views)",
+              "operationId": "dbResources",
+              "tags": [
+                "_service"
+              ],
+              "parameters": [
+                {
+                  "name": "resource",
+                  "description": "name of single db resource (table/view/materialized view)",
+                  "in": "query",
+                  "required": false,
+                  "schema": {
+                    "type": "string"
+                  }
+                }
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    }
+                  },
+                  "description": "A paged array of Account Records",
+                  "content": {
+                    "application/json": {
+                      "schema": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "/db_resources/raw": {
+            "get": {
+              "summary": "db resources available in service",
+              "operationId": "dbResourcesRaw",
+              "tags": [
+                "_service"
+              ],
+              "responses": {
+                "200": {
+                  "headers": {
+                    "x-request-id": {
+                      "schema": {
+                        "type": "string"
+                      },
+                      "description": "uuid issued to each request. Injected into all server logs. useful for debugging"
+                    }
+                  },
+                  "description": "A paged array of Account Records"
+                }
+              }
+            }
+          }
+        },
+        "openapi": "3.0.0",
+        "info": {
+          "version": "0.0.0-parity",
+          "title": "Parity App",
+          "description": "service-engine parity reference app",
+          "termsOfService": "http://example.com/terms",
+          "contact": {
+            "name": "Parity",
+            "email": "parity@example.com",
+            "url": "http://example.com"
+          },
+          "appShortName": "parity-app",
+          "appName": "parity-app",
+          "routerPrefix": "/parity-app",
+          "db_info": {
+            "dialect": "oracledb",
+            "version": "Oracle AI Database 26ai Free Release 23.26.4.0.0 - Develop, Learn, and Run for Free\nVersion 23.26.4.0.0",
+            "pageLimit": 100
+          }
+        },
+        "servers": [
+          {
+            "url": "http://localhost:18080"
+          }
+        ]
+      }
+    }
+  }
+}

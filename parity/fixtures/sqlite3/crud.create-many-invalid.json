@@ -1,0 +1,61 @@
+{
+  "id": "crud.create-many-invalid",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-many-invalid",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/_users",
+    "body": [
+      {
+        "id": 110,
+        "handle": "ok"
+      },
+      {
+        "id": "bad",
+        "handle": "x"
+      }
+    ]
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": [
+            {
+              "id": 110,
+              "handle": "ok"
+            },
+            {
+              "id": "bad",
+              "handle": "x"
+            }
+          ],
+          "details": [
+            {
+              "message": "\"[1].id\" must be a number",
+              "path": [
+                1,
+                "id"
+              ],
+              "type": "number.base",
+              "context": {
+                "label": "[1].id",
+                "value": "bad",
+                "key": "id"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

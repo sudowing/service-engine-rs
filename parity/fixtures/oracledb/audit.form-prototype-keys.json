@@ -1,0 +1,62 @@
+{
+  "id": "audit.form-prototype-keys",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.form-prototype-keys",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/debug/PARITY_users",
+    "headers": {
+      "content-type": "application/x-www-form-urlencoded"
+    },
+    "rawBody": "toString=1&__proto__=2&a[constructor]=3&hasOwnProperty=4&handle=zz",
+    "note": "qs drops Object.prototype keys"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "now": "<ts>",
+        "reqId": "<uuid>",
+        "url": "/parity-app/debug/PARITY_users",
+        "record": false,
+        "method": "POST",
+        "category": "debug",
+        "resource": "PARITY_users",
+        "operation": "create",
+        "input": {
+          "payload": {
+            "handle": "zz"
+          },
+          "context": {},
+          "apiType": "REST"
+        },
+        "serviceResponse": {
+          "result": {
+            "context": {
+              "fields": [
+                "id",
+                "handle",
+                "email",
+                "score",
+                "active"
+              ],
+              "separator": ",",
+              "statementContext": "and"
+            },
+            "query": {
+              "handle": "zz"
+            },
+            "sqlString": "insert into \"PARITY\".\"users\" (\"handle\") values ('zz')"
+          }
+        }
+      }
+    }
+  }
+}

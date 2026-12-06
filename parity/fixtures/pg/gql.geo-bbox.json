@@ -1,0 +1,90 @@
+{
+  "id": "gql.geo-bbox",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.geo-bbox",
+    "kind": "graphql",
+    "query": "{ SearchPublicPlaces(payload: { geo: { bbox_pt: { xMin: -78, yMin: 38, xMax: -76, yMax: 40 } } }, context: { orderBy: \"id\" }) { data { id area } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchPublicPlaces": {
+            "data": [
+              {
+                "id": 1,
+                "area": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -77.04,
+                        38.89
+                      ],
+                      [
+                        -77.03,
+                        38.89
+                      ],
+                      [
+                        -77.03,
+                        38.9
+                      ],
+                      [
+                        -77.04,
+                        38.9
+                      ],
+                      [
+                        -77.04,
+                        38.89
+                      ]
+                    ]
+                  ]
+                }
+              },
+              {
+                "id": 2,
+                "area": {
+                  "type": "Polygon",
+                  "coordinates": [
+                    [
+                      [
+                        -77.02,
+                        38.88
+                      ],
+                      [
+                        -77,
+                        38.88
+                      ],
+                      [
+                        -77,
+                        38.9
+                      ],
+                      [
+                        -77.02,
+                        38.9
+                      ],
+                      [
+                        -77.02,
+                        38.88
+                      ]
+                    ]
+                  ]
+                }
+              }
+            ],
+            "sql": "select \"id\", \"area\" from \"public\".\"places\" where (ST_intersects(\"pt\", ST_MakeEnvelope(-78, 38, -76, 40, 4326))) order by \"id\" asc limit 100"
+          }
+        }
+      }
+    }
+  }
+}

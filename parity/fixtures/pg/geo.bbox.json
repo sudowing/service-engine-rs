@@ -1,0 +1,49 @@
+{
+  "id": "geo.bbox",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.bbox",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_places",
+    "query": [
+      [
+        "pt.geo_bbox",
+        "-78,38,-76,40"
+      ],
+      [
+        "|fields",
+        "id,name"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"id\", \"name\" from \"public\".\"places\" where (ST_intersects(\"pt\", ST_MakeEnvelope(-78, 38, -76, 40, 4326))) order by \"id\" asc limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "name": "white house"
+        },
+        {
+          "id": 2,
+          "name": "capitol"
+        }
+      ]
+    }
+  }
+}

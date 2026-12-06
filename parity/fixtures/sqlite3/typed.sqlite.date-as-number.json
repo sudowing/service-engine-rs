@@ -1,0 +1,36 @@
+{
+  "id": "typed.sqlite.date-as-number",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.sqlite.date-as-number",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/_typed_values",
+    "query": [
+      [
+        "c_date",
+        "2024-01-02"
+      ]
+    ]
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "c_date",
+            "error": "'c_date': number conversion failed to provide meaningful value (2024-01-02 = NaN)"
+          }
+        ]
+      }
+    }
+  }
+}

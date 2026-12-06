@@ -1,0 +1,33 @@
+{
+  "id": "crud.create-query-payload-ignored",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-query-payload-ignored",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/se_parity_users",
+    "query": [
+      [
+        "handle",
+        "zzz"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 104,
+      "handle": "hotel"
+    }
+  },
+  "response": {
+    "status": 204,
+    "headers": {
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into `se_parity`.`users` (`handle`, `id`) values ('hotel', 104)",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": null
+  }
+}

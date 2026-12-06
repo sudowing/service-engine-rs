@@ -1,0 +1,29 @@
+{
+  "id": "gql.posts-middleware",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.posts-middleware",
+    "kind": "graphql",
+    "query": "{ SearchSeParityPosts(payload: { equal: { title: \"magic\" } }) { data { id title } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchSeParityPosts": {
+            "data": [],
+            "sql": "select `id`, `title` from `se_parity`.`posts` where (`title` = 'magic') limit 100"
+          }
+        }
+      }
+    }
+  }
+}

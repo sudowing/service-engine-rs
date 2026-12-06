@@ -1,0 +1,87 @@
+{
+  "id": "geo.geometry-columns",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.geometry-columns",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_geometry_columns",
+    "query": [
+      [
+        "|orderBy",
+        "f_table_name,f_geometry_column"
+      ],
+      [
+        "f_table_schema",
+        "public"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "coord_dimension": 2,
+          "f_geometry_column": "area",
+          "f_table_catalog": "se_parity",
+          "f_table_name": "places",
+          "f_table_schema": "public",
+          "srid": 4326,
+          "type": "POLYGON"
+        },
+        {
+          "coord_dimension": 2,
+          "f_geometry_column": "home_pt",
+          "f_table_catalog": "se_parity",
+          "f_table_name": "places",
+          "f_table_schema": "public",
+          "srid": 4326,
+          "type": "POINT"
+        },
+        {
+          "coord_dimension": 2,
+          "f_geometry_column": "multi_pt",
+          "f_table_catalog": "se_parity",
+          "f_table_name": "places",
+          "f_table_schema": "public",
+          "srid": 4326,
+          "type": "MULTIPOINT"
+        },
+        {
+          "coord_dimension": 2,
+          "f_geometry_column": "pt",
+          "f_table_catalog": "se_parity",
+          "f_table_name": "places",
+          "f_table_schema": "public",
+          "srid": 4326,
+          "type": "POINT"
+        },
+        {
+          "coord_dimension": 2,
+          "f_geometry_column": "pt_3857",
+          "f_table_catalog": "se_parity",
+          "f_table_name": "places",
+          "f_table_schema": "public",
+          "srid": 3857,
+          "type": "POINT"
+        },
+        {
+          "coord_dimension": 2,
+          "f_geometry_column": "pt_nosrid",
+          "f_table_catalog": "se_parity",
+          "f_table_name": "places",
+          "f_table_schema": "public",
+          "srid": 0,
+          "type": "POINT"
+        }
+      ]
+    }
+  }
+}

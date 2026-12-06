@@ -1,0 +1,40 @@
+{
+  "id": "search.not_range",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.not_range",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_users",
+    "query": [
+      [
+        "id.not_range",
+        "1,2"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"active\", \"email\", \"handle\", \"id\", \"score\" from \"public\".\"users\" where (\"id\" not between 1 and 2) limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "active": true,
+          "email": null,
+          "handle": "charlie",
+          "id": 3,
+          "score": 3.5
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gql.search-seperator-legacy",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-seperator-legacy",
+    "kind": "graphql",
+    "query": "{ SearchParityUsers(payload: { in: { handle: [\"alpha\", \"bravo\"] } }, context: { seperator: \"|\", orderBy: \"id\" }) { data { id } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchParityUsers": {
+            "data": [
+              {
+                "id": 1
+              },
+              {
+                "id": 2
+              }
+            ],
+            "sql": "select * from (select \"id\" from \"PARITY\".\"users\" where ((\"handle\") in ('alpha', 'bravo')) order by \"id\" asc) where rownum <= 100"
+          }
+        }
+      }
+    }
+  }
+}

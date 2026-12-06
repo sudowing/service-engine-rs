@@ -1,0 +1,39 @@
+{
+  "id": "ctx.count-on-error",
+  "corpus": "20-rest-context.json",
+  "request": {
+    "id": "ctx.count-on-error",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_users",
+    "query": [
+      [
+        "id",
+        "abc"
+      ]
+    ],
+    "headers": {
+      "x-get-count": "1"
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "id",
+            "error": "'id': number conversion failed to provide meaningful value (abc = NaN)"
+          }
+        ]
+      }
+    }
+  }
+}

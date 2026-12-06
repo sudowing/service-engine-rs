@@ -1,0 +1,27 @@
+{
+  "cases": [
+    { "id": "pseries.served-by", "kind": "rest", "method": "GET", "path": "/healthz", "recordHeaders": ["x-served-by"], "note": "P23" },
+    { "id": "pseries.served-by-on-404", "kind": "rest", "method": "GET", "path": "/{app}/service/nope", "recordHeaders": ["x-served-by"], "note": "P23: errors too" },
+    { "id": "pseries.served-by-on-422", "kind": "rest", "method": "POST", "path": "/{app}/service/{R:users}", "headers": { "content-type": "application/json" }, "rawBody": "{bad", "recordHeaders": ["x-served-by"], "note": "P23: body parse error path" },
+    { "id": "pseries.readyz", "kind": "rest", "method": "GET", "path": "/readyz", "recordHeaders": ["x-served-by"], "note": "P2" },
+    { "id": "pseries.ctx.limit-fraction", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:users}", "query": [["|limit", "1.5"]], "note": "P8" },
+    { "id": "pseries.ctx.page-fraction", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:users}", "query": [["|page", "2.5"], ["|limit", "2"]], "note": "P8" },
+    { "id": "pseries.ctx.page-ok", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:users}", "query": [["|page", "2"], ["|limit", "2"], ["|orderBy", "id"]], "headers": { "x-get-sql": "1" }, "note": "P8" },
+    { "id": "pseries.ctx.fields-only-redacted", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:users}", "query": [["|fields", "secret"]], "note": "P4" },
+    { "id": "pseries.read-fields-redacted", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:users}/record", "query": [["id", "1"], ["|fields", "id,secret"]], "note": "P4" },
+    { "id": "pseries.search.repeated-in", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:users}", "query": [["id.in", "1"], ["id.in", "2"], ["|orderBy", "id"]], "headers": { "x-get-sql": "1" }, "note": "P12" },
+    { "id": "pseries.ctx.repeated-limit", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:users}", "query": [["|limit", "1"], ["|limit", "2"]], "note": "P12" },
+    { "id": "pseries.ctx.orderBy-mixed-dir", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:users}", "query": [["|orderBy", "active:asc,id:desc"]], "headers": { "x-get-sql": "1" }, "note": "P12" },
+    { "id": "pseries.ctx.orderBy-bad-dir", "kind": "rest", "method": "GET", "path": "/{app}/service/{R:users}", "query": [["|orderBy", "id:sideways"]], "headers": { "x-get-sql": "1" }, "note": "P12" },
+    { "id": "pseries.crud.update-empty-payload", "kind": "rest", "method": "PUT", "path": "/{app}/service/{R:users}/record", "query": [["id", "1"]], "body": { "id": 1 }, "note": "P3: nothing to update" },
+    { "id": "pseries.crud.update-missing", "kind": "rest", "method": "PUT", "path": "/{app}/service/{R:users}/record", "query": [["id", "9999"]], "body": { "handle": "nobody" }, "note": "P7" },
+    { "id": "pseries.gql.update-missing", "kind": "graphql", "query": "mutation { Update{O:users}(keys: { id: 9999 }, payload: { handle: \"nobody\" }) { data { success } } }", "skipDialects": ["pg", "mssql"], "note": "P7" },
+    { "id": "pseries.gql.update-empty", "kind": "graphql", "query": "mutation { Update{O:users}(keys: { id: 1 }, payload: { }) { sql } }", "note": "P3" },
+    { "id": "pseries.gql.mutation-sql-only", "kind": "graphql", "query": "mutation { Update{O:users}(keys: { id: 2 }, payload: { handle: \"sqlonly\" }) { sql } }", "note": "P6: writes although only sql is selected" },
+    { "id": "pseries.gql.mutation-sql-only-check", "kind": "graphql", "query": "{ Read{O:users}(payload: { id: 2 }) { data { id handle } } }", "note": "P6" },
+    { "id": "pseries.gql.typename-top", "kind": "graphql", "query": "{ Search{O:users}(context: { limit: 1, orderBy: \"id\" }) { __typename data { id } } }", "note": "P21" },
+    { "id": "pseries.gql.fragment-spread-top", "kind": "graphql", "query": "{ Search{O:users}(context: { limit: 2, orderBy: \"id\" }) { ... { data { ... on {O:users} { id } } } sql } }", "note": "P21" },
+    { "id": "pseries.gql.limit-zero", "kind": "graphql", "query": "{ Search{O:users}(context: { limit: 0 }) { data { id } } }", "note": "P8" },
+    { "id": "pseries.grpc.update-empty", "kind": "grpc", "method": "Update{O:users}", "request": { "keys": { "id": 1 }, "payload": { } }, "note": "P3" }
+  ]
+}

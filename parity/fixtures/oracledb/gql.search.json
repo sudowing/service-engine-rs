@@ -1,0 +1,36 @@
+{
+  "id": "gql.search",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search",
+    "kind": "graphql",
+    "query": "{ SearchParityUsers(payload: { equal: { handle: \"alpha\" } }) { data { id handle email } sql count } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchParityUsers": {
+            "data": [
+              {
+                "id": 1,
+                "handle": "alpha",
+                "email": "a@x.io"
+              }
+            ],
+            "sql": "select * from (select \"id\", \"handle\", \"email\" from \"PARITY\".\"users\" where (\"handle\" = 'alpha')) where rownum <= 100",
+            "count": null
+          }
+        }
+      }
+    }
+  }
+}

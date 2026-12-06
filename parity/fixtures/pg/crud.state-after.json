@@ -1,0 +1,89 @@
+{
+  "id": "crud.state-after",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.state-after",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_users",
+    "query": [
+      [
+        "|orderBy",
+        "id"
+      ],
+      [
+        "|fields",
+        "id,handle,email,score,active"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "handle": "alpha",
+          "email": "a@x.io",
+          "score": 1.5,
+          "active": true
+        },
+        {
+          "id": 2,
+          "handle": "bravo",
+          "email": "b@x.io",
+          "score": 2.5,
+          "active": false
+        },
+        {
+          "id": 3,
+          "handle": "charlie",
+          "email": null,
+          "score": 3.5,
+          "active": true
+        },
+        {
+          "id": 101,
+          "handle": "echo",
+          "email": null,
+          "score": null,
+          "active": null
+        },
+        {
+          "id": 104,
+          "handle": "hotel",
+          "email": null,
+          "score": null,
+          "active": null
+        },
+        {
+          "id": 105,
+          "handle": "india",
+          "email": null,
+          "score": null,
+          "active": null
+        },
+        {
+          "id": 111,
+          "handle": "juliet",
+          "email": null,
+          "score": null,
+          "active": null
+        },
+        {
+          "id": 112,
+          "handle": "kilo",
+          "email": null,
+          "score": null,
+          "active": true
+        }
+      ]
+    }
+  }
+}

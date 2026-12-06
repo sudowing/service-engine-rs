@@ -1,0 +1,64 @@
+{
+  "id": "audit.gql-subquery-null",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.gql-subquery-null",
+    "kind": "graphql",
+    "query": "{ SearchParityI001PostCounts_subquery_ParityPosts(subquery: null, context: { orderBy: \"user_id\" }) { sql debug } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchParityI001PostCounts_subquery_ParityPosts": {
+            "sql": "select * from (select \"user_id\", \"n\" from (select \"user_id\", count(\"id\") as \"n\" from (select \"id\", \"user_id\", \"title\", \"views\" from \"PARITY\".\"posts\") \"top_main\" group by \"user_id\") \"top_complex\" order by \"user_id\" asc) where rownum <= 100",
+            "debug": {
+              "now": "<ts>",
+              "reqId": "<uuid>",
+              "input": {
+                "payload": {},
+                "context": {
+                  "orderBy": [
+                    {
+                      "column": "user_id",
+                      "order": "asc"
+                    }
+                  ]
+                },
+                "options": {}
+              },
+              "serviceResponse": {
+                "result": {
+                  "query": [],
+                  "context": {
+                    "fields": [
+                      "user_id",
+                      "n"
+                    ],
+                    "separator": ",",
+                    "statementContext": "and",
+                    "orderBy": [
+                      {
+                        "column": "user_id",
+                        "order": "asc"
+                      }
+                    ],
+                    "limit": 100
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "svc.body-text-plain",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.body-text-plain",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/PARITY_users",
+    "headers": {
+      "content-type": "text/plain",
+      "x-get-sql": "1"
+    },
+    "rawBody": "id=1"
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into \"PARITY\".\"users\" values (default)",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "error": {
+          "offset": 21,
+          "errorNum": 947,
+          "isRecoverable": false,
+          "code": "ORA-00947"
+        },
+        "request_detail": {
+          "category": "service",
+          "resource": "PARITY_users",
+          "method": "POST",
+          "record": false,
+          "reqId": "<uuid>",
+          "operation": "create",
+          "sql": "insert into \"PARITY\".\"users\" values (default)"
+        }
+      }
+    }
+  }
+}

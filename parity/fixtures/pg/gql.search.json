@@ -1,0 +1,36 @@
+{
+  "id": "gql.search",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search",
+    "kind": "graphql",
+    "query": "{ SearchPublicUsers(payload: { equal: { handle: \"alpha\" } }) { data { id handle email } sql count } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchPublicUsers": {
+            "data": [
+              {
+                "id": 1,
+                "handle": "alpha",
+                "email": "a@x.io"
+              }
+            ],
+            "sql": "select \"id\", \"handle\", \"email\" from \"public\".\"users\" where (\"handle\" = 'alpha') limit 100",
+            "count": null
+          }
+        }
+      }
+    }
+  }
+}

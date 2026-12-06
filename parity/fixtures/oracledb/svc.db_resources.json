@@ -1,0 +1,617 @@
+{
+  "id": "svc.db_resources",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.db_resources",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/db_resources"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "PARITY_mv_post_counts": {
+          "user_id": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "mv_post_counts",
+            "resource_column_id": 1,
+            "resource_column_name": "user_id",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "n": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "mv_post_counts",
+            "resource_column_id": 2,
+            "resource_column_name": "n",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "PARITY_logs": {
+          "msg": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "logs",
+            "resource_column_id": 1,
+            "resource_column_name": "msg",
+            "notnull": 0,
+            "type": "VARCHAR2",
+            "data_precision": null,
+            "data_length": 20,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "level": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "logs",
+            "resource_column_id": 2,
+            "resource_column_name": "level",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "PARITY_memberships": {
+          "user_id": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "memberships",
+            "resource_column_id": 1,
+            "resource_column_name": "user_id",
+            "notnull": 1,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 1,
+            "uniquekey": 1
+          },
+          "group_id": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "memberships",
+            "resource_column_id": 2,
+            "resource_column_name": "group_id",
+            "notnull": 1,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 1,
+            "uniquekey": 1
+          },
+          "role": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "memberships",
+            "resource_column_id": 3,
+            "resource_column_name": "role",
+            "notnull": 0,
+            "type": "VARCHAR2",
+            "data_precision": null,
+            "data_length": 20,
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "PARITY_posts": {
+          "id": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": 1,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 1,
+            "uniquekey": 1
+          },
+          "user_id": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 2,
+            "resource_column_name": "user_id",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "title": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 3,
+            "resource_column_name": "title",
+            "notnull": 0,
+            "type": "VARCHAR2",
+            "data_precision": null,
+            "data_length": 100,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "views": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 4,
+            "resource_column_name": "views",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "PARITY_ro_items": {
+          "id": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "ro_items",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": 1,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 1,
+            "uniquekey": 1
+          },
+          "name": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "ro_items",
+            "resource_column_id": 2,
+            "resource_column_name": "name",
+            "notnull": 0,
+            "type": "VARCHAR2",
+            "data_precision": null,
+            "data_length": 50,
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "PARITY_typed_values": {
+          "id": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": 1,
+            "type": "NUMBER",
+            "data_precision": 10,
+            "data_length": 22,
+            "primarykey": 1,
+            "uniquekey": 1
+          },
+          "c_number": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 2,
+            "resource_column_name": "c_number",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_number_10": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 3,
+            "resource_column_name": "c_number_10",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": 10,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_number_dec": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 4,
+            "resource_column_name": "c_number_dec",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": 10,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_float": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 5,
+            "resource_column_name": "c_float",
+            "notnull": 0,
+            "type": "FLOAT",
+            "data_precision": 126,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_binary_float": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 6,
+            "resource_column_name": "c_binary_float",
+            "notnull": 0,
+            "type": "BINARY_FLOAT",
+            "data_precision": null,
+            "data_length": 4,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_binary_double": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 7,
+            "resource_column_name": "c_binary_double",
+            "notnull": 0,
+            "type": "BINARY_DOUBLE",
+            "data_precision": null,
+            "data_length": 8,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_varchar2": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 8,
+            "resource_column_name": "c_varchar2",
+            "notnull": 0,
+            "type": "VARCHAR2",
+            "data_precision": null,
+            "data_length": 20,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_nvarchar2": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 9,
+            "resource_column_name": "c_nvarchar2",
+            "notnull": 0,
+            "type": "NVARCHAR2",
+            "data_precision": null,
+            "data_length": 40,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_char": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 10,
+            "resource_column_name": "c_char",
+            "notnull": 0,
+            "type": "CHAR",
+            "data_precision": null,
+            "data_length": 5,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_nchar": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 11,
+            "resource_column_name": "c_nchar",
+            "notnull": 0,
+            "type": "NCHAR",
+            "data_precision": null,
+            "data_length": 10,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_clob": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 12,
+            "resource_column_name": "c_clob",
+            "notnull": 0,
+            "type": "CLOB",
+            "data_precision": null,
+            "data_length": 4000,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_date": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 13,
+            "resource_column_name": "c_date",
+            "notnull": 0,
+            "type": "DATE",
+            "data_precision": null,
+            "data_length": 7,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_timestamp": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 14,
+            "resource_column_name": "c_timestamp",
+            "notnull": 0,
+            "type": "TIMESTAMP(6)",
+            "data_precision": null,
+            "data_length": 11,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_timestamptz": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 15,
+            "resource_column_name": "c_timestamptz",
+            "notnull": 0,
+            "type": "TIMESTAMP(6) WITH TIME ZONE",
+            "data_precision": null,
+            "data_length": 13,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "c_raw": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "typed_values",
+            "resource_column_id": 16,
+            "resource_column_name": "c_raw",
+            "notnull": 0,
+            "type": "RAW",
+            "data_precision": null,
+            "data_length": 8,
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "PARITY_users": {
+          "id": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": 1,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 1,
+            "uniquekey": 1
+          },
+          "handle": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 2,
+            "resource_column_name": "handle",
+            "notnull": 1,
+            "type": "VARCHAR2",
+            "data_precision": null,
+            "data_length": 50,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "email": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 3,
+            "resource_column_name": "email",
+            "notnull": 0,
+            "type": "VARCHAR2",
+            "data_precision": null,
+            "data_length": 100,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "score": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 4,
+            "resource_column_name": "score",
+            "notnull": 0,
+            "type": "FLOAT",
+            "data_precision": 126,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "active": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 5,
+            "resource_column_name": "active",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": 1,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "PARITY_i001_post_counts": {
+          "user_id": {
+            "resource_schema": "PARITY",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 1,
+            "resource_column_name": "user_id",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "n": {
+            "resource_schema": "PARITY",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 2,
+            "resource_column_name": "n",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "PARITY_v_users": {
+          "id": {
+            "resource_schema": "PARITY",
+            "resource_type": "view",
+            "resource_name": "v_users",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": 1,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "handle": {
+            "resource_schema": "PARITY",
+            "resource_type": "view",
+            "resource_name": "v_users",
+            "resource_column_id": 2,
+            "resource_column_name": "handle",
+            "notnull": 1,
+            "type": "VARCHAR2",
+            "data_precision": null,
+            "data_length": 50,
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "PARITY_i001_post_counts:PARITY_posts": {
+          "user_id": {
+            "resource_schema": "PARITY",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 1,
+            "resource_column_name": "user_id",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "n": {
+            "resource_schema": "PARITY",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 2,
+            "resource_column_name": "n",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        },
+        "PARITY_posts:PARITY_posts": {
+          "id": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": 1,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 1,
+            "uniquekey": 1
+          },
+          "user_id": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 2,
+            "resource_column_name": "user_id",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "title": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 3,
+            "resource_column_name": "title",
+            "notnull": 0,
+            "type": "VARCHAR2",
+            "data_precision": null,
+            "data_length": 100,
+            "primarykey": 0,
+            "uniquekey": 0
+          },
+          "views": {
+            "resource_schema": "PARITY",
+            "resource_type": "table",
+            "resource_name": "posts",
+            "resource_column_id": 4,
+            "resource_column_name": "views",
+            "notnull": 0,
+            "type": "NUMBER",
+            "data_precision": null,
+            "data_length": 22,
+            "primarykey": 0,
+            "uniquekey": 0
+          }
+        }
+      }
+    }
+  }
+}

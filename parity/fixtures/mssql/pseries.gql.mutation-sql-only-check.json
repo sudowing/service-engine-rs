@@ -1,0 +1,32 @@
+{
+  "id": "pseries.gql.mutation-sql-only-check",
+  "corpus": "97-pseries.json",
+  "request": {
+    "id": "pseries.gql.mutation-sql-only-check",
+    "kind": "graphql",
+    "query": "{ ReadDboUsers(payload: { id: 2 }) { data { id handle } } }",
+    "note": "P6"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "ReadDboUsers": {
+            "data": {
+              "id": 2,
+              "handle": "sqlonly"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "ctx.limit-over-max",
+  "corpus": "20-rest-context.json",
+  "request": {
+    "id": "ctx.limit-over-max",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_users",
+    "query": [
+      [
+        "|limit",
+        "500"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select * from (select \"id\", \"handle\", \"email\", \"score\", \"active\" from \"PARITY\".\"users\" order by \"id\" asc) where rownum <= 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "handle": "alpha",
+          "email": "a@x.io",
+          "score": 1.5,
+          "active": 1
+        },
+        {
+          "id": 2,
+          "handle": "bravo",
+          "email": "b@x.io",
+          "score": 2.5,
+          "active": 0
+        },
+        {
+          "id": 3,
+          "handle": "charlie",
+          "email": null,
+          "score": 3.5,
+          "active": 1
+        }
+      ]
+    }
+  }
+}

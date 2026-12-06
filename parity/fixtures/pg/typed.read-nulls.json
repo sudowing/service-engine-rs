@@ -1,0 +1,70 @@
+{
+  "id": "typed.read-nulls",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.read-nulls",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_typed_values/record",
+    "query": [
+      [
+        "id",
+        "2"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "c_bigint": null,
+        "c_bigserial": "2",
+        "c_bit": null,
+        "c_boolean": null,
+        "c_bytea": null,
+        "c_char": null,
+        "c_cidr": null,
+        "c_date": null,
+        "c_daterange": null,
+        "c_double": null,
+        "c_inet": null,
+        "c_int4range": null,
+        "c_int8range": null,
+        "c_int_array": null,
+        "c_integer": null,
+        "c_interval": null,
+        "c_json": null,
+        "c_jsonb": null,
+        "c_macaddr": null,
+        "c_money": null,
+        "c_mood": null,
+        "c_name": null,
+        "c_numeric": null,
+        "c_numrange": null,
+        "c_oid": null,
+        "c_real": null,
+        "c_serial": 2,
+        "c_smallint": null,
+        "c_smallserial": 2,
+        "c_text": null,
+        "c_text_array": null,
+        "c_time": null,
+        "c_timestamp": null,
+        "c_timestamptz": null,
+        "c_tsrange": null,
+        "c_tsvector": null,
+        "c_uuid": null,
+        "c_varbit": null,
+        "c_varchar": null,
+        "c_xml": null,
+        "id": 2
+      }
+    }
+  }
+}

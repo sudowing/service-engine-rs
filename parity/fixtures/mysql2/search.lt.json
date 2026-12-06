@@ -1,0 +1,51 @@
+{
+  "id": "search.lt",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.lt",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_users",
+    "query": [
+      [
+        "id.lt",
+        "3"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select `active`, `email`, `handle`, `id`, `score` from `se_parity`.`users` where (`id` < 3) order by `id` asc limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "active": 1,
+          "email": "a@x.io",
+          "handle": "alpha",
+          "id": 1,
+          "score": 1.5
+        },
+        {
+          "active": 0,
+          "email": "b@x.io",
+          "handle": "bravo",
+          "id": 2,
+          "score": 2.5
+        }
+      ]
+    }
+  }
+}

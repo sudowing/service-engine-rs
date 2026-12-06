@@ -1,0 +1,38 @@
+{
+  "id": "geo.read-null-geometry",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.read-null-geometry",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_places/record",
+    "query": [
+      [
+        "id",
+        "4"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "area": null,
+        "geog": null,
+        "home_pt": null,
+        "id": 4,
+        "multi_pt": null,
+        "name": "nowhere",
+        "pt": null,
+        "pt_3857": null,
+        "pt_nosrid": null
+      }
+    }
+  }
+}

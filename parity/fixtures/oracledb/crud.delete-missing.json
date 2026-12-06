@@ -1,0 +1,34 @@
+{
+  "id": "crud.delete-missing",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.delete-missing",
+    "kind": "rest",
+    "method": "DELETE",
+    "path": "/parity-app/service/PARITY_users/record",
+    "query": [
+      [
+        "id",
+        "999"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "delete from \"PARITY\".\"users\" where \"id\" = 999",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "count": 0
+      }
+    }
+  }
+}

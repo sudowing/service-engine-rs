@@ -1,0 +1,42 @@
+{
+  "id": "svc.body-text-plain",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.body-text-plain",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/_users",
+    "headers": {
+      "content-type": "text/plain",
+      "x-get-sql": "1"
+    },
+    "rawBody": "id=1"
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into `users` default values",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "error": {
+          "errno": 19,
+          "code": "SQLITE_CONSTRAINT"
+        },
+        "request_detail": {
+          "category": "service",
+          "resource": "_users",
+          "method": "POST",
+          "record": false,
+          "reqId": "<uuid>",
+          "operation": "create",
+          "sql": "insert into `users` default values"
+        }
+      }
+    }
+  }
+}

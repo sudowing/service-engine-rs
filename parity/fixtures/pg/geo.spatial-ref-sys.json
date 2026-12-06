@@ -1,0 +1,42 @@
+{
+  "id": "geo.spatial-ref-sys",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.spatial-ref-sys",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_spatial_ref_sys",
+    "query": [
+      [
+        "srid",
+        "4326"
+      ],
+      [
+        "|fields",
+        "srid,auth_name,auth_srid"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"srid\", \"auth_name\", \"auth_srid\" from \"public\".\"spatial_ref_sys\" where (\"srid\" = 4326) limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "srid": 4326,
+          "auth_name": "EPSG",
+          "auth_srid": 4326
+        }
+      ]
+    }
+  }
+}

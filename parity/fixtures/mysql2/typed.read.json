@@ -1,0 +1,112 @@
+{
+  "id": "typed.read",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.read",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_typed_values/record",
+    "query": [
+      [
+        "id",
+        "1"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select `c_bigint`, `c_binary`, `c_bit`, `c_blob`, `c_char`, `c_date`, `c_datetime`, `c_decimal`, `c_double`, `c_enum`, `c_float`, `c_geometry`, `c_int`, `c_json`, `c_mediumint`, `c_point`, `c_set`, `c_smallint`, `c_text`, `c_time`, `c_timestamp`, `c_tinyint`, `c_varbinary`, `c_varchar`, `c_year`, `id` from `se_parity`.`typed_values` where `id` = 1",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "c_bigint": 9007199254740992,
+        "c_binary": {
+          "type": "Buffer",
+          "data": [
+            97,
+            98,
+            99,
+            100
+          ]
+        },
+        "c_bit": {
+          "type": "Buffer",
+          "data": [
+            1
+          ]
+        },
+        "c_blob": {
+          "type": "Buffer",
+          "data": [
+            98,
+            108,
+            111,
+            98
+          ]
+        },
+        "c_char": "abc",
+        "c_date": "2024-01-02T00:00:00.000Z",
+        "c_datetime": "2024-01-02T03:04:05.000Z",
+        "c_decimal": "1234.56",
+        "c_double": 2.25,
+        "c_enum": "a",
+        "c_float": 1.5,
+        "c_geometry": [
+          [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": 0
+            }
+          ]
+        ],
+        "c_int": 4,
+        "c_json": {
+          "a": 1
+        },
+        "c_mediumint": 3,
+        "c_point": {
+          "x": 1,
+          "y": 2
+        },
+        "c_set": "x,y",
+        "c_smallint": 2,
+        "c_text": "some text",
+        "c_time": "03:04:05",
+        "c_timestamp": "2024-01-02T03:04:05.000Z",
+        "c_tinyint": 1,
+        "c_varbinary": {
+          "type": "Buffer",
+          "data": [
+            222,
+            173,
+            190,
+            239
+          ]
+        },
+        "c_varchar": "hello",
+        "c_year": 2024,
+        "id": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ctx.distinct",
+  "corpus": "20-rest-context.json",
+  "request": {
+    "id": "ctx.distinct",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_users",
+    "query": [
+      [
+        "|distinct",
+        "true"
+      ],
+      [
+        "|fields",
+        "active"
+      ],
+      [
+        "|orderBy",
+        "active"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select distinct top (100) [active] from [dbo].[users] order by [active] asc",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "active": false
+        },
+        {
+          "active": true
+        }
+      ]
+    }
+  }
+}

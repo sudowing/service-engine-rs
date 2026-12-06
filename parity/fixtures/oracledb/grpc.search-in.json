@@ -1,0 +1,42 @@
+{
+  "id": "grpc.search-in",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.search-in",
+    "kind": "grpc",
+    "method": "SearchParityUsers",
+    "request": {
+      "payload": {
+        "in": {
+          "id": [
+            1,
+            3
+          ]
+        }
+      },
+      "context": {
+        "orderBy": "id"
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "id": 1,
+          "handle": "alpha",
+          "email": "a@x.io",
+          "score": 1,
+          "active": 1
+        },
+        {
+          "id": 3,
+          "handle": "charlie",
+          "score": 3,
+          "active": 1
+        }
+      ]
+    }
+  }
+}

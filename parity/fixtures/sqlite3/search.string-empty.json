@@ -1,0 +1,31 @@
+{
+  "id": "search.string-empty",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.string-empty",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/_users",
+    "query": [
+      [
+        "handle",
+        ""
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "note": "P-110 silent undefined binding"
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "vary": "Origin",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "text": "Internal Server Error"
+    }
+  }
+}

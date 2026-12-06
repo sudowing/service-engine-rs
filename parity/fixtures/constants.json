@@ -1,0 +1,863 @@
+{
+  "ASC": {
+    "kind": "string",
+    "value": "asc"
+  },
+  "BAD_CONFIG_COMPLEX_RESOURCE": {
+    "kind": "string",
+    "value": "one of the resources provided for a complexResource does not exist. Make sure both are reflected in the DB as tables, views or materialized views. They must exist at boot so this system can auto generate the appropriate JOI validators -- which drive all of the REST & GraphQL interfaces (and auto documentation)"
+  },
+  "BAD_GRPC_BIND": {
+    "kind": "string",
+    "value": "gRPC Service not bound to ports"
+  },
+  "BASIC_QUERY_OPERATIONS": {
+    "kind": "map",
+    "value": [
+      [
+        "gt",
+        ">"
+      ],
+      [
+        "gte",
+        ">="
+      ],
+      [
+        "lt",
+        "<"
+      ],
+      [
+        "lte",
+        "<="
+      ],
+      [
+        "equal",
+        "="
+      ],
+      [
+        "like",
+        "like"
+      ],
+      [
+        "not",
+        "<>"
+      ]
+    ]
+  },
+  "BIT": {
+    "kind": "string",
+    "value": "bit"
+  },
+  "BOOLEAN": {
+    "kind": "string",
+    "value": "boolean"
+  },
+  "CHILDREN": {
+    "kind": "string",
+    "value": "children"
+  },
+  "COLON": {
+    "kind": "string",
+    "value": ":"
+  },
+  "COMMA": {
+    "kind": "string",
+    "value": ","
+  },
+  "COMPLEX_RESOLVER_SEPARATOR": {
+    "kind": "string",
+    "value": "_subquery_"
+  },
+  "COMPLEX_RESOLVER_SEPERATOR": {
+    "kind": "string",
+    "value": "_subquery_"
+  },
+  "CONTEXT_ERRORS": {
+    "kind": "string",
+    "value": "context_errors"
+  },
+  "CONTEXT_KEY_ALIASES": {
+    "kind": "object",
+    "value": [
+      [
+        "seperator",
+        "separator"
+      ]
+    ]
+  },
+  "CREATE": {
+    "kind": "string",
+    "value": "create"
+  },
+  "DB_CALL_FAILED": {
+    "kind": "string",
+    "value": "db_call_failed"
+  },
+  "DD_BASE": {
+    "kind": "number",
+    "value": 1113200
+  },
+  "DEBUG": {
+    "kind": "string",
+    "value": "debug"
+  },
+  "DEFAULT_GRPC_PORT": {
+    "kind": "number",
+    "value": 50051
+  },
+  "DEFAULT_MIGRATION_CONTENT": {
+    "kind": "object",
+    "value": [
+      [
+        "up",
+        []
+      ],
+      [
+        "down",
+        []
+      ]
+    ]
+  },
+  "DEFAULT_MIGRATION_SCRIPT_NAME": {
+    "kind": "string",
+    "value": "migration_by_sql_dir"
+  },
+  "DEFAULT_PAGINATION_LIMIT": {
+    "kind": "number",
+    "value": 250
+  },
+  "DEFAULT_READINESS": {
+    "kind": "object",
+    "value": [
+      [
+        "timeoutMs",
+        2000
+      ],
+      [
+        "warnAfterMs",
+        500
+      ],
+      [
+        "cacheMs",
+        1000
+      ]
+    ]
+  },
+  "DEFAULT_REST_PORT": {
+    "kind": "number",
+    "value": 8080
+  },
+  "DEFINED_ARG_LENGTHS": {
+    "kind": "object",
+    "value": [
+      [
+        "range",
+        2
+      ],
+      [
+        "not_range",
+        2
+      ],
+      [
+        "geo_bbox",
+        4
+      ],
+      [
+        "geo_radius",
+        3
+      ]
+    ]
+  },
+  "DELETE": {
+    "kind": "string",
+    "value": "delete"
+  },
+  "DESC": {
+    "kind": "string",
+    "value": "desc"
+  },
+  "DISTINCT": {
+    "kind": "string",
+    "value": "distinct"
+  },
+  "DOT": {
+    "kind": "string",
+    "value": "."
+  },
+  "EMPTY_STRING": {
+    "kind": "string",
+    "value": ""
+  },
+  "EQUAL": {
+    "kind": "string",
+    "value": "equal"
+  },
+  "FALSEY_STRING_VALUES": {
+    "kind": "array",
+    "value": [
+      "",
+      "f",
+      "false",
+      "0"
+    ]
+  },
+  "FIELDS": {
+    "kind": "string",
+    "value": "fields"
+  },
+  "GEOMETRY": {
+    "kind": "string",
+    "value": "geometry"
+  },
+  "GEOMETRYCOLLECTION": {
+    "kind": "string",
+    "value": "geometrycollection"
+  },
+  "GEO_BBOX": {
+    "kind": "string",
+    "value": "geo_bbox"
+  },
+  "GEO_POLYGON": {
+    "kind": "string",
+    "value": "geo_polygon"
+  },
+  "GEO_RADIUS": {
+    "kind": "string",
+    "value": "geo_radius"
+  },
+  "GET": {
+    "kind": "string",
+    "value": "GET"
+  },
+  "HEADER_COUNT": {
+    "kind": "string",
+    "value": "x-count"
+  },
+  "HEADER_GET_COUNT": {
+    "kind": "string",
+    "value": "x-get-count"
+  },
+  "HEADER_GET_SQL": {
+    "kind": "string",
+    "value": "x-get-sql"
+  },
+  "HEADER_REQUEST_ID": {
+    "kind": "string",
+    "value": "x-request-id"
+  },
+  "HEADER_SERVED_BY": {
+    "kind": "string",
+    "value": "x-served-by"
+  },
+  "HEADER_SQL": {
+    "kind": "string",
+    "value": "x-sql"
+  },
+  "HEADER_SQL_ENCODING": {
+    "kind": "string",
+    "value": "x-sql-encoding"
+  },
+  "IN": {
+    "kind": "string",
+    "value": "in"
+  },
+  "INT": {
+    "kind": "string",
+    "value": "int"
+  },
+  "INTEGER": {
+    "kind": "string",
+    "value": "integer"
+  },
+  "INVALID_GRAPHQL_SCHEMA": {
+    "kind": "string",
+    "value": "the GraphQL schema generated from the database could not be parsed. The generated SDL and the parse error are in the fatal log entry."
+  },
+  "JSON": {
+    "kind": "string",
+    "value": "json"
+  },
+  "JSONB": {
+    "kind": "string",
+    "value": "jsonb"
+  },
+  "LIMIT": {
+    "kind": "string",
+    "value": "limit"
+  },
+  "LINESTRING": {
+    "kind": "string",
+    "value": "linestring"
+  },
+  "MEDIUMINT": {
+    "kind": "string",
+    "value": "mediumint"
+  },
+  "METERS_PER_DEGREE_LATITUDE_MIN": {
+    "kind": "number",
+    "value": 110574
+  },
+  "METERS_PER_DEGREE_LONGITUDE_EQUATOR": {
+    "kind": "number",
+    "value": 111320
+  },
+  "MULTILINESTRING": {
+    "kind": "string",
+    "value": "multilinestring"
+  },
+  "MULTIPOINT": {
+    "kind": "string",
+    "value": "multipoint"
+  },
+  "MULTIPOLYGON": {
+    "kind": "string",
+    "value": "multipolygon"
+  },
+  "NEW_LINE": {
+    "kind": "string",
+    "value": "\n        "
+  },
+  "NON_RETURNING_FAILURE_RESPONSE": {
+    "kind": "object",
+    "value": [
+      [
+        "success",
+        false
+      ]
+    ]
+  },
+  "NON_RETURNING_SUCCESS_RESPONSE": {
+    "kind": "object",
+    "value": [
+      [
+        "success",
+        true
+      ]
+    ]
+  },
+  "NOTWHERE": {
+    "kind": "string",
+    "value": "notWhere"
+  },
+  "NOT_IN": {
+    "kind": "string",
+    "value": "not_in"
+  },
+  "NOT_NULL": {
+    "kind": "string",
+    "value": "not_null"
+  },
+  "NOT_RANGE": {
+    "kind": "string",
+    "value": "not_range"
+  },
+  "NULL": {
+    "kind": "string",
+    "value": "null"
+  },
+  "NUMBER": {
+    "kind": "string",
+    "value": "number"
+  },
+  "ORDERBY": {
+    "kind": "string",
+    "value": "orderBy"
+  },
+  "PAGE": {
+    "kind": "string",
+    "value": "page"
+  },
+  "PATCH": {
+    "kind": "string",
+    "value": "PATCH"
+  },
+  "PERMIT_CREATE": {
+    "kind": "number",
+    "value": 1
+  },
+  "PERMIT_CRUD": {
+    "kind": "number",
+    "value": 15
+  },
+  "PERMIT_DELETE": {
+    "kind": "number",
+    "value": 8
+  },
+  "PERMIT_READ": {
+    "kind": "number",
+    "value": 2
+  },
+  "PERMIT_UPDATE": {
+    "kind": "number",
+    "value": 4
+  },
+  "PIPE": {
+    "kind": "string",
+    "value": "|"
+  },
+  "PIPE_SEPARATOR": {
+    "kind": "string",
+    "value": "|separator"
+  },
+  "PIPE_SEPERATOR": {
+    "kind": "string",
+    "value": "|seperator"
+  },
+  "POINT": {
+    "kind": "string",
+    "value": "point"
+  },
+  "POLYGON": {
+    "kind": "string",
+    "value": "polygon"
+  },
+  "POST": {
+    "kind": "string",
+    "value": "POST"
+  },
+  "PUT": {
+    "kind": "string",
+    "value": "PUT"
+  },
+  "QUOTED_VALUE": {
+    "kind": "string",
+    "value": "\"value\""
+  },
+  "RANGE": {
+    "kind": "string",
+    "value": "range"
+  },
+  "READ": {
+    "kind": "string",
+    "value": "read"
+  },
+  "REFUSED_UNKEYED_WRITE": {
+    "kind": "string",
+    "value": "refusing to build an update/delete without key conditions: it would apply to every row"
+  },
+  "REGEX_CHAR": {
+    "kind": "regexp",
+    "value": {
+      "source": "(character|varchar|nchar|varying)\\((?<len>\\d+)\\)",
+      "flags": ""
+    }
+  },
+  "REGEX_NON_DIGIT": {
+    "kind": "regexp",
+    "value": {
+      "source": "\\D",
+      "flags": "g"
+    }
+  },
+  "REQUIRED_FLAG": {
+    "kind": "object",
+    "value": [
+      [
+        "presence",
+        "required"
+      ]
+    ]
+  },
+  "RESOURCE_CALL": {
+    "kind": "string",
+    "value": "resource_call"
+  },
+  "RESOURCE_RESPONSE": {
+    "kind": "string",
+    "value": "resource_response"
+  },
+  "SEARCH": {
+    "kind": "string",
+    "value": "search"
+  },
+  "SEARCH_QUERY_CONTEXT": {
+    "kind": "object",
+    "value": [
+      [
+        "fields",
+        {
+          "$undefined": true
+        }
+      ],
+      [
+        "separator",
+        ","
+      ],
+      [
+        "notWhere",
+        {
+          "$undefined": true
+        }
+      ],
+      [
+        "statementContext",
+        "and"
+      ],
+      [
+        "orderBy",
+        {
+          "$undefined": true
+        }
+      ],
+      [
+        "distinct",
+        {
+          "$undefined": true
+        }
+      ],
+      [
+        "page",
+        {
+          "$undefined": true
+        }
+      ],
+      [
+        "limit",
+        {
+          "$undefined": true
+        }
+      ]
+    ]
+  },
+  "SEARCH_QUERY_CONTEXT_DESCRIPTION": {
+    "kind": "object",
+    "value": [
+      [
+        "fields",
+        "record fields to return in results"
+      ],
+      [
+        "separator",
+        "character used to separate multiple values in context & operation values. default is comma `,`"
+      ],
+      [
+        "notWhere",
+        "SQL query context. Apply query components to where OR get the inverse. Default is false."
+      ],
+      [
+        "statementContext",
+        "SQL query context. Apply query components all together (and each) OR select any matching (OR)."
+      ],
+      [
+        "orderBy",
+        "comma separated list of orderBy fields + direction (field desc || field asc). acs is default."
+      ],
+      [
+        "distinct",
+        "return distinct records from result set"
+      ],
+      [
+        "page",
+        "pagination page"
+      ],
+      [
+        "limit",
+        "pagination limit"
+      ],
+      [
+        "x-get-count",
+        "Request Search Query count(*) be sent back in a response header."
+      ],
+      [
+        "x-get-sql",
+        "Request plaintext SQL be sent back in a response header."
+      ]
+    ]
+  },
+  "SEARCH_SUBQUERY_CONTEXT": {
+    "kind": "object",
+    "value": [
+      [
+        "separator",
+        ","
+      ],
+      [
+        "notWhere",
+        {
+          "$undefined": true
+        }
+      ],
+      [
+        "statementContext",
+        "and"
+      ]
+    ]
+  },
+  "SEPARATOR": {
+    "kind": "string",
+    "value": "separator"
+  },
+  "SEPERATOR": {
+    "kind": "string",
+    "value": "seperator"
+  },
+  "SERVICE": {
+    "kind": "string",
+    "value": "service"
+  },
+  "SERVICE_RESOURCE_NOT_FOUND_BODY": {
+    "kind": "object",
+    "value": [
+      [
+        "message",
+        "use the checklist below to determine why you have received this response"
+      ],
+      [
+        "checklist",
+        [
+          "db resource (table, view, matView) must exist",
+          "db resources are enabled via configured permissions: check systemPermissions & resourcePermissions",
+          "category must be \"debug\" or \"service\"",
+          "url structure \"/:category/:resource/record\" does not have a trailing slash",
+          "HTTP method does not map to supported db CRUD operation for this resource"
+        ]
+      ]
+    ]
+  },
+  "SERVICE_VERSION": {
+    "kind": "string",
+    "value": "99.98.976"
+  },
+  "SMALLINT": {
+    "kind": "string",
+    "value": "smallint"
+  },
+  "SOFT_DELETE_REMOVED": {
+    "kind": "string",
+    "value": "ENABLE_HARD_DELETE=false (soft delete) was removed in 2.0: DELETE always removes records. To keep records, remove delete permission for the resource (resourcePermissions: permit().create().read().update()) and flag records with an update instead (e.g. PUT { active: false }). Unset ENABLE_HARD_DELETE to start."
+  },
+  "SRID": {
+    "kind": "number",
+    "value": 4326
+  },
+  "SRID_WGS84": {
+    "kind": "number",
+    "value": 4326
+  },
+  "STARTUP_FAILED": {
+    "kind": "string",
+    "value": "startup_failed"
+  },
+  "STRING": {
+    "kind": "string",
+    "value": "string"
+  },
+  "SUBQUERY": {
+    "kind": "string",
+    "value": "subquery"
+  },
+  "SUPPORTED_OPERATIONS": {
+    "kind": "object",
+    "value": [
+      [
+        "equal",
+        false
+      ],
+      [
+        "gt",
+        false
+      ],
+      [
+        "gte",
+        false
+      ],
+      [
+        "lt",
+        false
+      ],
+      [
+        "lte",
+        false
+      ],
+      [
+        "not",
+        false
+      ],
+      [
+        "like",
+        false
+      ],
+      [
+        "null",
+        false
+      ],
+      [
+        "not_null",
+        false
+      ],
+      [
+        "in",
+        true
+      ],
+      [
+        "not_in",
+        true
+      ],
+      [
+        "range",
+        true
+      ],
+      [
+        "not_range",
+        true
+      ],
+      [
+        "geo_bbox",
+        true
+      ],
+      [
+        "geo_radius",
+        true
+      ],
+      [
+        "geo_polygon",
+        false
+      ]
+    ]
+  },
+  "SYMBOLS_GEO_BOX": {
+    "kind": "array",
+    "value": [
+      "Symbol(geoquery)",
+      "Symbol(geoquery-box)"
+    ]
+  },
+  "SYMBOLS_GEO_CIRCLE": {
+    "kind": "array",
+    "value": [
+      "Symbol(geoquery)",
+      "Symbol(geoquery-circle)"
+    ]
+  },
+  "SYMBOLS_GEO_LINE": {
+    "kind": "array",
+    "value": [
+      "Symbol(geoquery)",
+      "Symbol(geoquery-line)"
+    ]
+  },
+  "SYMBOLS_GEO_LSEG": {
+    "kind": "array",
+    "value": [
+      "Symbol(geoquery)",
+      "Symbol(geoquery-lseg)"
+    ]
+  },
+  "SYMBOLS_GEO_PATH": {
+    "kind": "array",
+    "value": [
+      "Symbol(geoquery)",
+      "Symbol(geoquery-path)"
+    ]
+  },
+  "SYMBOLS_GEO_POINT": {
+    "kind": "array",
+    "value": [
+      "Symbol(geoquery)",
+      "Symbol(geoquery-point)"
+    ]
+  },
+  "SYMBOLS_GEO_POLYGON": {
+    "kind": "array",
+    "value": [
+      "Symbol(geoquery)",
+      "Symbol(geoquery-polygon)"
+    ]
+  },
+  "SYMBOL_CREATE_DISABLED": {
+    "kind": "symbol",
+    "value": "create_disabled"
+  },
+  "SYMBOL_CREATE_REQUIRED": {
+    "kind": "symbol",
+    "value": "create_required"
+  },
+  "SYMBOL_GEOQUERY": {
+    "kind": "symbol",
+    "value": "geoquery"
+  },
+  "SYMBOL_GEOQUERY_BOX": {
+    "kind": "symbol",
+    "value": "geoquery-box"
+  },
+  "SYMBOL_GEOQUERY_CIRCLE": {
+    "kind": "symbol",
+    "value": "geoquery-circle"
+  },
+  "SYMBOL_GEOQUERY_LINE": {
+    "kind": "symbol",
+    "value": "geoquery-line"
+  },
+  "SYMBOL_GEOQUERY_LSEG": {
+    "kind": "symbol",
+    "value": "geoquery-lseg"
+  },
+  "SYMBOL_GEOQUERY_PATH": {
+    "kind": "symbol",
+    "value": "geoquery-path"
+  },
+  "SYMBOL_GEOQUERY_POINT": {
+    "kind": "symbol",
+    "value": "geoquery-point"
+  },
+  "SYMBOL_GEOQUERY_POLYGON": {
+    "kind": "symbol",
+    "value": "geoquery-polygon"
+  },
+  "SYMBOL_JSON": {
+    "kind": "symbol",
+    "value": "json"
+  },
+  "SYMBOL_SOFT_DELETE": {
+    "kind": "symbol",
+    "value": "soft_delete"
+  },
+  "SYMBOL_UNIQUE_KEY_COMPONENT": {
+    "kind": "symbol",
+    "value": "symbol_unique_key_component"
+  },
+  "SYMBOL_UPDATE_DISABLED": {
+    "kind": "symbol",
+    "value": "update_disabled"
+  },
+  "TINYINT": {
+    "kind": "string",
+    "value": "tinyint"
+  },
+  "UNDERSCORE_BYKEY": {
+    "kind": "string",
+    "value": "_byKey"
+  },
+  "UNDERSCORE_IDS": {
+    "kind": "string",
+    "value": "_ids"
+  },
+  "UNDERSCORE_INNER": {
+    "kind": "string",
+    "value": "_inner"
+  },
+  "UNIQUE_RECORD_NOT_FOUND_WITH_KEYS": {
+    "kind": "string",
+    "value": "Unique Record Not Found with those keys"
+  },
+  "UNSUPPORTED_CHARACTER_IN_DB": {
+    "kind": "string",
+    "value": "DB resource name or field contains character unsupported in GraphQL SDL (schema definition language). Supported characters are limited to `[0-9a-zA-Z_]` in all three `fieldsOfConcern`. Review each field within the `problemResources` records. Solutions would include updating the DDL to a name that is supported of omitting the resource from this service via a startup config"
+  },
+  "UPDATE": {
+    "kind": "string",
+    "value": "update"
+  },
+  "URL_ROOT_SERVICE": {
+    "kind": "string",
+    "value": "/service"
+  },
+  "VALIDATION_ERROR": {
+    "kind": "string",
+    "value": "validation_error"
+  },
+  "YEAR": {
+    "kind": "string",
+    "value": "year"
+  }
+}

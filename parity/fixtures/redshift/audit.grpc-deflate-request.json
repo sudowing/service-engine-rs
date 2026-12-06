@@ -1,0 +1,58 @@
+{
+  "id": "audit.grpc-deflate-request",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.grpc-deflate-request",
+    "kind": "grpc",
+    "method": "SearchPublicUsers",
+    "request": {
+      "context": {
+        "orderBy": "id",
+        "fields": "id"
+      }
+    },
+    "grpcOptions": {
+      "grpc.default_compression_algorithm": 1
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "id": 1
+        },
+        {
+          "id": 2
+        },
+        {
+          "id": 3
+        },
+        {
+          "id": 100
+        },
+        {
+          "id": 101
+        },
+        {
+          "id": 104
+        },
+        {
+          "id": 105
+        },
+        {
+          "id": 111
+        },
+        {
+          "id": 112
+        },
+        {
+          "id": 400
+        },
+        {
+          "id": 401
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "crud.create-boolean-string",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-boolean-string",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/public_users",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 112,
+      "handle": "kilo",
+      "active": "true"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into \"public\".\"users\" (\"active\", \"handle\", \"id\") values (true, 'kilo', 112) returning \"active\", \"email\", \"handle\", \"id\", \"score\"",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "active": true,
+        "email": null,
+        "handle": "kilo",
+        "id": 112,
+        "score": null
+      }
+    }
+  }
+}

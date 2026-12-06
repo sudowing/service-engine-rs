@@ -1,0 +1,53 @@
+{
+  "id": "crud.update-invalid",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.update-invalid",
+    "kind": "rest",
+    "method": "PUT",
+    "path": "/parity-app/service/_users/record",
+    "query": [
+      [
+        "id",
+        "100"
+      ]
+    ],
+    "body": {
+      "score": "abc"
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "score": "abc",
+            "id": "100"
+          },
+          "details": [
+            {
+              "message": "\"score\" must be a number",
+              "path": [
+                "score"
+              ],
+              "type": "number.base",
+              "context": {
+                "label": "score",
+                "value": "abc",
+                "key": "score"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

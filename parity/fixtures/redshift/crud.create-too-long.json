@@ -1,0 +1,45 @@
+{
+  "id": "crud.create-too-long",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-too-long",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/public_users",
+    "body": {
+      "id": 108,
+      "handle": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "error": {
+          "length": 98,
+          "name": "error",
+          "severity": "ERROR",
+          "code": "22001",
+          "file": "varchar.c",
+          "line": "637",
+          "routine": "varchar"
+        },
+        "request_detail": {
+          "category": "service",
+          "resource": "public_users",
+          "method": "POST",
+          "record": false,
+          "reqId": "<uuid>",
+          "operation": "create",
+          "sql": "insert into \"public\".\"users\" (\"handle\", \"id\") values ('aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 108)"
+        }
+      }
+    }
+  }
+}

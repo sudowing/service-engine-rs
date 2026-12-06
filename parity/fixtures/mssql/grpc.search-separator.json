@@ -1,0 +1,44 @@
+{
+  "id": "grpc.search-separator",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.search-separator",
+    "kind": "grpc",
+    "method": "SearchDboUsers",
+    "request": {
+      "payload": {
+        "in": {
+          "handle": [
+            "alpha",
+            "bravo"
+          ]
+        }
+      },
+      "context": {
+        "separator": "|",
+        "orderBy": "id"
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "id": 1,
+          "handle": "alpha",
+          "email": "a@x.io",
+          "score": "1.5",
+          "active": 1
+        },
+        {
+          "id": 2,
+          "handle": "bravo",
+          "email": "b@x.io",
+          "score": "2.5",
+          "active": 0
+        }
+      ]
+    }
+  }
+}

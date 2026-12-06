@@ -1,0 +1,39 @@
+{
+  "id": "crud.update-filter-in-query",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.update-filter-in-query",
+    "kind": "rest",
+    "method": "PUT",
+    "path": "/parity-app/service/public_users/record",
+    "query": [
+      [
+        "id",
+        "100"
+      ],
+      [
+        "handle",
+        "via-query"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "email": "q@x.io"
+    }
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "update \"public\".\"users\" set \"email\" = 'q@x.io', \"handle\" = 'via-query' where \"id\" = 100 returning \"active\", \"email\", \"handle\", \"id\", \"score\"",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "text": "Not Found"
+    }
+  }
+}

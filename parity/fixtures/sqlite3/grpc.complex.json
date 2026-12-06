@@ -1,0 +1,36 @@
+{
+  "id": "grpc.complex",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.complex",
+    "kind": "grpc",
+    "method": "SearchI001PostCounts_subquery_Posts",
+    "request": {
+      "payload": {
+        "gt": {
+          "n": 0
+        }
+      },
+      "subquery": {
+        "equal": {
+          "user_id": 1
+        }
+      },
+      "options": {
+        "count": true
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "n": "2",
+          "user_id": 1
+        }
+      ],
+      "count": 1
+    }
+  }
+}

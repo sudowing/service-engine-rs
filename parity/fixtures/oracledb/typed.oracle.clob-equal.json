@@ -1,0 +1,50 @@
+{
+  "id": "typed.oracle.clob-equal",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.oracle.clob-equal",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_typed_values",
+    "query": [
+      [
+        "c_clob",
+        "clob text"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select * from (select \"id\", \"c_number\", \"c_number_10\", \"c_number_dec\", \"c_float\", \"c_binary_float\", \"c_binary_double\", \"c_varchar2\", \"c_nvarchar2\", \"c_char\", \"c_nchar\", \"c_clob\", \"c_date\", \"c_timestamp\", \"c_timestamptz\", \"c_raw\" from \"PARITY\".\"typed_values\" where (\"c_clob\" = 'clob text')) where rownum <= 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "error": {
+            "offset": 265,
+            "errorNum": 22848,
+            "isRecoverable": false,
+            "code": "ORA-22848"
+          },
+          "request_detail": {
+            "category": "service",
+            "resource": "PARITY_typed_values",
+            "method": "GET",
+            "record": false,
+            "reqId": "<uuid>",
+            "operation": "search",
+            "sql": "select * from (select \"id\", \"c_number\", \"c_number_10\", \"c_number_dec\", \"c_float\", \"c_binary_float\", \"c_binary_double\", \"c_varchar2\", \"c_nvarchar2\", \"c_char\", \"c_nchar\", \"c_clob\", \"c_date\", \"c_timestamp\", \"c_timestamptz\", \"c_raw\" from \"PARITY\".\"typed_values\" where (\"c_clob\" = 'clob text')) where rownum <= 100"
+          }
+        }
+      ]
+    }
+  }
+}

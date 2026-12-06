@@ -1,0 +1,22 @@
+{
+  "id": "svc.unknown-path",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.unknown-path",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/nope"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "text": "Not Found"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "search.range-bad-values",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.range-bad-values",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_users",
+    "query": [
+      [
+        "id.range",
+        "a,b"
+      ]
+    ]
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "id",
+            "error": "'id' argument #0: number conversion failed to provide meaningful value (a = NaN),'id' argument #1: number conversion failed to provide meaningful value (b = NaN)"
+          }
+        ]
+      }
+    }
+  }
+}

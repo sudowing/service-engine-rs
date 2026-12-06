@@ -1,0 +1,67 @@
+{
+  "id": "pseries.gql.limit-zero",
+  "corpus": "97-pseries.json",
+  "request": {
+    "id": "pseries.gql.limit-zero",
+    "kind": "graphql",
+    "query": "{ SearchParityUsers(context: { limit: 0 }) { data { id } } }",
+    "note": "P8"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errors": [
+          {
+            "message": "Bad request: context_errors",
+            "locations": [
+              {
+                "line": 1,
+                "column": 3
+              }
+            ],
+            "path": [
+              "SearchParityUsers"
+            ],
+            "extensions": {
+              "detail": {
+                "errorType": "context_errors",
+                "error": [
+                  {
+                    "field": "limit",
+                    "error": "'limit' must be a whole number of 1 or more (received 0). Values above 100 are capped at 100."
+                  }
+                ]
+              },
+              "reqId": "<uuid>",
+              "code": "BAD_USER_INPUT",
+              "exception": {
+                "detail": {
+                  "errorType": "context_errors",
+                  "error": [
+                    {
+                      "field": "limit",
+                      "error": "'limit' must be a whole number of 1 or more (received 0). Values above 100 are capped at 100."
+                    }
+                  ]
+                },
+                "reqId": "<uuid>",
+                "stacktrace": "<stack>"
+              }
+            }
+          }
+        ],
+        "data": {
+          "SearchParityUsers": null
+        }
+      }
+    }
+  }
+}

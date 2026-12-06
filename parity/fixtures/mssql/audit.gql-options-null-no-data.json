@@ -1,0 +1,84 @@
+{
+  "id": "audit.gql-options-null-no-data",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.gql-options-null-no-data",
+    "kind": "graphql",
+    "query": "{ SearchDboUsers(options: null) { sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errors": [
+          {
+            "message": "Internal server error",
+            "locations": [
+              {
+                "line": 1,
+                "column": 3
+              }
+            ],
+            "path": [
+              "SearchDboUsers"
+            ],
+            "extensions": {
+              "detail": {
+                "result": {
+                  "query": [],
+                  "context": {
+                    "fields": [
+                      "id",
+                      "handle",
+                      "email",
+                      "score",
+                      "active"
+                    ],
+                    "separator": ",",
+                    "statementContext": "and",
+                    "limit": 100
+                  },
+                  "sqlString": "select top (100) [id], [handle], [email], [score], [active] from [dbo].[users]"
+                }
+              },
+              "reqId": "<uuid>",
+              "code": "INTERNAL_SERVER_ERROR",
+              "exception": {
+                "detail": {
+                  "result": {
+                    "query": [],
+                    "context": {
+                      "fields": [
+                        "id",
+                        "handle",
+                        "email",
+                        "score",
+                        "active"
+                      ],
+                      "separator": ",",
+                      "statementContext": "and",
+                      "limit": 100
+                    },
+                    "sqlString": "select top (100) [id], [handle], [email], [score], [active] from [dbo].[users]"
+                  }
+                },
+                "reqId": "<uuid>",
+                "stacktrace": "<stack>"
+              }
+            }
+          }
+        ],
+        "data": {
+          "SearchDboUsers": null
+        }
+      }
+    }
+  }
+}

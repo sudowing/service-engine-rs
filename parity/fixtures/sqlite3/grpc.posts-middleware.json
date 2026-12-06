@@ -1,0 +1,20 @@
+{
+  "id": "grpc.posts-middleware",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.posts-middleware",
+    "kind": "grpc",
+    "method": "SearchPosts",
+    "request": {
+      "payload": {
+        "equal": {
+          "title": "magic"
+        }
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {}
+  }
+}

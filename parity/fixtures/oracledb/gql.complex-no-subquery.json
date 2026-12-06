@@ -1,0 +1,38 @@
+{
+  "id": "gql.complex-no-subquery",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.complex-no-subquery",
+    "kind": "graphql",
+    "query": "{ SearchParityI001PostCounts_subquery_ParityPosts(context: { orderBy: \"user_id\" }) { data { user_id n } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchParityI001PostCounts_subquery_ParityPosts": {
+            "data": [
+              {
+                "user_id": 1,
+                "n": 2
+              },
+              {
+                "user_id": 2,
+                "n": 1
+              }
+            ],
+            "sql": "select * from (select \"user_id\", \"n\" from (select \"user_id\", count(\"id\") as \"n\" from (select \"id\", \"user_id\", \"title\", \"views\" from \"PARITY\".\"posts\") \"top_main\" group by \"user_id\") \"top_complex\" order by \"user_id\" asc) where rownum <= 100"
+          }
+        }
+      }
+    }
+  }
+}

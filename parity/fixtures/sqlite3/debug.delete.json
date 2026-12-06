@@ -1,0 +1,63 @@
+{
+  "id": "debug.delete",
+  "corpus": "70-rest-debug.json",
+  "request": {
+    "id": "debug.delete",
+    "kind": "rest",
+    "method": "DELETE",
+    "path": "/parity-app/debug/_users/record",
+    "query": [
+      [
+        "id",
+        "1"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "delete from `users` where `id` = 1",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "now": "<ts>",
+        "reqId": "<uuid>",
+        "url": "/parity-app/debug/_users/record?id=1",
+        "record": true,
+        "method": "DELETE",
+        "category": "debug",
+        "resource": "_users",
+        "operation": "delete",
+        "input": {
+          "payload": {
+            "id": "1"
+          },
+          "context": {},
+          "apiType": "REST"
+        },
+        "serviceResponse": {
+          "result": {
+            "context": {
+              "fields": [
+                "id"
+              ],
+              "separator": ",",
+              "statementContext": "and"
+            },
+            "query": {
+              "id": 1
+            },
+            "sqlString": "delete from `users` where `id` = 1"
+          }
+        }
+      }
+    }
+  }
+}

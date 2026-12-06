@@ -1,0 +1,13 @@
+{
+  "id": "grpc.hidden-absent",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.hidden-absent",
+    "kind": "grpc",
+    "method": "SearchDboHiddenItems",
+    "request": {}
+  },
+  "response": {
+    "unavailable": "method SearchDboHiddenItems not in /proto"
+  }
+}

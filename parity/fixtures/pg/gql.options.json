@@ -1,0 +1,18 @@
+{
+  "id": "gql.options",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.options",
+    "kind": "rest",
+    "method": "OPTIONS",
+    "path": "/parity-app/graphql/"
+  },
+  "response": {
+    "status": 204,
+    "headers": {
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding"
+    },
+    "body": null
+  }
+}

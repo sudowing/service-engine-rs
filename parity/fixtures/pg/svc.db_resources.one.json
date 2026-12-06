@@ -1,0 +1,86 @@
+{
+  "id": "svc.db_resources.one",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.db_resources.one",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/db_resources",
+    "query": [
+      [
+        "resource",
+        "public_users"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "public_users": {
+          "active": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 5,
+            "resource_column_name": "active",
+            "notnull": false,
+            "type": "boolean",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "email": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 3,
+            "resource_column_name": "email",
+            "notnull": false,
+            "type": "character varying(100)",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "handle": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 2,
+            "resource_column_name": "handle",
+            "notnull": true,
+            "type": "character varying(50)",
+            "primarykey": false,
+            "uniquekey": false
+          },
+          "id": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 1,
+            "resource_column_name": "id",
+            "notnull": true,
+            "type": "integer",
+            "primarykey": true,
+            "uniquekey": false
+          },
+          "score": {
+            "resource_schema": "public",
+            "resource_type": "table",
+            "resource_name": "users",
+            "resource_column_id": 4,
+            "resource_column_name": "score",
+            "notnull": false,
+            "type": "real",
+            "primarykey": false,
+            "uniquekey": false
+          }
+        }
+      }
+    }
+  }
+}

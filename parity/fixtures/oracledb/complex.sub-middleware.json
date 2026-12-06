@@ -1,0 +1,37 @@
+{
+  "id": "complex.sub-middleware",
+  "corpus": "50-rest-complex.json",
+  "request": {
+    "id": "complex.sub-middleware",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_i001_post_counts:PARITY_posts",
+    "query": [
+      [
+        ">title",
+        "magic"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select * from (select \"user_id\", \"n\" from (select \"user_id\", count(\"id\") as \"n\" from (select \"id\", \"user_id\", \"title\", \"views\" from \"PARITY\".\"posts\" where (\"title\" = 'p1')) \"top_main\" group by \"user_id\") \"top_complex\") where rownum <= 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "user_id": 1,
+          "n": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "search.many-errors",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.many-errors",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_users",
+    "query": [
+      [
+        "id",
+        "abc"
+      ],
+      [
+        "nope",
+        "1"
+      ],
+      [
+        "id.range",
+        "1"
+      ],
+      [
+        "handle.foo",
+        "x"
+      ],
+      [
+        "score.in",
+        "1,z"
+      ],
+      [
+        "email",
+        ""
+      ]
+    ],
+    "note": "P-112 error order"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "id",
+            "error": "'range' operation requires 2 args. 1 were provided."
+          },
+          {
+            "field": "id",
+            "error": "'id': number conversion failed to provide meaningful value (abc = NaN)"
+          },
+          {
+            "field": "nope",
+            "error": "'nope' is not a supported property on this resource"
+          },
+          {
+            "field": "handle",
+            "error": "'foo' operation not supported"
+          },
+          {
+            "field": "score",
+            "error": "'score' argument #0: number conversion failed to provide meaningful value (z = NaN)"
+          }
+        ]
+      }
+    }
+  }
+}

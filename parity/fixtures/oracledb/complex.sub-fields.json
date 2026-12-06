@@ -1,0 +1,50 @@
+{
+  "id": "complex.sub-fields",
+  "corpus": "50-rest-complex.json",
+  "request": {
+    "id": "complex.sub-fields",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_i001_post_counts:PARITY_posts",
+    "query": [
+      [
+        "]fields",
+        "user_id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select * from (select \"user_id\", \"n\" from (select \"user_id\", count(\"id\") as \"n\" from (select \"user_id\" from \"PARITY\".\"posts\") \"top_main\" group by \"user_id\") \"top_complex\") where rownum <= 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "error": {
+            "offset": 67,
+            "errorNum": 904,
+            "isRecoverable": false,
+            "code": "ORA-00904"
+          },
+          "request_detail": {
+            "category": "service",
+            "resource": "PARITY_i001_post_counts:PARITY_posts",
+            "method": "GET",
+            "record": false,
+            "reqId": "<uuid>",
+            "operation": "search",
+            "sql": "select * from (select \"user_id\", \"n\" from (select \"user_id\", count(\"id\") as \"n\" from (select \"user_id\" from \"PARITY\".\"posts\") \"top_main\" group by \"user_id\") \"top_complex\") where rownum <= 100"
+          }
+        }
+      ]
+    }
+  }
+}

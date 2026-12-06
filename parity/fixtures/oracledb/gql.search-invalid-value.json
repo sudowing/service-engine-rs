@@ -1,0 +1,28 @@
+{
+  "id": "gql.search-invalid-value",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-invalid-value",
+    "kind": "graphql",
+    "query": "{ SearchParityUsers(payload: { equal: { id: 1.5 } }) { data { id } } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchParityUsers": {
+            "data": []
+          }
+        }
+      }
+    }
+  }
+}

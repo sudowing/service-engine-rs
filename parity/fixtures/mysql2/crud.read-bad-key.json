@@ -1,0 +1,49 @@
+{
+  "id": "crud.read-bad-key",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.read-bad-key",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_users/record",
+    "query": [
+      [
+        "id",
+        "abc"
+      ]
+    ]
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "id": "abc"
+          },
+          "details": [
+            {
+              "message": "\"id\" must be a number",
+              "path": [
+                "id"
+              ],
+              "type": "number.base",
+              "context": {
+                "label": "id",
+                "value": "abc",
+                "key": "id"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "grpc.create-many",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.create-many",
+    "kind": "grpc",
+    "method": "CreateUsers",
+    "request": {
+      "payload": [
+        {
+          "id": 401,
+          "handle": "grpc2"
+        },
+        {
+          "id": 402,
+          "handle": "grpc3"
+        }
+      ]
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "success": true
+    }
+  }
+}

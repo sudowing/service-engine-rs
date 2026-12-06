@@ -1,0 +1,39 @@
+{
+  "id": "typed.pg.native-geometry-ids",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.pg.native-geometry-ids",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_pg_geom_native",
+    "query": [
+      [
+        "|fields",
+        "id"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1
+        },
+        {
+          "id": 2
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "debug.create-many",
+  "corpus": "70-rest-debug.json",
+  "request": {
+    "id": "debug.create-many",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/debug/PARITY_users",
+    "body": [
+      {
+        "id": 201,
+        "handle": "a"
+      },
+      {
+        "id": 202,
+        "handle": "b"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "now": "<ts>",
+        "reqId": "<uuid>",
+        "url": "/parity-app/debug/PARITY_users",
+        "record": false,
+        "method": "POST",
+        "category": "debug",
+        "resource": "PARITY_users",
+        "operation": "create",
+        "input": {
+          "payload": [
+            {
+              "id": 201,
+              "handle": "a"
+            },
+            {
+              "id": 202,
+              "handle": "b"
+            }
+          ],
+          "context": {},
+          "apiType": "REST"
+        },
+        "serviceResponse": {
+          "result": {
+            "context": {
+              "fields": [
+                "id",
+                "handle",
+                "email",
+                "score",
+                "active"
+              ],
+              "separator": ",",
+              "statementContext": "and"
+            },
+            "query": [
+              {
+                "id": 201,
+                "handle": "a"
+              },
+              {
+                "id": 202,
+                "handle": "b"
+              }
+            ],
+            "sqlString": "begin execute immediate 'insert into \"PARITY\".\"users\" (\"handle\", \"id\") values (:1, :2)' using 'a', 201; execute immediate 'insert into \"PARITY\".\"users\" (\"handle\", \"id\") values (:1, :2)' using 'b', 202;end;"
+          }
+        }
+      }
+    }
+  }
+}

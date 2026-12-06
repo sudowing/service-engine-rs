@@ -1,0 +1,88 @@
+{
+  "id": "geo.read",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.read",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_places/record",
+    "query": [
+      [
+        "id",
+        "1"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "area": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -77.04,
+                38.89
+              ],
+              [
+                -77.03,
+                38.89
+              ],
+              [
+                -77.03,
+                38.9
+              ],
+              [
+                -77.04,
+                38.9
+              ],
+              [
+                -77.04,
+                38.89
+              ]
+            ]
+          ]
+        },
+        "geog": "0101000020E610000075931804564253C042CF66D5E7724340",
+        "home_pt": {
+          "type": "Point",
+          "coordinates": [
+            -77.0365,
+            38.8977
+          ]
+        },
+        "id": 1,
+        "multi_pt": "0104000020E610000001000000010100000075931804564253C042CF66D5E7724340",
+        "name": "white house",
+        "pt": {
+          "type": "Point",
+          "coordinates": [
+            -77.0365,
+            38.8977
+          ]
+        },
+        "pt_3857": {
+          "type": "Point",
+          "coordinates": [
+            -8575663.95249602,
+            4707028.550805139
+          ]
+        },
+        "pt_nosrid": {
+          "type": "Point",
+          "coordinates": [
+            -77.0365,
+            38.8977
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "gql.typed",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.typed",
+    "kind": "graphql",
+    "query": "{ SearchSeParityTypedValues(context: { orderBy: \"id\" }) { data { id } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchSeParityTypedValues": {
+            "data": [
+              {
+                "id": 1
+              },
+              {
+                "id": 2
+              },
+              {
+                "id": 3
+              }
+            ],
+            "sql": "select `id` from `se_parity`.`typed_values` order by `id` asc limit 100"
+          }
+        }
+      }
+    }
+  }
+}

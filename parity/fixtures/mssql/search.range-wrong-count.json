@@ -1,0 +1,36 @@
+{
+  "id": "search.range-wrong-count",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.range-wrong-count",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/dbo_users",
+    "query": [
+      [
+        "id.range",
+        "1"
+      ]
+    ]
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "id",
+            "error": "'range' operation requires 2 args. 1 were provided."
+          }
+        ]
+      }
+    }
+  }
+}

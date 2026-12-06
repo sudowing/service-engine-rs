@@ -1,0 +1,62 @@
+{
+  "id": "grpc.state-after",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.state-after",
+    "kind": "grpc",
+    "method": "SearchParityUsers",
+    "request": {
+      "context": {
+        "orderBy": "id",
+        "fields": "id,handle"
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "id": 1,
+          "handle": "alpha"
+        },
+        {
+          "id": 2,
+          "handle": "bravo"
+        },
+        {
+          "id": 3,
+          "handle": "charlie"
+        },
+        {
+          "id": 101,
+          "handle": "echo"
+        },
+        {
+          "id": 104,
+          "handle": "hotel"
+        },
+        {
+          "id": 105,
+          "handle": "india"
+        },
+        {
+          "id": 111,
+          "handle": "juliet"
+        },
+        {
+          "id": 113,
+          "handle": "lima"
+        },
+        {
+          "id": 400,
+          "handle": "grpc1b"
+        },
+        {
+          "id": 401,
+          "handle": "grpc2"
+        }
+      ]
+    }
+  }
+}

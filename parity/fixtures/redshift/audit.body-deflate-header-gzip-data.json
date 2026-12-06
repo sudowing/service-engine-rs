@@ -1,0 +1,63 @@
+{
+  "id": "audit.body-deflate-header-gzip-data",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.body-deflate-header-gzip-data",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/debug/public_users",
+    "headers": {
+      "content-type": "application/json",
+      "content-encoding": "deflate"
+    },
+    "rawBodyBase64": "H4sIAAAAAAAAE6tWykjMS8lJVbJSqqpSqgUACrmkrg8AAAA=",
+    "note": "zlib.Unzip picks gzip or zlib from the data"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "now": "<ts>",
+        "reqId": "<uuid>",
+        "url": "/parity-app/debug/public_users",
+        "record": false,
+        "method": "POST",
+        "category": "debug",
+        "resource": "public_users",
+        "operation": "create",
+        "input": {
+          "payload": {
+            "handle": "zz"
+          },
+          "context": {},
+          "apiType": "REST"
+        },
+        "serviceResponse": {
+          "result": {
+            "context": {
+              "fields": [
+                "active",
+                "email",
+                "handle",
+                "id",
+                "score"
+              ],
+              "separator": ",",
+              "statementContext": "and"
+            },
+            "query": {
+              "handle": "zz"
+            },
+            "sqlString": "insert into \"public\".\"users\" (\"handle\") values ('zz')"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "gql.create",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.create",
+    "kind": "graphql",
+    "query": "mutation { CreateDboUsers(payload: [{ id: 300, handle: \"gql1\", email: \"g@x.io\" }]) { data { id handle email } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "CreateDboUsers": {
+            "data": [
+              {
+                "id": 300,
+                "handle": "gql1",
+                "email": "g@x.io"
+              }
+            ],
+            "sql": "insert into [dbo].[users] ([email], [handle], [id]) output inserted.[id], inserted.[handle], inserted.[email] values ('g@x.io', 'gql1', 300)"
+          }
+        }
+      }
+    }
+  }
+}

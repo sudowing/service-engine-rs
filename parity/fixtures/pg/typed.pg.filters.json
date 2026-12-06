@@ -1,0 +1,58 @@
+{
+  "id": "typed.pg.filters",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.pg.filters",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_typed_values",
+    "query": [
+      [
+        "c_bigint",
+        "9007199254740993"
+      ],
+      [
+        "c_numeric.gt",
+        "1000"
+      ],
+      [
+        "c_boolean",
+        "true"
+      ],
+      [
+        "c_uuid",
+        "a0eebc99-9c0b-1ef8-0b6d-6bb9bd380a11"
+      ],
+      [
+        "c_timestamp",
+        "2024-01-02 03:04:05"
+      ],
+      [
+        "|fields",
+        "id,c_bigint,c_numeric"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"id\", \"c_bigint\", \"c_numeric\" from \"public\".\"typed_values\" where (\"c_bigint\" = '9007199254740993' and \"c_numeric\" > '1000' and \"c_boolean\" = true and \"c_uuid\" = 'a0eebc99-9c0b-1ef8-0b6d-6bb9bd380a11' and \"c_timestamp\" = '2024-01-02 03:04:05') limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "c_bigint": "9007199254740993",
+          "c_numeric": "1234.56"
+        }
+      ]
+    }
+  }
+}

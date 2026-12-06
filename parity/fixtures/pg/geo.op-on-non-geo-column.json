@@ -1,0 +1,37 @@
+{
+  "id": "geo.op-on-non-geo-column",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.op-on-non-geo-column",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_places",
+    "query": [
+      [
+        "id.geo_bbox",
+        "1,2,3,4"
+      ]
+    ],
+    "note": "P-129"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "id",
+            "error": "'geo_bbox' operation not supported on 'id' (not a geometry column)"
+          }
+        ]
+      }
+    }
+  }
+}

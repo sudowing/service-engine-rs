@@ -1,0 +1,30 @@
+{
+  "id": "pseries.served-by-on-422",
+  "corpus": "97-pseries.json",
+  "request": {
+    "id": "pseries.served-by-on-422",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/public_users",
+    "headers": {
+      "content-type": "application/json"
+    },
+    "rawBody": "{bad",
+    "recordHeaders": [
+      "x-served-by"
+    ],
+    "note": "P23: body parse error path"
+  },
+  "response": {
+    "status": 422,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "vary": "Origin",
+      "access-control-allow-origin": "*",
+      "x-served-by": "<hostname>"
+    },
+    "body": {
+      "text": "body parse error"
+    }
+  }
+}

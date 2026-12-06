@@ -1,0 +1,61 @@
+{
+  "id": "gql.search-fragment",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-fragment",
+    "kind": "graphql",
+    "query": "fragment F on SeParityUsers { id handle } { SearchSeParityUsers(context: { orderBy: \"id\" }) { data { ...F } } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchSeParityUsers": {
+            "data": [
+              {
+                "id": 1,
+                "handle": "alpha"
+              },
+              {
+                "id": 2,
+                "handle": "bravo"
+              },
+              {
+                "id": 3,
+                "handle": "charlie"
+              },
+              {
+                "id": 101,
+                "handle": "echo"
+              },
+              {
+                "id": 104,
+                "handle": "hotel"
+              },
+              {
+                "id": 105,
+                "handle": "india"
+              },
+              {
+                "id": 111,
+                "handle": "juliet"
+              },
+              {
+                "id": 113,
+                "handle": "lima"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

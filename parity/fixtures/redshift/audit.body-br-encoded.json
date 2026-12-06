@@ -1,0 +1,63 @@
+{
+  "id": "audit.body-br-encoded",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.body-br-encoded",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/debug/public_users",
+    "headers": {
+      "content-type": "application/json",
+      "content-encoding": "br"
+    },
+    "rawBodyBase64": "CweAeyJoYW5kbGUiOiJ6eiJ9Aw==",
+    "note": "inflation >= 2.1 decodes br (zlib.createBrotliDecompress); 2.0 refused it (415, answered 422)"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "now": "<ts>",
+        "reqId": "<uuid>",
+        "url": "/parity-app/debug/public_users",
+        "record": false,
+        "method": "POST",
+        "category": "debug",
+        "resource": "public_users",
+        "operation": "create",
+        "input": {
+          "payload": {
+            "handle": "zz"
+          },
+          "context": {},
+          "apiType": "REST"
+        },
+        "serviceResponse": {
+          "result": {
+            "context": {
+              "fields": [
+                "active",
+                "email",
+                "handle",
+                "id",
+                "score"
+              ],
+              "separator": ",",
+              "statementContext": "and"
+            },
+            "query": {
+              "handle": "zz"
+            },
+            "sqlString": "insert into \"public\".\"users\" (\"handle\") values ('zz')"
+          }
+        }
+      }
+    }
+  }
+}

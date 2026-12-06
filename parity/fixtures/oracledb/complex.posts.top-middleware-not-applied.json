@@ -1,0 +1,32 @@
+{
+  "id": "complex.posts.top-middleware-not-applied",
+  "corpus": "50-rest-complex.json",
+  "request": {
+    "id": "complex.posts.top-middleware-not-applied",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/PARITY_posts:PARITY_posts",
+    "query": [
+      [
+        "title",
+        "magic"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select * from (select \"id\", \"user_id\", \"title\", \"views\" from (select \"id\", \"user_id\", LOWER(\"title\") as \"title\", \"views\" from (select \"id\", \"user_id\", \"title\", \"views\" from \"PARITY\".\"posts\") \"top_main\") \"top_complex\" where (\"title\" = 'magic')) where rownum <= 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": []
+    }
+  }
+}

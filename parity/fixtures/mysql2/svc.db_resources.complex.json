@@ -1,0 +1,53 @@
+{
+  "id": "svc.db_resources.complex",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.db_resources.complex",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/db_resources",
+    "query": [
+      [
+        "resource",
+        "se_parity_i001_post_counts:se_parity_posts"
+      ]
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "se_parity_i001_post_counts:se_parity_posts": {
+          "n": {
+            "resource_schema": "se_parity",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 2,
+            "resource_column_name": "n",
+            "notnull": 1,
+            "type": "bigint",
+            "primarykey": 0,
+            "uniquekey": 1
+          },
+          "user_id": {
+            "resource_schema": "se_parity",
+            "resource_type": "view",
+            "resource_name": "i001_post_counts",
+            "resource_column_id": 1,
+            "resource_column_name": "user_id",
+            "notnull": 0,
+            "type": "int",
+            "primarykey": 0,
+            "uniquekey": 1
+          }
+        }
+      }
+    }
+  }
+}

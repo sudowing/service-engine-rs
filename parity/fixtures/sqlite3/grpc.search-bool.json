@@ -1,0 +1,43 @@
+{
+  "id": "grpc.search-bool",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.search-bool",
+    "kind": "grpc",
+    "method": "SearchUsers",
+    "request": {
+      "payload": {
+        "equal": {
+          "active": true
+        }
+      },
+      "context": {
+        "orderBy": "id",
+        "fields": "id,active"
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "active": true,
+          "id": 1
+        },
+        {
+          "active": true,
+          "id": 3
+        },
+        {
+          "active": true,
+          "id": 112
+        },
+        {
+          "active": true,
+          "id": 113
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "crud.update",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.update",
+    "kind": "rest",
+    "method": "PUT",
+    "path": "/parity-app/service/PARITY_users/record",
+    "query": [
+      [
+        "id",
+        "100"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "handle": "delta2",
+      "score": 5
+    }
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "update \"PARITY\".\"users\" set \"handle\" = 'delta2', \"score\" = 5 where \"id\" = 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "text": "Not Found"
+    }
+  }
+}

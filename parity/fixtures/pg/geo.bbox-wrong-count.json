@@ -1,0 +1,36 @@
+{
+  "id": "geo.bbox-wrong-count",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.bbox-wrong-count",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_places",
+    "query": [
+      [
+        "pt.geo_bbox",
+        "1,2,3"
+      ]
+    ]
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "pt",
+            "error": "'geo_bbox' operation requires 4 args. 3 were provided."
+          }
+        ]
+      }
+    }
+  }
+}

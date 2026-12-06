@@ -1,0 +1,29 @@
+{
+  "id": "grpc.complex-no-subquery",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.complex-no-subquery",
+    "kind": "grpc",
+    "method": "SearchParityI001PostCounts_subquery_ParityPosts",
+    "request": {
+      "context": {
+        "orderBy": "user_id"
+      }
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "user_id": 1,
+          "n": 2
+        },
+        {
+          "user_id": 2,
+          "n": 1
+        }
+      ]
+    }
+  }
+}

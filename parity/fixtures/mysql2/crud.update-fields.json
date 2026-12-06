@@ -1,0 +1,60 @@
+{
+  "id": "crud.update-fields",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.update-fields",
+    "kind": "rest",
+    "method": "PUT",
+    "path": "/parity-app/service/se_parity_users/record",
+    "query": [
+      [
+        "id",
+        "100"
+      ],
+      [
+        "|fields",
+        "id,active"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "active": false
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "active": false,
+            "id": "100"
+          },
+          "details": [
+            {
+              "message": "\"active\" must be a number",
+              "path": [
+                "active"
+              ],
+              "type": "number.base",
+              "context": {
+                "label": "active",
+                "value": false,
+                "key": "active"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "debug.complex",
+  "corpus": "70-rest-debug.json",
+  "request": {
+    "id": "debug.complex",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/debug/public_i001_post_counts:public_posts",
+    "query": [
+      [
+        ">user_id",
+        "1"
+      ],
+      [
+        "]separator",
+        "|"
+      ],
+      [
+        "n.gt",
+        "0"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"n\", \"user_id\" from (select count(id) as \"n\", \"user_id\" from (select \"id\", \"title\", \"user_id\", \"views\" from \"public\".\"posts\" where (\"user_id\" = 1)) as \"top_main\" group by \"user_id\") as \"top_complex\" where (\"n\" > '0') limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "now": "<ts>",
+        "reqId": "<uuid>",
+        "url": "/parity-app/debug/public_i001_post_counts:public_posts?%3Euser_id=1&%5Dseparator=%7C&n.gt=0",
+        "record": false,
+        "method": "GET",
+        "category": "debug",
+        "resource": "public_i001_post_counts:public_posts",
+        "operation": "search",
+        "input": {
+          "payload": {
+            ">user_id": "1",
+            "]separator": "|",
+            "n.gt": "0"
+          },
+          "context": {},
+          "apiType": "REST"
+        },
+        "serviceResponse": {
+          "result": {
+            "query": [
+              {
+                "field": "n",
+                "rawValue": "0",
+                "operation": "gt",
+                "type": "string",
+                "value": "0"
+              }
+            ],
+            "context": {
+              "fields": [
+                "n",
+                "user_id"
+              ],
+              "separator": ",",
+              "statementContext": "and",
+              "limit": 100
+            },
+            "sqlString": "select \"n\", \"user_id\" from (select count(id) as \"n\", \"user_id\" from (select \"id\", \"title\", \"user_id\", \"views\" from \"public\".\"posts\" where (\"user_id\" = 1)) as \"top_main\" group by \"user_id\") as \"top_complex\" where (\"n\" > '0') limit 100"
+          }
+        }
+      }
+    }
+  }
+}

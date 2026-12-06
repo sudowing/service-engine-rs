@@ -1,0 +1,48 @@
+{
+  "id": "gql.healthz",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.healthz",
+    "kind": "graphql",
+    "query": "{ service_healthz { serviceVersion timestamp metadata { appShortName title description termsOfService name email url servers appName routerPrefix } db_info { dialect version pageLimit } } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "service_healthz": {
+            "serviceVersion": "0.0.0-parity",
+            "timestamp": "<ts>",
+            "metadata": {
+              "appShortName": "parity-app",
+              "title": "Parity App",
+              "description": "service-engine parity reference app",
+              "termsOfService": "http://example.com/terms",
+              "name": "Parity",
+              "email": "parity@example.com",
+              "url": "http://example.com",
+              "servers": [
+                "http://localhost:18080"
+              ],
+              "appName": "parity-app",
+              "routerPrefix": "/parity-app"
+            },
+            "db_info": {
+              "dialect": "redshift",
+              "version": "PostgreSQL 17.5 (Debian 17.5-1.pgdg110+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 10.2.1-6) 10.2.1 20210110, 64-bit",
+              "pageLimit": 100
+            }
+          }
+        }
+      }
+    }
+  }
+}

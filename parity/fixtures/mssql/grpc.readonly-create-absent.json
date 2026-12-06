@@ -1,0 +1,20 @@
+{
+  "id": "grpc.readonly-create-absent",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.readonly-create-absent",
+    "kind": "grpc",
+    "method": "CreateDboRoItems",
+    "request": {
+      "payload": [
+        {
+          "id": 5,
+          "name": "x"
+        }
+      ]
+    }
+  },
+  "response": {
+    "unavailable": "method CreateDboRoItems not in /proto"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "membership.read-partial-key",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "membership.read-partial-key",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_memberships/record",
+    "query": [
+      [
+        "user_id",
+        "1"
+      ]
+    ]
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "user_id": "1"
+          },
+          "details": [
+            {
+              "message": "\"group_id\" is required",
+              "path": [
+                "group_id"
+              ],
+              "type": "any.required",
+              "context": {
+                "label": "group_id",
+                "key": "group_id"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

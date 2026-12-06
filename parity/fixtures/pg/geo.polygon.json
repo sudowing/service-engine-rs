@@ -1,0 +1,49 @@
+{
+  "id": "geo.polygon",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.polygon",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_places",
+    "query": [
+      [
+        "area.geo_polygon",
+        "POLYGON((-77.05 38.88, -77.0 38.88, -77.0 38.91, -77.05 38.91, -77.05 38.88))"
+      ],
+      [
+        "|fields",
+        "id,name"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"id\", \"name\" from \"public\".\"places\" where (ST_intersects(\"area\", ST_geomFromText('POLYGON((-77.05 38.88, -77.0 38.88, -77.0 38.91, -77.05 38.91, -77.05 38.88))', 4326))) order by \"id\" asc limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "name": "white house"
+        },
+        {
+          "id": 2,
+          "name": "capitol"
+        }
+      ]
+    }
+  }
+}

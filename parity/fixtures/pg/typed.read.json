@@ -1,0 +1,101 @@
+{
+  "id": "typed.read",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.read",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_typed_values/record",
+    "query": [
+      [
+        "id",
+        "1"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"c_bigint\", \"c_bigserial\", \"c_bit\", \"c_boolean\", \"c_bytea\", \"c_char\", \"c_cidr\", \"c_date\", \"c_daterange\", \"c_double\", \"c_inet\", \"c_int4range\", \"c_int8range\", \"c_int_array\", \"c_integer\", \"c_interval\", \"c_json\", \"c_jsonb\", \"c_macaddr\", \"c_money\", \"c_mood\", \"c_name\", \"c_numeric\", \"c_numrange\", \"c_oid\", \"c_real\", \"c_serial\", \"c_smallint\", \"c_smallserial\", \"c_text\", \"c_text_array\", \"c_time\", \"c_timestamp\", \"c_timestamptz\", \"c_tsrange\", \"c_tsvector\", \"c_uuid\", \"c_varbit\", \"c_varchar\", \"c_xml\", \"id\" from \"public\".\"typed_values\" where \"id\" = 1",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "c_bigint": "9007199254740993",
+        "c_bigserial": "1",
+        "c_bit": "101",
+        "c_boolean": true,
+        "c_bytea": {
+          "type": "Buffer",
+          "data": [
+            222,
+            173,
+            190,
+            239
+          ]
+        },
+        "c_char": "abc  ",
+        "c_cidr": "10.0.0.0/8",
+        "c_date": "2024-01-02T00:00:00.000Z",
+        "c_daterange": "[2024-01-01,2024-02-01)",
+        "c_double": 2.25,
+        "c_inet": "10.1.2.3",
+        "c_int4range": "[1,10)",
+        "c_int8range": "[1,10)",
+        "c_int_array": [
+          1,
+          2,
+          3
+        ],
+        "c_integer": 2,
+        "c_interval": {
+          "days": 1,
+          "hours": 2,
+          "minutes": 3,
+          "seconds": 4
+        },
+        "c_json": {
+          "a": 1
+        },
+        "c_jsonb": {
+          "b": [
+            1,
+            2
+          ]
+        },
+        "c_macaddr": "08:00:2b:01:02:03",
+        "c_money": "$12.34",
+        "c_mood": "happy",
+        "c_name": "aname",
+        "c_numeric": "1234.56",
+        "c_numrange": "[1.5,2.5)",
+        "c_oid": 1234,
+        "c_real": 1.5,
+        "c_serial": 1,
+        "c_smallint": 1,
+        "c_smallserial": 1,
+        "c_text": "some text",
+        "c_text_array": [
+          "x",
+          "y"
+        ],
+        "c_time": "03:04:05",
+        "c_timestamp": "2024-01-02T03:04:05.000Z",
+        "c_timestamptz": "2024-01-02T03:04:05.000Z",
+        "c_tsrange": "[\"2024-01-01 00:00:00\",\"2024-02-01 00:00:00\")",
+        "c_tsvector": "'a' 'cat' 'fat'",
+        "c_uuid": "a0eebc99-9c0b-1ef8-0b6d-6bb9bd380a11",
+        "c_varbit": "11",
+        "c_varchar": "hello",
+        "c_xml": "<a>1</a>",
+        "id": 1
+      }
+    }
+  }
+}

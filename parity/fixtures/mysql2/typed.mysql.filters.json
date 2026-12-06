@@ -1,0 +1,56 @@
+{
+  "id": "typed.mysql.filters",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "typed.mysql.filters",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/se_parity_typed_values",
+    "query": [
+      [
+        "c_bit",
+        "1"
+      ],
+      [
+        "c_year",
+        "2024"
+      ],
+      [
+        "c_enum",
+        "a"
+      ],
+      [
+        "|fields",
+        "id,c_bit,c_year,c_enum"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select `id`, `c_bit`, `c_year`, `c_enum` from `se_parity`.`typed_values` where (`c_bit` = 1 and `c_year` = 2024 and `c_enum` = 'a') limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "id": 1,
+          "c_bit": {
+            "type": "Buffer",
+            "data": [
+              1
+            ]
+          },
+          "c_year": 2024,
+          "c_enum": "a"
+        }
+      ]
+    }
+  }
+}

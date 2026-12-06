@@ -1,0 +1,32 @@
+{
+  "id": "geo.radius-non-numeric",
+  "corpus": "60-rest-geo.json",
+  "request": {
+    "id": "geo.radius-non-numeric",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_places",
+    "query": [
+      [
+        "pt.geo_radius",
+        "a,b,c"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"area\", \"geog\", \"home_pt\", \"id\", \"multi_pt\", \"name\", \"pt\", \"pt_3857\", \"pt_nosrid\" from \"public\".\"places\" where (\"pt\" && ST_Expand(ST_SetSRID(ST_MakePoint(NaN, NaN), 4326), NaN) and ST_DWithin(\"pt\"::geography, (ST_SetSRID(ST_MakePoint(NaN, NaN), 4326))::geography, NaN)) limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": []
+    }
+  }
+}

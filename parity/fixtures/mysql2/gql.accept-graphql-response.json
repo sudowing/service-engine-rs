@@ -1,0 +1,31 @@
+{
+  "id": "gql.accept-graphql-response",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.accept-graphql-response",
+    "kind": "graphql",
+    "headers": {
+      "accept": "application/graphql-response+json"
+    },
+    "query": "{ service_healthz { serviceVersion } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/graphql-response+json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "service_healthz": {
+            "serviceVersion": "0.0.0-parity"
+          }
+        }
+      }
+    }
+  }
+}

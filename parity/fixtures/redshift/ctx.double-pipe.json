@@ -1,0 +1,54 @@
+{
+  "id": "ctx.double-pipe",
+  "corpus": "20-rest-context.json",
+  "request": {
+    "id": "ctx.double-pipe",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_users",
+    "query": [
+      [
+        "||limit",
+        "1"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"active\", \"email\", \"handle\", \"id\", \"score\" from \"public\".\"users\" limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "active": true,
+          "email": "a@x.io",
+          "handle": "alpha",
+          "id": 1,
+          "score": 1.5
+        },
+        {
+          "active": false,
+          "email": "b@x.io",
+          "handle": "bravo",
+          "id": 2,
+          "score": 2.5
+        },
+        {
+          "active": true,
+          "email": null,
+          "handle": "charlie",
+          "id": 3,
+          "score": 3.5
+        }
+      ]
+    }
+  }
+}

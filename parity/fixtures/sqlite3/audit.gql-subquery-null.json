@@ -1,0 +1,64 @@
+{
+  "id": "audit.gql-subquery-null",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.gql-subquery-null",
+    "kind": "graphql",
+    "query": "{ SearchI001PostCounts_subquery_Posts(subquery: null, context: { orderBy: \"user_id\" }) { sql debug } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchI001PostCounts_subquery_Posts": {
+            "sql": "select `n`, `user_id` from (select count(id) as `n`, `user_id` from (select `id`, `title`, `user_id`, `views` from `posts`) as `top_main` group by `user_id`) as `top_complex` order by `user_id` asc limit 100",
+            "debug": {
+              "now": "<ts>",
+              "reqId": "<uuid>",
+              "input": {
+                "payload": {},
+                "context": {
+                  "orderBy": [
+                    {
+                      "column": "user_id",
+                      "order": "asc"
+                    }
+                  ]
+                },
+                "options": {}
+              },
+              "serviceResponse": {
+                "result": {
+                  "query": [],
+                  "context": {
+                    "fields": [
+                      "n",
+                      "user_id"
+                    ],
+                    "separator": ",",
+                    "statementContext": "and",
+                    "orderBy": [
+                      {
+                        "column": "user_id",
+                        "order": "asc"
+                      }
+                    ],
+                    "limit": 100
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "search.three-segments",
+  "corpus": "10-rest-search.json",
+  "request": {
+    "id": "search.three-segments",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_users",
+    "query": [
+      [
+        "handle.equal.extra",
+        "alpha"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "select \"active\", \"email\", \"handle\", \"id\", \"score\" from \"public\".\"users\" where (\"handle\" = 'alpha') limit 100",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": [
+        {
+          "active": true,
+          "email": "a@x.io",
+          "handle": "alpha",
+          "id": 1,
+          "score": 1.5
+        }
+      ]
+    }
+  }
+}

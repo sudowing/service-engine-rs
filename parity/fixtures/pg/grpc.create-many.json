@@ -1,0 +1,36 @@
+{
+  "id": "grpc.create-many",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.create-many",
+    "kind": "grpc",
+    "method": "CreatePublicUsers",
+    "request": {
+      "payload": [
+        {
+          "id": 401,
+          "handle": "grpc2"
+        },
+        {
+          "id": 402,
+          "handle": "grpc3"
+        }
+      ]
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "handle": "grpc2",
+          "id": 401
+        },
+        {
+          "handle": "grpc3",
+          "id": 402
+        }
+      ]
+    }
+  }
+}

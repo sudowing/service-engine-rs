@@ -1,0 +1,59 @@
+{
+  "id": "crud.create",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/se_parity_users",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 100,
+      "handle": "delta",
+      "email": "d@x.io",
+      "score": 4.5,
+      "active": true,
+      "secret": "s4"
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "validation_error",
+        "error": {
+          "_original": {
+            "id": 100,
+            "handle": "delta",
+            "email": "d@x.io",
+            "score": 4.5,
+            "active": true,
+            "secret": "s4"
+          },
+          "details": [
+            {
+              "message": "\"active\" must be a number",
+              "path": [
+                "active"
+              ],
+              "type": "number.base",
+              "context": {
+                "label": "active",
+                "value": true,
+                "key": "active"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

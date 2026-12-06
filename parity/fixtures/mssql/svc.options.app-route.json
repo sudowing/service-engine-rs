@@ -1,0 +1,20 @@
+{
+  "id": "svc.options.app-route",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.options.app-route",
+    "kind": "rest",
+    "method": "OPTIONS",
+    "path": "/healthz"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "allow": "HEAD, GET",
+      "vary": "Origin, Accept-Encoding"
+    },
+    "body": null
+  }
+}

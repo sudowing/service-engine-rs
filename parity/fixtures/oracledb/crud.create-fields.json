@@ -1,0 +1,33 @@
+{
+  "id": "crud.create-fields",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-fields",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/PARITY_users",
+    "query": [
+      [
+        "|fields",
+        "id,handle"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": 101,
+      "handle": "echo"
+    }
+  },
+  "response": {
+    "status": 204,
+    "headers": {
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into \"PARITY\".\"users\" (\"handle\", \"id\") values ('echo', 101)",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": null
+  }
+}

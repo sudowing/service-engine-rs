@@ -1,0 +1,30 @@
+{
+  "id": "grpc.create",
+  "corpus": "90-grpc.json",
+  "request": {
+    "id": "grpc.create",
+    "kind": "grpc",
+    "method": "CreateDboUsers",
+    "request": {
+      "payload": [
+        {
+          "id": 400,
+          "handle": "grpc1",
+          "email": "r@x.io"
+        }
+      ]
+    }
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "id": 400,
+          "handle": "grpc1",
+          "email": "r@x.io"
+        }
+      ]
+    }
+  }
+}

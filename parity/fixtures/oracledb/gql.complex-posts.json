@@ -1,0 +1,42 @@
+{
+  "id": "gql.complex-posts",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.complex-posts",
+    "kind": "graphql",
+    "query": "{ SearchParityPosts_subquery_ParityPosts(context: { orderBy: \"id\" }) { data { id title } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchParityPosts_subquery_ParityPosts": {
+            "data": [
+              {
+                "id": 1,
+                "title": "p1"
+              },
+              {
+                "id": 2,
+                "title": "p2"
+              },
+              {
+                "id": 3,
+                "title": "p3"
+              }
+            ],
+            "sql": "select * from (select \"id\", \"title\" from (select \"id\", LOWER(\"title\") as \"title\" from (select \"id\", \"user_id\", \"title\", \"views\" from \"PARITY\".\"posts\") \"top_main\") \"top_complex\" order by \"id\" asc) where rownum <= 100"
+          }
+        }
+      }
+    }
+  }
+}

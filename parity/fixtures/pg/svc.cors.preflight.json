@@ -1,0 +1,25 @@
+{
+  "id": "svc.cors.preflight",
+  "corpus": "00-service.json",
+  "request": {
+    "id": "svc.cors.preflight",
+    "kind": "rest",
+    "method": "OPTIONS",
+    "path": "/healthz",
+    "headers": {
+      "origin": "http://example.com",
+      "access-control-request-method": "GET",
+      "access-control-request-headers": "x-get-sql"
+    }
+  },
+  "response": {
+    "status": 204,
+    "headers": {
+      "vary": "Origin",
+      "access-control-allow-origin": "*",
+      "access-control-allow-methods": "GET,HEAD,PUT,POST,DELETE,PATCH",
+      "access-control-allow-headers": "x-get-sql"
+    },
+    "body": null
+  }
+}

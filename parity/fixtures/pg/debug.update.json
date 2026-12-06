@@ -1,0 +1,72 @@
+{
+  "id": "debug.update",
+  "corpus": "70-rest-debug.json",
+  "request": {
+    "id": "debug.update",
+    "kind": "rest",
+    "method": "PUT",
+    "path": "/parity-app/debug/public_users/record",
+    "query": [
+      [
+        "id",
+        "1"
+      ]
+    ],
+    "body": {
+      "handle": "nope"
+    },
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "update \"public\".\"users\" set \"handle\" = 'nope' where \"id\" = 1 returning \"active\", \"email\", \"handle\", \"id\", \"score\"",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "now": "<ts>",
+        "reqId": "<uuid>",
+        "url": "/parity-app/debug/public_users/record?id=1",
+        "record": true,
+        "method": "PUT",
+        "category": "debug",
+        "resource": "public_users",
+        "operation": "update",
+        "input": {
+          "payload": {
+            "handle": "nope",
+            "id": "1"
+          },
+          "context": {},
+          "apiType": "REST"
+        },
+        "serviceResponse": {
+          "result": {
+            "context": {
+              "fields": [
+                "active",
+                "email",
+                "handle",
+                "id",
+                "score"
+              ],
+              "separator": ",",
+              "statementContext": "and"
+            },
+            "query": {
+              "handle": "nope",
+              "id": 1
+            },
+            "sqlString": "update \"public\".\"users\" set \"handle\" = 'nope' where \"id\" = 1 returning \"active\", \"email\", \"handle\", \"id\", \"score\""
+          }
+        }
+      }
+    }
+  }
+}

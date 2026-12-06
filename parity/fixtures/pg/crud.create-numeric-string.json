@@ -1,0 +1,36 @@
+{
+  "id": "crud.create-numeric-string",
+  "corpus": "40-rest-crud.json",
+  "request": {
+    "id": "crud.create-numeric-string",
+    "kind": "rest",
+    "method": "POST",
+    "path": "/parity-app/service/public_users",
+    "headers": {
+      "x-get-sql": "1"
+    },
+    "body": {
+      "id": "105",
+      "handle": "india"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "x-sql": "insert into \"public\".\"users\" (\"handle\", \"id\") values ('india', 105) returning \"active\", \"email\", \"handle\", \"id\", \"score\"",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "active": null,
+        "email": null,
+        "handle": "india",
+        "id": 105,
+        "score": null
+      }
+    }
+  }
+}

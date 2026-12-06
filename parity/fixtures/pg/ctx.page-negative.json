@@ -1,0 +1,47 @@
+{
+  "id": "ctx.page-negative",
+  "corpus": "20-rest-context.json",
+  "request": {
+    "id": "ctx.page-negative",
+    "kind": "rest",
+    "method": "GET",
+    "path": "/parity-app/service/public_users",
+    "query": [
+      [
+        "|page",
+        "-1"
+      ],
+      [
+        "|limit",
+        "2"
+      ],
+      [
+        "|orderBy",
+        "id"
+      ]
+    ],
+    "headers": {
+      "x-get-sql": "1"
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "errorType": "context_errors",
+        "error": [
+          {
+            "field": "page",
+            "error": "'page' must be a whole number of 1 or more (received \"-1\"). Pages start at 1."
+          }
+        ]
+      }
+    }
+  }
+}

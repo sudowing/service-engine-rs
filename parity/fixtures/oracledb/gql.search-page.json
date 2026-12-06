@@ -1,0 +1,33 @@
+{
+  "id": "gql.search-page",
+  "corpus": "80-graphql.json",
+  "request": {
+    "id": "gql.search-page",
+    "kind": "graphql",
+    "query": "{ SearchParityUsers(context: { page: 2, limit: 1, orderBy: \"id\" }) { data { id } sql } }"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-request-id": "<uuid>",
+      "vary": "Origin, Accept-Encoding",
+      "cache-control": "no-store",
+      "access-control-allow-origin": "*"
+    },
+    "body": {
+      "json": {
+        "data": {
+          "SearchParityUsers": {
+            "data": [
+              {
+                "id": 2
+              }
+            ],
+            "sql": "select * from (select row_.*, ROWNUM rownum_ from (select \"id\" from \"PARITY\".\"users\" order by \"id\" asc) row_ where rownum <= 2) where rownum_ > 1"
+          }
+        }
+      }
+    }
+  }
+}

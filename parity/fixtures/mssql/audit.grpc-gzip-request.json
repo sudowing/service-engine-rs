@@ -1,0 +1,66 @@
+{
+  "id": "audit.grpc-gzip-request",
+  "corpus": "95-audit.json",
+  "request": {
+    "id": "audit.grpc-gzip-request",
+    "kind": "grpc",
+    "method": "SearchDboUsers",
+    "request": {
+      "context": {
+        "orderBy": "id",
+        "fields": "id,handle"
+      }
+    },
+    "grpcOptions": {
+      "grpc.default_compression_algorithm": 2
+    },
+    "note": "grpc-js servers accept gzip/deflate requests"
+  },
+  "response": {
+    "ok": true,
+    "response": {
+      "data": [
+        {
+          "id": 1,
+          "handle": "alpha"
+        },
+        {
+          "id": 2,
+          "handle": "bravo"
+        },
+        {
+          "id": 3,
+          "handle": "charlie"
+        },
+        {
+          "id": 101,
+          "handle": "echo"
+        },
+        {
+          "id": 104,
+          "handle": "hotel"
+        },
+        {
+          "id": 105,
+          "handle": "india"
+        },
+        {
+          "id": 111,
+          "handle": "juliet"
+        },
+        {
+          "id": 113,
+          "handle": "lima"
+        },
+        {
+          "id": 400,
+          "handle": "grpc1b"
+        },
+        {
+          "id": 401,
+          "handle": "grpc2"
+        }
+      ]
+    }
+  }
+}
